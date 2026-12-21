@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-18T07:00:04.953+00:00",
+  "verified_idle": true,
+  "history_count": 9,
+  "persisted_final_history": "history-after-kit.json",
+  "service_stopped": true,
+  "stopped_isolated_pids": [
+    39900,
+    8468
+  ]
+}

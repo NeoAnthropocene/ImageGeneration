@@ -1,0 +1,194 @@
+{
+  "54814014-4c93-41b3-ad28-c780f4de76ba": {
+    "prompt": [
+      20,
+      "54814014-4c93-41b3-ad28-c780f4de76ba",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "VAEEncode",
+          "inputs": {
+            "pixels": [
+              "11",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent emerald green glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped emerald green cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. One small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of bare slate between the lemon and the bottle. Only the bottle, the single lemon and the slate, with no lettering, labels, logos, people or other props.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "7",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "4",
+              0
+            ],
+            "denoise": 0.65
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "reference_control_official"
+          }
+        },
+        "11": {
+          "class_type": "LoadImage",
+          "inputs": {
+            "image": "ref_control_official_r4.png"
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "0379e68f-49c9-4fa6-9c6d-72b4833365d0",
+        "create_time": 1797596269976
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "reference_control_official_00004_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "54814014-4c93-41b3-ad28-c780f4de76ba",
+            "timestamp": 1797596269976
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "7"
+            ],
+            "prompt_id": "54814014-4c93-41b3-ad28-c780f4de76ba",
+            "timestamp": 1797596269978
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "54814014-4c93-41b3-ad28-c780f4de76ba",
+            "timestamp": 1797596271654
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  }
+}

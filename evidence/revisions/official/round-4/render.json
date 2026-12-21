@@ -1,0 +1,82 @@
+{
+  "route": "official",
+  "round": 4,
+  "seed": 63102,
+  "unscored": false,
+  "prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent emerald green glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped emerald green cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. One small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of bare slate between the lemon and the bottle. Only the bottle, the single lemon and the slate, with no lettering, labels, logos, people or other props.",
+  "previous_prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped deep cobalt blue cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. One small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of bare slate between the lemon and the bottle. Only the bottle, the single lemon and the slate, with no lettering, labels, logos, people or other props.",
+  "submitted_utc": "2026-12-18T11:52:23.071+00:00",
+  "queued_utc": "2026-12-18T11:52:24.005+00:00",
+  "started_utc": "2026-12-18T11:52:24.006+00:00",
+  "ended_utc": "2026-12-18T11:52:25.576+00:00",
+  "prompt_id": "fcd1e564-b306-4898-a828-004a15f1a527",
+  "server_ms": 1570,
+  "native_tool_ms": 2750.52,
+  "setup_ms": 2698.42,
+  "setup_repeated": true,
+  "setup_operations": [
+    "initialize",
+    "notifications/initialized",
+    "tools/list"
+  ],
+  "preflight_tool": "validate_workflow",
+  "preflight_tool_ms": 1026.06,
+  "render_tool": "run_workflow",
+  "graph_match": true,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7"
+  ],
+  "source_filename": "revisions_official_00004_.png",
+  "sha256_rgb": "48d65528d5b55ee9b37de2d1b5ba1c9a577ec816c2052a1e00cf709f9623a1ed",
+  "sha256_png": "28e0f3cde5915a3f3848e7a7b69ffb4fdc47739bcb4e30cc784b977e8109622f",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "{\n  \"workflow\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-official\\\\63102.json\",\n  \"status\": \"completed\",\n  \"prompt_id\": \"fcd1e564-b306-4898-a828-004a15f1a527\",\n  \"client_id\": \"8d2ffee9-106c-4375-90e1-6d6242f47099\",\n  \"outputs\": [\n    \"http://127.0.0.1:18765/view?filename=revisions_official_00004_.png&subfolder=&type=output\"\n  ],\n  \"outputs_by_node\": {\n    \"10\": [\n      \"http://127.0.0.1:18765/view?filename=revisions_official_00004_.png&subfolder=&type=output\"\n    ]\n  },\n  \"outputs_by_item\": {},\n  \"cached_node_ids\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"7\"\n  ],\n  \"executed_node_ids\": [\n    \"5\",\n    \"6\",\n    \"8\",\n    \"9\",\n    \"10\"\n  ],\n  \"elapsed_seconds\": 1.5929231643676758,\n  \"host\": \"127.0.0.1\",\n  \"port\": 18765,\n  \"state_file\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-mcp\\\\profile\\\\AppData\\\\Local\\\\comfy-cli\\\\jobs\\\\fcd1e564-b306-4898-a828-004a15f1a527.json\"\n}"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 21.56
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 13.71
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 3.79
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 17.19
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 15.19
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 11.6
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.19
+    }
+  ],
+  "cold_vram_free": null,
+  "warmed_vram_free": null,
+  "handoff_sha256": "74b8c2a973d3deac42c5958e00cb0daead7eadefa28c1b54456eef2a41ca5a44"
+}

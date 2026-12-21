@@ -1,0 +1,2697 @@
+{
+  "48af774f-b464-4703-b29a-1e69c51f69a3": {
+    "prompt": [
+      0,
+      "48af774f-b464-4703-b29a-1e69c51f69a3",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "A plain cobalt-blue ceramic coffee mug on a white kitchen counter in soft morning light.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63100,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_unscored"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 9,
+            "last_link_id": 9,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  null
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "A plain cobalt-blue ceramic coffee mug on a white kitchen counter in soft morning light."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  292
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 6,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 7,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 3
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 4
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  63100,
+                  "fixed",
+                  9,
+                  1,
+                  "euler",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 7
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 8
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      7
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      9
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "revisions_unscored"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                2,
+                0,
+                4,
+                0,
+                "CLIP"
+              ],
+              [
+                2,
+                4,
+                0,
+                5,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                3,
+                1,
+                0,
+                7,
+                0,
+                "MODEL"
+              ],
+              [
+                4,
+                4,
+                0,
+                7,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                5,
+                5,
+                0,
+                7,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                7,
+                3,
+                "LATENT"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                0,
+                "LATENT"
+              ],
+              [
+                8,
+                3,
+                0,
+                8,
+                1,
+                "VAE"
+              ],
+              [
+                9,
+                8,
+                0,
+                9,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "brief",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "788c04ccd24e4dda9e27334fbe881dbd",
+        "create_time": 1797579263358
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_unscored_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "48af774f-b464-4703-b29a-1e69c51f69a3",
+            "timestamp": 1797579263358
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "48af774f-b464-4703-b29a-1e69c51f69a3",
+            "timestamp": 1797579263360
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "48af774f-b464-4703-b29a-1e69c51f69a3",
+            "timestamp": 1797579267958
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  },
+  "5121db4e-a8ac-4445-b6db-a9ec8bb08e75": {
+    "prompt": [
+      1,
+      "5121db4e-a8ac-4445-b6db-a9ec8bb08e75",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the pink stone to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_ts"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 9,
+            "last_link_id": 9,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  null
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the pink stone to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  292
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 6,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 7,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 3
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 4
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  63102,
+                  "fixed",
+                  9,
+                  1,
+                  "euler",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 7
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 8
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      7
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      9
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "revisions_ts"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                2,
+                0,
+                4,
+                0,
+                "CLIP"
+              ],
+              [
+                2,
+                4,
+                0,
+                5,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                3,
+                1,
+                0,
+                7,
+                0,
+                "MODEL"
+              ],
+              [
+                4,
+                4,
+                0,
+                7,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                5,
+                5,
+                0,
+                7,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                7,
+                3,
+                "LATENT"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                0,
+                "LATENT"
+              ],
+              [
+                8,
+                3,
+                0,
+                8,
+                1,
+                "VAE"
+              ],
+              [
+                9,
+                8,
+                0,
+                9,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "brief",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "fa1697028e75453f8a7acc584ed1af37",
+        "create_time": 1797579269191
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_ts_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "5121db4e-a8ac-4445-b6db-a9ec8bb08e75",
+            "timestamp": 1797579269192
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "6"
+            ],
+            "prompt_id": "5121db4e-a8ac-4445-b6db-a9ec8bb08e75",
+            "timestamp": 1797579269192
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "5121db4e-a8ac-4445-b6db-a9ec8bb08e75",
+            "timestamp": 1797579271549
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  },
+  "2ac26853-e7ac-44f7-939b-88fd544d7955": {
+    "prompt": [
+      2,
+      "2ac26853-e7ac-44f7-939b-88fd544d7955",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Bare slate, unmarked glass, no lettering, logos or people.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_ts"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 9,
+            "last_link_id": 9,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  null
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Bare slate, unmarked glass, no lettering, logos or people."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  292
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 6,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 7,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 3
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 4
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  63102,
+                  "fixed",
+                  9,
+                  1,
+                  "euler",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 7
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 8
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      7
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      9
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "revisions_ts"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                2,
+                0,
+                4,
+                0,
+                "CLIP"
+              ],
+              [
+                2,
+                4,
+                0,
+                5,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                3,
+                1,
+                0,
+                7,
+                0,
+                "MODEL"
+              ],
+              [
+                4,
+                4,
+                0,
+                7,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                5,
+                5,
+                0,
+                7,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                7,
+                3,
+                "LATENT"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                0,
+                "LATENT"
+              ],
+              [
+                8,
+                3,
+                0,
+                8,
+                1,
+                "VAE"
+              ],
+              [
+                9,
+                8,
+                0,
+                9,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "brief",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "8c6a6e574f4f41eb86848cde0ca53c01",
+        "create_time": 1797579302176
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_ts_00002_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "2ac26853-e7ac-44f7-939b-88fd544d7955",
+            "timestamp": 1797579302177
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "6"
+            ],
+            "prompt_id": "2ac26853-e7ac-44f7-939b-88fd544d7955",
+            "timestamp": 1797579302178
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "2ac26853-e7ac-44f7-939b-88fd544d7955",
+            "timestamp": 1797579304208
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  },
+  "a5532879-c5d7-4997-993c-baf445ce6c7b": {
+    "prompt": [
+      3,
+      "a5532879-c5d7-4997-993c-baf445ce6c7b",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_ts"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 9,
+            "last_link_id": 9,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  null
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  292
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 6,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 7,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 3
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 4
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  63102,
+                  "fixed",
+                  9,
+                  1,
+                  "euler",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 7
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 8
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      7
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      9
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "revisions_ts"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                2,
+                0,
+                4,
+                0,
+                "CLIP"
+              ],
+              [
+                2,
+                4,
+                0,
+                5,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                3,
+                1,
+                0,
+                7,
+                0,
+                "MODEL"
+              ],
+              [
+                4,
+                4,
+                0,
+                7,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                5,
+                5,
+                0,
+                7,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                7,
+                3,
+                "LATENT"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                0,
+                "LATENT"
+              ],
+              [
+                8,
+                3,
+                0,
+                8,
+                1,
+                "VAE"
+              ],
+              [
+                9,
+                8,
+                0,
+                9,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "brief",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "291fbb8e66c24a9f88d7c3d02d5c8600",
+        "create_time": 1797579356088
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_ts_00003_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "a5532879-c5d7-4997-993c-baf445ce6c7b",
+            "timestamp": 1797579356089
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "6"
+            ],
+            "prompt_id": "a5532879-c5d7-4997-993c-baf445ce6c7b",
+            "timestamp": 1797579356090
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "a5532879-c5d7-4997-993c-baf445ce6c7b",
+            "timestamp": 1797579358219
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  },
+  "5c20a0cf-8edd-4102-bc70-91c3701c71bb": {
+    "prompt": [
+      4,
+      "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the slate to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_ts"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 9,
+            "last_link_id": 9,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  null
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the slate to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  292
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 6,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 7,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 3
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 4
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 6
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  63102,
+                  "fixed",
+                  9,
+                  1,
+                  "euler",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 7
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 8
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      7
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      9
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "revisions_ts"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                2,
+                0,
+                4,
+                0,
+                "CLIP"
+              ],
+              [
+                2,
+                4,
+                0,
+                5,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                3,
+                1,
+                0,
+                7,
+                0,
+                "MODEL"
+              ],
+              [
+                4,
+                4,
+                0,
+                7,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                5,
+                5,
+                0,
+                7,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                7,
+                3,
+                "LATENT"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                0,
+                "LATENT"
+              ],
+              [
+                8,
+                3,
+                0,
+                8,
+                1,
+                "VAE"
+              ],
+              [
+                9,
+                8,
+                0,
+                9,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "brief",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "41433d2a0f7e4be78cf71391be76d1ac",
+        "create_time": 1797579389499
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_ts_00004_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+            "timestamp": 1797579389500
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "6"
+            ],
+            "prompt_id": "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+            "timestamp": 1797579389501
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+            "timestamp": 1797579391156
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  }
+}

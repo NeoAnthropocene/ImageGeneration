@@ -1,0 +1,93 @@
+{
+  "route": "ts",
+  "round": 4,
+  "seed": 63102,
+  "unscored": false,
+  "prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the slate to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+  "previous_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between them. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+  "submitted_utc": "2026-12-18T07:36:29.492+00:00",
+  "queued_utc": "2026-12-18T07:36:29.499+00:00",
+  "started_utc": "2026-12-18T07:36:29.500+00:00",
+  "ended_utc": "2026-12-18T07:36:31.156+00:00",
+  "prompt_id": "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+  "server_ms": 1656,
+  "native_tool_ms": 1857.84,
+  "setup_ms": 634.32,
+  "setup_repeated": true,
+  "setup_operations": [
+    "host.connect"
+  ],
+  "preflight_tool": "build_sdk",
+  "preflight_tool_ms": 3.94,
+  "render_tool": "run_sdk",
+  "graph_match": true,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "6"
+  ],
+  "source_filename": "revisions_ts_00004_.png",
+  "sha256_rgb": "48a7832f4a62fbc00004264c4e2ec46597ce3061ae039e77b109a677b79d9a49",
+  "sha256_png": "1bdb0873a33787522934b23430958ae2a0f6c47e06bce6a10103cff57591ae20",
+  "receipt": {
+    "seed": 63102,
+    "filename": "revisions_ts_00004_.png",
+    "width": 512,
+    "height": 512,
+    "http": [
+      {
+        "method": "POST",
+        "path": "/api/prompt",
+        "status": 200,
+        "headers_ms": 3.218800000000101
+      },
+      {
+        "method": "GET",
+        "path": "/api/view",
+        "status": 200,
+        "headers_ms": 190.92279999999982
+      }
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 5.53
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.77
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 13.91
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 26.51
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 15.05
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 19.09
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 16.03
+    }
+  ],
+  "cold_vram_free": null,
+  "warmed_vram_free": null,
+  "handoff_sha256": "a4613d4c26ac3fbf99775d7384e220a4772e2f387b7f687ee0c018cb18e39287"
+}

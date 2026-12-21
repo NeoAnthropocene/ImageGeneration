@@ -1,0 +1,241 @@
+{
+  "100:30": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    }
+  },
+  "100:29": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    }
+  },
+  "100:33": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "100:27",
+        0
+      ]
+    }
+  },
+  "100:8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "100:3",
+        0
+      ],
+      "vae": [
+        "100:29",
+        0
+      ]
+    }
+  },
+  "100:28": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "z_image_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "100:27": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble with subtle gray veining. Cool diffuse morning window light from the left casts a short, soft but clearly visible emerald-green shadow just to the right of the bottle. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+      "clip": [
+        "100:30",
+        0
+      ]
+    }
+  },
+  "100:13": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "100:11": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "shift": 3.0,
+      "model": [
+        "100:28",
+        0
+      ]
+    }
+  },
+  "100:3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 63102,
+      "steps": 9,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "100:11",
+        0
+      ],
+      "positive": [
+        "100:27",
+        0
+      ],
+      "negative": [
+        "100:33",
+        0
+      ],
+      "latent_image": [
+        "100:13",
+        0
+      ]
+    }
+  },
+  "170": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    }
+  },
+  "169": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    }
+  },
+  "173": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "167",
+        0
+      ]
+    }
+  },
+  "148": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "143",
+        0
+      ],
+      "vae": [
+        "169",
+        0
+      ]
+    }
+  },
+  "168": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "z_image_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "167": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Square catalog photograph of an opaque ivory ceramic perfume bottle with a dark wood stopper, centered against matte cool blue plaster. Frontal camera, diffuse light from both sides, unlettered bottle and no other props.",
+      "clip": [
+        "170",
+        0
+      ]
+    }
+  },
+  "153": {
+    "class_type": "EmptySD3LatentImage",
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "151": {
+    "class_type": "ModelSamplingAuraFlow",
+    "inputs": {
+      "shift": 3.0,
+      "model": [
+        "168",
+        0
+      ]
+    }
+  },
+  "143": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 63102,
+      "steps": 9,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0,
+      "model": [
+        "151",
+        0
+      ],
+      "positive": [
+        "167",
+        0
+      ],
+      "negative": [
+        "173",
+        0
+      ],
+      "latent_image": [
+        "153",
+        0
+      ]
+    }
+  },
+  "101": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "intel_official_hero",
+      "images": [
+        "100:8",
+        0
+      ]
+    }
+  },
+  "201": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "intel_official_catalog",
+      "images": [
+        "148",
+        0
+      ]
+    }
+  },
+  "202": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "upscale_method": "area",
+      "width": 256,
+      "height": 256,
+      "crop": "disabled",
+      "image": [
+        "148",
+        0
+      ]
+    }
+  },
+  "203": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "intel_official_catalog-thumb",
+      "images": [
+        "202",
+        0
+      ]
+    }
+  }
+}

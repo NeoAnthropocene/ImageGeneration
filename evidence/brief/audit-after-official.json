@@ -1,0 +1,192 @@
+{
+  "environment": {
+    "os": "win32",
+    "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.13.0+cu130",
+    "comfyui_version": "0.49.0",
+    "device": {
+      "name": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+      "type": "cuda",
+      "vram_total": 17094475776
+    },
+    "flags": [
+      "--offline",
+      "--disable-all-custom-nodes",
+      "--disable-assets",
+      "--disable-auto-launch"
+    ]
+  },
+  "route_order": [
+    "official"
+  ],
+  "no_warmup": true,
+  "jobs": [
+    {
+      "route": "official",
+      "seed": 63101,
+      "source": "brief_official_00001_.png",
+      "file": "images/official-63101.png",
+      "queued_utc": "2026-12-18T06:58:03.242+00:00",
+      "started_utc": "2026-12-18T06:58:03.243+00:00",
+      "finished_utc": "2026-12-18T06:58:11.375+00:00",
+      "server_ms": 8132,
+      "first_job_of_server": true,
+      "first_job_of_route": true,
+      "gap_ms": null,
+      "render_tool_ms": 9306.51,
+      "cached": [],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "1968a0ddc8e6fc0d5189917dc0f24762801990f307340c6cc28fd0608c5be102",
+      "sha256_png": "a7fbed39aa71ad8ddb23dc38febc4278f5964c01336275a75c91fff21991247f"
+    },
+    {
+      "route": "official",
+      "seed": 63102,
+      "source": "brief_official_00002_.png",
+      "file": "images/official-63102.png",
+      "queued_utc": "2026-12-18T06:58:12.627+00:00",
+      "started_utc": "2026-12-18T06:58:12.628+00:00",
+      "finished_utc": "2026-12-18T06:58:13.675+00:00",
+      "server_ms": 1047,
+      "first_job_of_server": false,
+      "first_job_of_route": false,
+      "gap_ms": 1252,
+      "render_tool_ms": 2029.32,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "3d3875a5643a0f160306df094e5ad6967a6b7e61acba7dbe93fb4a419a39773a",
+      "sha256_png": "0ec82f0b30fe48c42555cb5beb2b596163b22154f7b85a8111946b9814e6f98c"
+    },
+    {
+      "route": "official",
+      "seed": 63103,
+      "source": "brief_official_00003_.png",
+      "file": "images/official-63103.png",
+      "queued_utc": "2026-12-18T06:58:14.629+00:00",
+      "started_utc": "2026-12-18T06:58:14.629+00:00",
+      "finished_utc": "2026-12-18T06:58:15.594+00:00",
+      "server_ms": 965,
+      "first_job_of_server": false,
+      "first_job_of_route": false,
+      "gap_ms": 954,
+      "render_tool_ms": 1906.12,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "569d3a090485ab4378161dc97661ed84d3a7db6c3c55505ae9b67046a5e66625",
+      "sha256_png": "ba3e7352409e349d0631629cda5946be3d8791de8316d1182213656d0a89effc"
+    }
+  ],
+  "routes": {
+    "official": {
+      "seed_binding": "8.seed",
+      "authored_sha256": "a9d9209e62dda8521b3b40cf7a75ef884c611d7439c07dfe0eb046d4ea70d830",
+      "model": "z_image_turbo_int8_convrot.safetensors",
+      "node_classes": [
+        "UNETLoader",
+        "CLIPLoader",
+        "VAELoader",
+        "CLIPTextEncode",
+        "ConditioningZeroOut",
+        "EmptySD3LatentImage",
+        "ModelSamplingAuraFlow",
+        "KSampler",
+        "VAEDecode",
+        "SaveImage"
+      ],
+      "distinct_rgb_images": 3,
+      "server_total_ms": 10144,
+      "server_median_ms": 1047,
+      "authoring": {
+        "started_utc": "2026-12-18T06:55:14.097+00:00",
+        "ended_utc": "2026-12-18T06:57:17.843+00:00",
+        "elapsed_seconds": 123.746,
+        "token_delta": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 727801,
+          "input_tokens": 774885,
+          "output_tokens": 3320,
+          "reasoning_output_tokens": 308,
+          "total_tokens": 778205
+        },
+        "uncached_input_tokens": 47084
+      },
+      "setup_ms": 2862.76,
+      "active_ms": 14345.09,
+      "native_validation_calls": 1,
+      "native_validation_ms": 996.71,
+      "native_render_calls": 3,
+      "render_tool_ms": 13241.95,
+      "host_guard_http_calls": 16,
+      "host_guard_http_ms": 150.79
+    }
+  },
+  "comparisons": [
+    {
+      "routes": [
+        "official",
+        "official"
+      ],
+      "seeds": [
+        63101,
+        63102
+      ],
+      "same_png_bytes": false,
+      "mae_rgb": 22.3347905476888,
+      "max_abs_channel": 245,
+      "different_pixels": 262144
+    },
+    {
+      "routes": [
+        "official",
+        "official"
+      ],
+      "seeds": [
+        63101,
+        63103
+      ],
+      "same_png_bytes": false,
+      "mae_rgb": 28.163883209228516,
+      "max_abs_channel": 254,
+      "different_pixels": 261764
+    },
+    {
+      "routes": [
+        "official",
+        "official"
+      ],
+      "seeds": [
+        63102,
+        63103
+      ],
+      "same_png_bytes": false,
+      "mae_rgb": 32.77145512898763,
+      "max_abs_channel": 252,
+      "different_pixels": 262144
+    }
+  ]
+}

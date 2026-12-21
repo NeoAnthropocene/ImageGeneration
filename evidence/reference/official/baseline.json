@@ -1,0 +1,12 @@
+{
+  "route": "official",
+  "source": "brief-warm/official-authored.json",
+  "source_sha256": "021b2a61b7fc48f142cfe7b27387a630efe8e1bfb26d97797854a9d6e5906e59",
+  "seed_binding": "8.seed",
+  "prompt_binding": "5.text",
+  "seed": 63102,
+  "stage_ms": 6699.22,
+  "mcp_source_sha256": "d921967f1a68b1c4a4402d77d88b074e30cd72b334f0f95f9cce180c795ad8dc",
+  "skill_files": 48,
+  "native_baseline_valid": true
+}

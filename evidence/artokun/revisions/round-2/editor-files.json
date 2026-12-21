@@ -1,0 +1,62 @@
+[
+  {
+    "filename": "edit.json",
+    "original_sha256": "f23a70d18c14746b6c319bd5044bf761165a71faf86cd735db1dc51b43f7c4c2",
+    "archived_sha256": "f23a70d18c14746b6c319bd5044bf761165a71faf86cd735db1dc51b43f7c4c2",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "graph.json",
+    "original_sha256": "6d732a464982d8274af445e61cefa246df9e8804344f6f5182dc91bf72d2733f",
+    "archived_sha256": "6d732a464982d8274af445e61cefa246df9e8804344f6f5182dc91bf72d2733f",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "meter-end.json",
+    "original_sha256": "08cd0029f6e1edeacb90934b44061ea727be8ab06c90cd049742262d36cd798e",
+    "archived_sha256": "08cd0029f6e1edeacb90934b44061ea727be8ab06c90cd049742262d36cd798e",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "meter-start.json",
+    "original_sha256": "69f0053b866ddaac1ab6e5b1a16f79f029479ba90cf19fe703fd87e544ac65e8",
+    "archived_sha256": "69f0053b866ddaac1ab6e5b1a16f79f029479ba90cf19fe703fd87e544ac65e8",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "modify.native.json",
+    "original_sha256": "58359594aca17b5ca876e8069f5c12c046d5389463eb254df4833577303f4d39",
+    "archived_sha256": "dfdc3bc561be22cfe21dfd93dc7772c27c68bf0ade2c9a19884555e023d29f24",
+    "normalized_host_paths": true
+  },
+  {
+    "filename": "modify.ops.json",
+    "original_sha256": "8854514c12376a2cc1ca3a94a874e73f49e794f6670cfd8d393caf1febedb9ec",
+    "archived_sha256": "8854514c12376a2cc1ca3a94a874e73f49e794f6670cfd8d393caf1febedb9ec",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "observation.txt",
+    "original_sha256": "9c4d2f50a4e216d785d11ae65f9db8f8af5938629d44346b50531311ccb1cdd1",
+    "archived_sha256": "9c4d2f50a4e216d785d11ae65f9db8f8af5938629d44346b50531311ccb1cdd1",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "prompt.txt",
+    "original_sha256": "c1ff02a19f47e8cbc8c0cad11883cec4c61ab542c34d4f045c8e94d303cceb10",
+    "archived_sha256": "c1ff02a19f47e8cbc8c0cad11883cec4c61ab542c34d4f045c8e94d303cceb10",
+    "normalized_host_paths": false
+  },
+  {
+    "filename": "validate.native.json",
+    "original_sha256": "c4764e27a80604fc05063b424a0be8d499b3a7953625a52a672150672f6fa202",
+    "archived_sha256": "eedd4ac07c571568a1ccf80da4ba5c0d08646f68ae52d25a5e1e61cf97d28b03",
+    "normalized_host_paths": true
+  },
+  {
+    "filename": "validate.ops.json",
+    "original_sha256": "38e2e84641e333dff1e2eaef77b5d6357b6d51068591e7c3372ccb5b359bc6ba",
+    "archived_sha256": "38e2e84641e333dff1e2eaef77b5d6357b6d51068591e7c3372ccb5b359bc6ba",
+    "normalized_host_paths": false
+  }
+]

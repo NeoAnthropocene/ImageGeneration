@@ -1,0 +1,29 @@
+{
+  "route": "ts",
+  "round": 0,
+  "prior_png": "agent-comparison/evidence/brief/images/ts-63102.png",
+  "prior_png_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b",
+  "prior_png_viewed": false,
+  "reference_input": "ref_ts_r1.png",
+  "denoise": 0.65,
+  "seed": 63102,
+  "graph_changes": [
+    "Add 10 LoadImage ahead of 6",
+    "Replace 6 with VAEEncode linked to 10.0 and 3.0",
+    "7.denoise 1.0 to 0.65"
+  ],
+  "prior_positive_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the pink stone to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+  "positive_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the pink stone to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+  "native_calls": 1,
+  "native_errors": [],
+  "direct_metadata_calls": 0,
+  "direct_metadata_errors": [],
+  "attempts": [
+    {
+      "session": "sdk.session",
+      "operation": "build_sdk",
+      "status": "ok",
+      "build_http": []
+    }
+  ]
+}

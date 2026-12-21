@@ -1,0 +1,14 @@
+{
+  "route": "ts",
+  "source": "brief/ts-authored.json",
+  "source_sha256": "a62a547417d7fcd5592159d4f2c5f08a3c2e72c582970643a781067bc2b5437f",
+  "seed_binding": "7.seed",
+  "prompt_binding": "4.text",
+  "seed": 63102,
+  "stage_ms": 1679.65,
+  "pinned_commit": "84b4f869ce8d387e8ecaef74230fb1a1780e94d7",
+  "native_baseline_matches": true,
+  "runtime_lock_sha256": "7e80d11a7f1621056d6ca8d586d61620bb689b355577373e2a38a1e53b66e313",
+  "npm_lifecycle_disabled": true,
+  "runtime_integrities_match_bun_lock": 9
+}

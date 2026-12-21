@@ -1,0 +1,38 @@
+{
+  "route": "official",
+  "stage": "video",
+  "prompt_id": "2b20bd14-5241-48d9-bcd2-d27cf5a80af0",
+  "dispatch_route": "official MCP 0.11.0 (common)",
+  "authored_prompt_sha256": "cdd18b1c5a6d1c6c99c2c6fd3e4972fdde34fb3d9dea2abf5f4aa039d75eef81",
+  "authored_workflow_sha256": "b099ecba53a0a1de7569753979224be6dc39bd6a8a299090c71d7d273f9040e4",
+  "original_workflow_file": "video.workflow.json",
+  "submitted_utc": "2026-12-18T12:51:37.664+00:00",
+  "queued_utc": "2026-12-18T12:51:38.535+00:00",
+  "started_utc": "2026-12-18T12:51:38.536+00:00",
+  "ended_utc": "2026-12-18T12:52:03.221+00:00",
+  "server_ms": 24685,
+  "waited_ms": 25874.77,
+  "setup_ms": 2671.25,
+  "native_validation_ms": 975.79,
+  "cached_nodes": [],
+  "reference": {
+    "basename": "intel_official_hero.png",
+    "sha256_png": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9",
+    "sha256_rgb": "d73f3eecfce74e1032ca217c40a8289180b982d9d764bee776d25e10dd762905",
+    "prepared_utc": "2026-12-18T12:48:04.244+00:00",
+    "file_stage_ms": 4.31
+  },
+  "files": {
+    "video": {
+      "file": "video.mp4",
+      "sha256_file": "6bd54f7b2c1f6a574b04e9b3913a7e0f91082051f70105440b822970ed52cbf0",
+      "width": 256,
+      "height": 256,
+      "fps": 24,
+      "frames": 17,
+      "duration_seconds": 0.7083333333333334,
+      "first_last_mae_rgb": 8.675226847330729,
+      "embedded_reference_sha256_png": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9"
+    }
+  }
+}

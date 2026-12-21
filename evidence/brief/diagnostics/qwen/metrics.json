@@ -1,0 +1,233 @@
+{
+  "official": {
+    "replies": 63,
+    "model_ms": 793401.3,
+    "total_prompt_tokens": 1161739,
+    "cached_prompt_tokens": 1136183,
+    "completion_tokens": 2181,
+    "design_model_ms": 793401.3,
+    "design_completion_tokens": 2181,
+    "setup_ms": 2718.85,
+    "design_elapsed_ms": null,
+    "active_ms": null,
+    "dispatched": 0,
+    "rendered": 0,
+    "render_tool_ms": [],
+    "accepted_nonrender_actions": 10,
+    "guarded_rejections": [
+      {
+        "tool": "generate-image",
+        "reason": "Choose one catalogue action and an args object"
+      },
+      {
+        "tool": "generate-image",
+        "reason": "Choose one catalogue action and an args object"
+      },
+      {
+        "tool": "generate-image",
+        "reason": "Choose one catalogue action and an args object"
+      },
+      {
+        "tool": "generate-image",
+        "reason": "Choose one catalogue action and an args object"
+      },
+      {
+        "tool": "generate-image",
+        "reason": "Choose one catalogue action and an args object"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "save_graph",
+        "reason": "Provide an API graph of 1\u201324 keyed nodes"
+      },
+      {
+        "tool": "search_local",
+        "reason": "can only concatenate str (not \"NoneType\") to str"
+      },
+      {
+        "tool": "search_local",
+        "reason": "can only concatenate str (not \"NoneType\") to str"
+      },
+      {
+        "tool": "search_local",
+        "reason": "can only concatenate str (not \"NoneType\") to str"
+      }
+    ],
+    "complete": false
+  }
+}

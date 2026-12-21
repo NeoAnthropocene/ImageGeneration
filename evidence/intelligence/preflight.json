@@ -1,0 +1,172 @@
+{
+  "checked_utc": "2026-12-18T12:32:11.332+00:00",
+  "system": {
+    "system": {
+      "os": "win32",
+      "ram_total": 102556131328,
+      "ram_free": 56549953536,
+      "comfyui_version": "0.49.0",
+      "required_frontend_version": "1.61.21",
+      "installed_templates_version": "0.11.135",
+      "required_templates_version": "0.11.135",
+      "comfy_package_versions": [
+        {
+          "name": "comfyui-frontend-package",
+          "installed": "1.61.21",
+          "required": "1.61.21"
+        },
+        {
+          "name": "comfyui-workflow-templates",
+          "installed": "0.11.135",
+          "required": "0.11.135"
+        },
+        {
+          "name": "comfyui-embedded-docs",
+          "installed": "0.5.20",
+          "required": "0.5.20"
+        },
+        {
+          "name": "comfy-aimdo",
+          "installed": "0.6.2",
+          "required": "0.6.2"
+        },
+        {
+          "name": "comfy-kitchen",
+          "installed": "0.2.44",
+          "required": "0.2.44"
+        }
+      ],
+      "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+      "pytorch_version": "2.13.0+cu130",
+      "embedded_python": false,
+      "deploy_environment": "local-git",
+      "argv": [
+        "main.py",
+        "--listen",
+        "127.0.0.1",
+        "--port",
+        "18765",
+        "--base-directory",
+        "<workspace>/agent-comparison/work/intel-server",
+        "--models-directory",
+        "<workspace>/models",
+        "--output-directory",
+        "<workspace>/agent-comparison/work/intel-server/output",
+        "--offline",
+        "--disable-all-custom-nodes",
+        "--disable-assets",
+        "--disable-product-tips",
+        "--disable-auto-launch"
+      ]
+    },
+    "devices": [
+      {
+        "name": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+        "type": "cuda",
+        "index": 0,
+        "vram_total": 17094475776,
+        "vram_free": 15767437312,
+        "torch_vram_total": 0,
+        "torch_vram_free": 0
+      }
+    ]
+  },
+  "official_mcp_source_sha256": "d921967f1a68b1c4a4402d77d88b074e30cd72b334f0f95f9cce180c795ad8dc",
+  "skill_files": 48,
+  "core_bytes": 78956,
+  "core_sha256": "6ff49fc722d419ea965224b4087d73493ccc44ebdc2f607a47786f4a9af3542e",
+  "native_node_lookup_passed": true,
+  "local_video_asset_headers": [
+    {
+      "folder": "diffusion_models",
+      "name": "z_image_turbo_int8_convrot.safetensors",
+      "bytes": 6201001296,
+      "tensor_entries": 857,
+      "signature_keys": []
+    },
+    {
+      "folder": "diffusion_models",
+      "name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "bytes": 21504034224,
+      "tensor_entries": 7229,
+      "signature_keys": [
+        "model.diffusion_model.audio_patchify_proj.bias",
+        "model.diffusion_model.audio_patchify_proj.weight",
+        "model.diffusion_model.patchify_proj.bias",
+        "model.diffusion_model.patchify_proj.weight"
+      ]
+    },
+    {
+      "folder": "text_encoders",
+      "name": "qwen_3_4b.safetensors",
+      "bytes": 8044982048,
+      "tensor_entries": 398,
+      "signature_keys": []
+    },
+    {
+      "folder": "text_encoders",
+      "name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "bytes": 15372971786,
+      "tensor_entries": 1342,
+      "signature_keys": [
+        "text_embedding_projection.audio_aggregate_embed.bias",
+        "text_embedding_projection.audio_aggregate_embed.weight",
+        "text_embedding_projection.video_aggregate_embed.bias",
+        "text_embedding_projection.video_aggregate_embed.weight"
+      ]
+    },
+    {
+      "folder": "vae",
+      "name": "ae.safetensors",
+      "bytes": 335304388,
+      "tensor_entries": 244,
+      "signature_keys": []
+    },
+    {
+      "folder": "vae",
+      "name": "ltx-2.5-video-vae-bf16.safetensors",
+      "bytes": 1472223346,
+      "tensor_entries": 396,
+      "signature_keys": []
+    },
+    {
+      "folder": "vae",
+      "name": "ltx-2.5-audio-vae-bf16.safetensors",
+      "bytes": 364866540,
+      "tensor_entries": 1329,
+      "signature_keys": []
+    }
+  ],
+  "available_native_classes": [
+    "UNETLoader",
+    "CLIPLoader",
+    "VAELoader",
+    "CLIPTextEncode",
+    "ConditioningZeroOut",
+    "EmptySD3LatentImage",
+    "KSampler",
+    "ModelSamplingAuraFlow",
+    "VAEDecode",
+    "VAEDecodeTiled",
+    "SaveImage",
+    "LoadImage",
+    "LTXVConditioning",
+    "LTXVImgToVideo",
+    "LTXVImgToVideoInplace",
+    "LTXVPreprocess",
+    "EmptyLTXVLatentVideo",
+    "LTXVEmptyLatentAudio",
+    "LTXVConcatAVLatent",
+    "LTXVSeparateAVLatent",
+    "LTXVDualCFGGuider",
+    "LTXVAudioVAEDecode",
+    "SamplerCustomAdvanced",
+    "ManualSigmas",
+    "RandomNoise",
+    "KSamplerSelect",
+    "CreateVideo",
+    "SaveVideo"
+  ],
+  "queue_empty": true,
+  "history_count": 0
+}

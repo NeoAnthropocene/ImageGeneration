@@ -1,0 +1,74 @@
+[
+  {
+    "name": "swatch-669933",
+    "source_sha256": "e74ed642f263dcb374906fa1f492dccc1348af13038012623b03886d17e33be7",
+    "graph_equal": true,
+    "native_edit_reply_id": 3,
+    "native_static_validation_reply_id": 3,
+    "native_static_validation_passed": true,
+    "node_count": 2
+  },
+  {
+    "name": "swatch-993366",
+    "source_sha256": "17999a187fd9d85d8b12120e213cc3c94012bbfab2b486aeee53cf97dd50bd23",
+    "graph_equal": true,
+    "native_edit_reply_id": 4,
+    "native_static_validation_reply_id": 4,
+    "native_static_validation_passed": true,
+    "node_count": 2
+  },
+  {
+    "name": "swatch-336699",
+    "source_sha256": "03157f2837c4361adc038e3f473b0a1158e320a494ad2efde6e2437e083896ef",
+    "graph_equal": true,
+    "native_edit_reply_id": 5,
+    "native_static_validation_reply_id": 5,
+    "native_static_validation_passed": true,
+    "node_count": 2
+  },
+  {
+    "name": "swatch-cc6633",
+    "source_sha256": "245f3c4e059212ce34343a4c2cbed247ce9e309c6c6eae30a56aa2f2833e42d6",
+    "graph_equal": true,
+    "native_edit_reply_id": 6,
+    "native_static_validation_reply_id": 6,
+    "native_static_validation_passed": true,
+    "node_count": 2
+  },
+  {
+    "name": "fox-47000",
+    "source_sha256": "f8d477acaf1e8ae54a3b4a91417f0e909a0a0b813bf0b2403b67c6d8169d701b",
+    "graph_equal": true,
+    "native_edit_reply_id": 7,
+    "native_static_validation_reply_id": 7,
+    "native_static_validation_passed": true,
+    "node_count": 10
+  },
+  {
+    "name": "fox-47001",
+    "source_sha256": "5341ca74391a37de43225194bb244a67c1f581a02ff19383fd0d9c47ae295c5b",
+    "graph_equal": true,
+    "native_edit_reply_id": 8,
+    "native_static_validation_reply_id": 8,
+    "native_static_validation_passed": true,
+    "node_count": 10
+  },
+  {
+    "name": "fox-47002",
+    "source_sha256": "df7d625d7c379f394016c137915742af0c2c1df2f6f22efe5521b21821e20796",
+    "graph_equal": true,
+    "native_edit_reply_id": 9,
+    "native_static_validation_reply_id": 9,
+    "native_static_validation_passed": true,
+    "node_count": 10
+  },
+  {
+    "name": "fox-47003",
+    "source_sha256": "14e548ebf4f0ec06145cc8fb3685462eca992f4c1705731e6bebf038a56d324b",
+    "graph_equal": true,
+    "native_edit_reply_id": 10,
+    "native_static_validation_reply_id": 10,
+    "native_static_validation_passed": true,
+    "node_count": 10
+  }
+]

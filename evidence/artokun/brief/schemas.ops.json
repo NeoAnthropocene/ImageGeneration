@@ -1,0 +1,92 @@
+[
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "UNETLoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "CLIPLoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "VAELoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "EmptySD3LatentImage",
+      "verbose": false
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "ModelSamplingAuraFlow",
+      "verbose": false
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "CLIPTextEncode",
+      "verbose": false
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "ConditioningZeroOut",
+      "verbose": false
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "KSampler",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "VAEDecode",
+      "verbose": false
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "SaveImage",
+      "verbose": false
+    }
+  }
+]

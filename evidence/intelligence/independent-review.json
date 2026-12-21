@@ -1,0 +1,135 @@
+{
+  "fixture_sha256": "69129b042cd18257499fac0f88a4591ab46f1d13a09c704805c6dc45671e2721",
+  "arms": {
+    "artokun": {
+      "still": {
+        "author_elapsed_s": 135.333,
+        "token_delta": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 907061,
+          "input_tokens": 958069,
+          "output_tokens": 3801,
+          "reasoning_output_tokens": 297,
+          "total_tokens": 961870
+        },
+        "uncached_input": 51008,
+        "tool_call_total": 18,
+        "server_ms": 6046,
+        "waited_ms": 7166.56,
+        "native_validation_ms": 943.11,
+        "meter_start_utc": "2026-12-18T12:36:37.879+00:00",
+        "meter_end_utc": "2026-12-18T12:38:53.212+00:00",
+        "queued_utc": "2026-12-18T12:39:14.942+00:00",
+        "ended_utc": "2026-12-18T12:39:20.988+00:00",
+        "thread_digest": "744ae2f3cee62424",
+        "frontend_and_api_links_equal": true,
+        "frontend_layout_nodes_checked": 23,
+        "outputs": {
+          "hero": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98",
+          "catalog": "865bf2e349678fb491212069e5caf4cdfe0453817379ecdfcec872abe069a492",
+          "catalog-thumb": "91e6613a54eb3228e3d3165044af917a9bb512e3e6836ae62945e313a2375ee4"
+        }
+      },
+      "video": {
+        "author_elapsed_s": 152.732,
+        "token_delta": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 1088134,
+          "input_tokens": 1110066,
+          "output_tokens": 5122,
+          "reasoning_output_tokens": 820,
+          "total_tokens": 1115188
+        },
+        "uncached_input": 21932,
+        "tool_call_total": 13,
+        "server_ms": 24252,
+        "waited_ms": 25486.28,
+        "native_validation_ms": 962.98,
+        "meter_start_utc": "2026-12-18T12:39:36.330+00:00",
+        "meter_end_utc": "2026-12-18T12:42:09.062+00:00",
+        "queued_utc": "2026-12-18T12:42:39.417+00:00",
+        "ended_utc": "2026-12-18T12:43:03.670+00:00",
+        "thread_digest": "744ae2f3cee62424",
+        "frontend_and_api_links_equal": true,
+        "frontend_layout_nodes_checked": 20,
+        "outputs": {
+          "frames": 17,
+          "unique_decoded_frames": 17,
+          "first_last_mae_rgb": 6.125213623046875,
+          "source_png_sha256": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+          "width": 256,
+          "height": 256,
+          "fps": 24
+        }
+      }
+    },
+    "official": {
+      "still": {
+        "author_elapsed_s": 116.697,
+        "token_delta": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 547437,
+          "input_tokens": 590545,
+          "output_tokens": 2662,
+          "reasoning_output_tokens": 66,
+          "total_tokens": 593207
+        },
+        "uncached_input": 43108,
+        "tool_call_total": 12,
+        "server_ms": 7217,
+        "waited_ms": 8405.12,
+        "native_validation_ms": 952.09,
+        "meter_start_utc": "2026-12-18T12:44:15.847+00:00",
+        "meter_end_utc": "2026-12-18T12:46:12.544+00:00",
+        "queued_utc": "2026-12-18T12:47:56.636+00:00",
+        "ended_utc": "2026-12-18T12:48:03.854+00:00",
+        "thread_digest": "ed2ddf86e23a6dcb",
+        "frontend_and_api_links_equal": true,
+        "frontend_layout_nodes_checked": 23,
+        "outputs": {
+          "hero": "d73f3eecfce74e1032ca217c40a8289180b982d9d764bee776d25e10dd762905",
+          "catalog": "865bf2e349678fb491212069e5caf4cdfe0453817379ecdfcec872abe069a492",
+          "catalog-thumb": "91e6613a54eb3228e3d3165044af917a9bb512e3e6836ae62945e313a2375ee4"
+        }
+      },
+      "video": {
+        "author_elapsed_s": 155.763,
+        "token_delta": {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 936478,
+          "input_tokens": 955269,
+          "output_tokens": 3799,
+          "reasoning_output_tokens": 539,
+          "total_tokens": 959068
+        },
+        "uncached_input": 18791,
+        "tool_call_total": 12,
+        "server_ms": 24685,
+        "waited_ms": 25874.77,
+        "native_validation_ms": 975.79,
+        "meter_start_utc": "2026-12-18T12:48:16.945+00:00",
+        "meter_end_utc": "2026-12-18T12:50:52.708+00:00",
+        "queued_utc": "2026-12-18T12:51:38.535+00:00",
+        "ended_utc": "2026-12-18T12:52:03.221+00:00",
+        "thread_digest": "ed2ddf86e23a6dcb",
+        "frontend_and_api_links_equal": true,
+        "frontend_layout_nodes_checked": 20,
+        "outputs": {
+          "frames": 17,
+          "unique_decoded_frames": 17,
+          "first_last_mae_rgb": 8.675226847330729,
+          "source_png_sha256": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9",
+          "width": 256,
+          "height": 256,
+          "fps": 24
+        }
+      }
+    }
+  },
+  "paired_still_rgb_equal": {
+    "hero": false,
+    "catalog": true,
+    "catalog-thumb": true
+  },
+  "paired_hero_mae_rgb": 30.457360585530598
+}

@@ -1,0 +1,34 @@
+{
+  "thread_digest": "5f5f7ae82cd25e01",
+  "observed_utc": "2026-12-18T13:12:15.959+00:00",
+  "event_utc": "2026-12-18T13:12:12.599Z",
+  "total_token_usage": {
+    "input_tokens": 1184714,
+    "cached_input_tokens": 1145619,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3761,
+    "reasoning_output_tokens": 128,
+    "total_tokens": 1188475
+  },
+  "tool_calls": {
+    "function_call": 4,
+    "custom_tool_call": 20,
+    "web_search_call": 0
+  },
+  "baseline_event_utc": "2026-12-18T13:11:57.806Z",
+  "elapsed_seconds": 12.467,
+  "token_delta": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 119398,
+    "input_tokens": 120362,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 120738
+  },
+  "tool_call_delta": {
+    "function_call": 0,
+    "custom_tool_call": 2,
+    "web_search_call": 0
+  },
+  "tool_call_total": 2
+}

@@ -1,0 +1,83 @@
+{
+  "method": "Artokun compact create_workflow",
+  "round": 0,
+  "prior_graph": "agent-comparison\\evidence\\artokun\\brief\\authored.json",
+  "prior_image": "agent-comparison\\evidence\\artokun\\brief\\seed-63102\\image.png",
+  "reference_basename": "ref_artokun_r1.png",
+  "observation": "Read the complete pinned local corpus and compact authoring notes. Native node_info provided LoadImage and VAEEncode schemas.",
+  "prior_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent emerald green glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined translucent green shadow from the bottle's foot across the bare stone to the right. Bright green refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "new_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent emerald green glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined translucent green shadow from the bottle's foot across the bare stone to the right. Bright green refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "seed_binding": "8.seed",
+  "seed": 63102,
+  "denoise": 0.65,
+  "output_prefix": "emerald-pear",
+  "operations": [
+    {
+      "op": "add_node",
+      "id": "11",
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "ref_artokun_r1.png"
+      }
+    },
+    {
+      "op": "remove_node",
+      "node_id": "7"
+    },
+    {
+      "op": "add_node",
+      "id": "7",
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "11",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    {
+      "op": "connect",
+      "source_id": "7",
+      "output_index": 0,
+      "target_id": "8",
+      "input_name": "latent_image"
+    },
+    {
+      "op": "set_input",
+      "node_id": "8",
+      "input_name": "seed",
+      "value": 63102
+    },
+    {
+      "op": "set_input",
+      "node_id": "8",
+      "input_name": "denoise",
+      "value": 0.65
+    }
+  ],
+  "tool_calls": [
+    "list_tools",
+    "describe_tool create_workflow",
+    "create_workflow node_info (unfiltered twice with same ops)",
+    "create_workflow node_info LoadImage",
+    "create_workflow node_info VAEEncode",
+    "create_workflow modify (first)",
+    "create_workflow validate (first)",
+    "create_workflow modify",
+    "create_workflow validate"
+  ],
+  "harness_errors": [
+    "First validation passed, but the local receipt reader expected JSON. It was changed to read the native Markdown verdict, and modify and validate were repeated. First receipts are saved.",
+    "Initial start meter ran before the first cumulative event existed. Retry succeeded before reading the setup inputs.",
+    "Two PowerShell stdout capture attempts hit a denied dotnet named pipe. Python subprocess capture succeeded in the normal sandbox.",
+    "Initial node_info used class_type and returned an unfiltered catalog. Corrected to node_type; both receipts are saved."
+  ],
+  "validation": {
+    "valid": true,
+    "text": "## Static workflow checks passed\n\nNo issues found by the static checks. Custom-node VALIDATE_INPUTS callbacks and runtime requirements were NOT verified (ComfyUI runs those only when the prompt is queued), so this is not a guarantee the workflow will execute.\n\n### Graph health\n- 11 nodes, 11 types (top: CLIPLoader x1, CLIPTextEncode x1, ConditioningZeroOut x1, KSampler x1) \u2014 0 warning(s), 0 info."
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "arm": "comfy-ts native SDK",
+  "creative_brief": "Create a square editorial product photograph of a pear-shaped emerald green glass perfume bottle with a single brass leaf for a stopper. Set it on pale pink stone in hard afternoon sunlight. Show a long green shadow falling to the right. No lettering, logos or people.",
+  "seeds": [
+    63101,
+    63102,
+    63103
+  ],
+  "design": {
+    "composition": "Place a single bottle left of center, viewed slightly from above, and leave the right side open for the full shadow. Give the shadow a crisp edge and a narrow bright green transmitted caustic.",
+    "subject_and_surface": "Use a round-bottomed pear silhouette tapering to a narrow neck, a single brushed brass leaf with one visible vein, translucent emerald glass and subtle matte blush limestone.",
+    "sampling": "One 512×512 latent per seed, using a short Euler/simple distilled sampling pass at guidance 1.0 and the model native sampling shift.",
+    "prefix": "brief_ts"
+  },
+  "source": {
+    "path": "agent-comparison/evidence/brief/ts-builder-source.json",
+    "sha256": "61d52b3695e296b702cbcca8ec12f5ce45010579c6e6c7c0e857c33c9f34aba2",
+    "program": {
+      "calls": [
+        {
+          "id": "1",
+          "node": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        {
+          "id": "2",
+          "node": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        {
+          "id": "3",
+          "node": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        {
+          "id": "4",
+          "node": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the pink stone to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people."
+          }
+        },
+        {
+          "id": "5",
+          "node": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "4",
+              0
+            ]
+          }
+        },
+        {
+          "id": "6",
+          "node": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        {
+          "id": "7",
+          "node": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63101,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "4",
+              0
+            ],
+            "negative": [
+              "5",
+              0
+            ],
+            "latent_image": [
+              "6",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        {
+          "id": "8",
+          "node": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        {
+          "id": "9",
+          "node": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "brief_ts"
+          }
+        }
+      ],
+      "seed_binding": "7.seed"
+    }
+  },
+  "export": {
+    "path": "agent-comparison/evidence/brief/ts-authored.json",
+    "sha256": "a62a547417d7fcd5592159d4f2c5f08a3c2e72c582970643a781067bc2b5437f",
+    "verification": "Nine node IDs and classes matched the source, and every explicit input value matched after the native export."
+  },
+  "guidance": {
+    "revision": "84b4f869ce8d387e8ecaef74230fb1a1780e94d7",
+    "files_read": [
+      "agent-comparison/work/brief-ts/source/guide-for-agents.md",
+      "agent-comparison/evidence/brief/sdk.py",
+      "agent-comparison/evidence/brief/sdk_worker.mjs"
+    ]
+  },
+  "usage": {
+    "manual_metadata_calls": [
+      {
+        "name": "GET /object_info",
+        "count": 1,
+        "purpose": "Find nodes by live class name",
+        "status": "success"
+      },
+      {
+        "name": "GET /object_info",
+        "count": 1,
+        "purpose": "Inspect loader choices, required inputs and output types of relevant nodes",
+        "status": "success"
+      }
+    ],
+    "native_sdk_calls": [
+      {
+        "name": "build_sdk",
+        "count": 1,
+        "status": "success"
+      }
+    ],
+    "native_sdk_worker_operations": [
+      "ComfyTS.create().host(...)",
+      "host.connect({schema: refresh})",
+      "host.defineWorkflow(...)",
+      "UNETLoader, CLIPLoader, VAELoader, CLIPTextEncode, ConditioningZeroOut, EmptySD3LatentImage, KSampler, VAEDecode and SaveImage native node builders",
+      "exposed.build({dry: true})",
+      "graph.toApiJson()",
+      "host.disconnect()"
+    ],
+    "shell_commands": [
+      {
+        "name": "meter.py start",
+        "status": "failed before the first cumulative token event"
+      },
+      {
+        "name": "meter.py start retry",
+        "status": "success"
+      },
+      {
+        "name": "Get-Content sdk.py",
+        "status": "success"
+      },
+      {
+        "name": "rg --files agent-comparison",
+        "status": "failed because rg could not access its local .NET pipe"
+      },
+      {
+        "name": "Invoke-RestMethod /object_info and filter class names",
+        "status": "success"
+      },
+      {
+        "name": "Get-ChildItem SDK source and Get-Content sdk_worker.mjs",
+        "status": "success"
+      },
+      {
+        "name": "Invoke-RestMethod /object_info and read selected node definitions",
+        "status": "success"
+      },
+      {
+        "name": "Get-ChildItem SDK guidance filenames",
+        "status": "success"
+      },
+      {
+        "name": "Select-String pinned guidance topics",
+        "status": "success"
+      },
+      {
+        "name": "Select-String model and latent implementations",
+        "status": "success"
+      },
+      {
+        "name": "Get-Content selected guidance and ZImage clip target",
+        "status": "success"
+      },
+      {
+        "name": "python SDK dry-build, assert source parity and write export",
+        "status": "success"
+      },
+      {
+        "name": "python write design evidence and hash deliverables",
+        "status": "success"
+      },
+      {
+        "name": "meter.py end",
+        "result_file": "agent-comparison/evidence/brief/sol-ts-end.json"
+      }
+    ],
+    "source_edit_calls": [
+      "apply_patch ts-builder-source.json"
+    ],
+    "native_errors": [],
+    "native_runtime_warning": "Node experimental transform-types warning",
+    "render_calls": 0,
+    "meter_files": [
+      "sol-ts-start.json",
+      "sol-ts-end.json"
+    ]
+  }
+}

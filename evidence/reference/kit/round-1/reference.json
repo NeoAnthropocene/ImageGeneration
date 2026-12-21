@@ -1,0 +1,10 @@
+{
+  "source": "brief/images/kit-63102.png",
+  "basename": "ref_kit_r1.png",
+  "sha256_png": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979",
+  "sha256_rgb": "c5e9b6ac5f96df39530fceea3f256b17ae4f1b27248940428e0e8b267c5965d6",
+  "bytes": 340067,
+  "prepared_utc": "2026-12-18T12:03:20.735+00:00",
+  "kit_setting": "reference-inputs/ref_kit_r1.png",
+  "input_stage_ms": 18.14
+}

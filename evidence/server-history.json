@@ -1,0 +1,130 @@
+[
+  {
+    "file": "agent_recipe_00001_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425502465,
+    "execution_success": 1797425502478,
+    "delta_ms": 13
+  },
+  {
+    "file": "agent_recipe_00002_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425503698,
+    "execution_success": 1797425503705,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_recipe_00003_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425504953,
+    "execution_success": 1797425504962,
+    "delta_ms": 9
+  },
+  {
+    "file": "agent_recipe_00004_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425506168,
+    "execution_success": 1797425506174,
+    "delta_ms": 6
+  },
+  {
+    "file": "agent_recipe_mcp_00001_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425506431,
+    "execution_success": 1797425506438,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_recipe_mcp_00002_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425506516,
+    "execution_success": 1797425506521,
+    "delta_ms": 5
+  },
+  {
+    "file": "agent_recipe_mcp_00003_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425506587,
+    "execution_success": 1797425506593,
+    "delta_ms": 6
+  },
+  {
+    "file": "agent_recipe_mcp_00004_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425507606,
+    "execution_success": 1797425507615,
+    "delta_ms": 9
+  },
+  {
+    "file": "agent_ts_00001_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425560626,
+    "execution_success": 1797425560634,
+    "delta_ms": 8
+  },
+  {
+    "file": "agent_ts_00002_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425560812,
+    "execution_success": 1797425560819,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_ts_00003_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425560822,
+    "execution_success": 1797425560829,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_ts_00004_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425560859,
+    "execution_success": 1797425560866,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_mcp_00001_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425675538,
+    "execution_success": 1797425675548,
+    "delta_ms": 10
+  },
+  {
+    "file": "agent_mcp_00002_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425676963,
+    "execution_success": 1797425676971,
+    "delta_ms": 8
+  },
+  {
+    "file": "agent_mcp_00003_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425678218,
+    "execution_success": 1797425678225,
+    "delta_ms": 7
+  },
+  {
+    "file": "agent_mcp_00004_.png",
+    "status": "success",
+    "cached_nodes": [],
+    "execution_start": 1797425679472,
+    "execution_success": 1797425679479,
+    "delta_ms": 7
+  }
+]

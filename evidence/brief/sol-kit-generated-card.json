@@ -1,0 +1,49 @@
+{
+ "title": "authored",
+ "does": "",
+ "inputs": {
+  "prompt": {
+   "set": "5.text",
+   "default": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the pink stone. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+   "help": "CLIPTextEncode"
+  },
+  "seed": {
+   "set": [
+    "7.seed"
+   ],
+   "default": "random",
+   "help": "same seed and settings give the same result"
+  },
+  "width": {
+   "set": "4.width",
+   "default": 512,
+   "help": "width"
+  },
+  "height": {
+   "set": "4.height",
+   "default": 512,
+   "help": "height"
+  }
+ },
+ "tips": [],
+ "needs": {
+  "nodes": [],
+  "models": [
+   {
+    "file": "z_image_turbo_int8_convrot.safetensors",
+    "folder": "diffusion_models",
+    "url": null
+   },
+   {
+    "file": "qwen_3_4b.safetensors",
+    "folder": "text_encoders",
+    "url": null
+   },
+   {
+    "file": "ae.safetensors",
+    "folder": "vae",
+    "url": null
+   }
+  ]
+ }
+}

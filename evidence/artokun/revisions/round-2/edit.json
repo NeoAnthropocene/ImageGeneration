@@ -1,0 +1,43 @@
+{
+  "round": 2,
+  "method": "Artokun compact prompt-only",
+  "source_graph": "agent-comparison/work/fill-suite/revisions/round-1/graph.json",
+  "seed_binding": "8.seed",
+  "seed": 63102,
+  "output_prefix": "emerald-pear",
+  "prior_image": "agent-comparison/evidence/artokun/revisions/round-1/image.png",
+  "prior_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent deep cobalt blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined cobalt-blue-tinted shadow from the bottle's foot across the bare stone to the right. Bright cobalt blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "new_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal slate. Its translucent deep cobalt blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined cobalt-blue-tinted shadow from the bottle's foot across the bare slate to the right. Bright cobalt blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte slate, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "changes": {
+    "5.text": {
+      "before": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent deep cobalt blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined cobalt-blue-tinted shadow from the bottle's foot across the bare stone to the right. Bright cobalt blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+      "after": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal slate. Its translucent deep cobalt blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined cobalt-blue-tinted shadow from the bottle's foot across the bare slate to the right. Bright cobalt blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte slate, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects."
+    }
+  },
+  "tool_calls": [
+    {
+      "operations": [
+        "modify"
+      ],
+      "request": "modify.ops.json",
+      "native_receipt": "modify.native.json",
+      "bridge_requests": []
+    },
+    {
+      "operations": [
+        "validate"
+      ],
+      "request": "validate.ops.json",
+      "native_receipt": "validate.native.json",
+      "bridge_requests": [
+        "GET /object_info"
+      ]
+    }
+  ],
+  "harness_errors": [],
+  "prior_image_observation": "The glass and nearby caustic are now deep blue, with the brass leaf, light pink surface and diagonal rightward shadow visible. Substitute charcoal slate in the existing surface descriptions and keep the bottle, lighting and composition language.",
+  "validation": {
+    "valid": true,
+    "native_text": "## Static workflow checks passed\n\nNo issues found by the static checks. Custom-node VALIDATE_INPUTS callbacks and runtime requirements were NOT verified (ComfyUI runs those only when the prompt is queued), so this is not a guarantee the workflow will execute.\n\n### Graph health\n- 10 nodes, 10 types (top: CLIPLoader x1, CLIPTextEncode x1, ConditioningZeroOut x1, EmptySD3LatentImage x1) — 0 warning(s), 0 info."
+  }
+}

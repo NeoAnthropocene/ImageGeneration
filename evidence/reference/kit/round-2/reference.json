@@ -1,0 +1,10 @@
+{
+  "source": "reference/kit/round-1/image.png",
+  "basename": "ref_kit_r2.png",
+  "sha256_png": "9977f7c1b24e6a2861d110461af03ea9998019fa75952fb148c9d796d9d9487e",
+  "sha256_rgb": "8c186468e828ca90a2a8a42fbde1d3a325c1fb682b118aef05b6dd3df9d25b3b",
+  "bytes": 346399,
+  "prepared_utc": "2026-12-18T12:15:05.614+00:00",
+  "kit_setting": "reference-inputs/ref_kit_r2.png",
+  "input_stage_ms": 27.18
+}

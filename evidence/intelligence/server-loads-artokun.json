@@ -1,0 +1,26 @@
+{
+  "source": "isolated ComfyUI stderr grouped by audited completion order",
+  "jobs": [
+    {
+      "route": "artokun",
+      "stage": "still",
+      "model_load_requests": [
+        "ZImageTEModel_",
+        "Lumina2",
+        "AutoencodingEngine"
+      ],
+      "cached_nodes": []
+    },
+    {
+      "route": "artokun",
+      "stage": "video",
+      "model_load_requests": [
+        "LTXAVTEModel_",
+        "CausalDiffusionVAE",
+        "LTXAV",
+        "CausalDiffusionVAE"
+      ],
+      "cached_nodes": []
+    }
+  ]
+}

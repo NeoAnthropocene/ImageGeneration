@@ -1,0 +1,85 @@
+{
+  "log_source": "isolated server stderr, extracted after shutdown",
+  "capture": "load-request, preparation and prompt completion lines grouped in verified history order",
+  "vram_free_before_warmup": 15767437312,
+  "vram_free_after_warmup": 8240123472,
+  "runs": [
+    {
+      "route": "warm-up",
+      "seed": 63100,
+      "server_ms": 4908,
+      "events": [
+        "Requested to load ZImageTEModel_",
+        "Model ZImageTEModel_ prepared for dynamic VRAM loading. 7671MB Staged. 0 patches attached. Force pre-loaded 145 weights: 383 KB.",
+        "Requested to load Lumina2",
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Requested to load AutoencodingEngine",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 4.91 seconds"
+      ]
+    },
+    {
+      "route": "fresh",
+      "seed": 63101,
+      "server_ms": 3368,
+      "events": [
+        "Model ZImageTEModel_ prepared for dynamic VRAM loading. 7671MB Staged. 0 patches attached. Force pre-loaded 145 weights: 383 KB.",
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 3.37 seconds"
+      ]
+    },
+    {
+      "route": "fresh",
+      "seed": 63102,
+      "server_ms": 927,
+      "events": [
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 0.93 seconds"
+      ]
+    },
+    {
+      "route": "fresh",
+      "seed": 63103,
+      "server_ms": 913,
+      "events": [
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 0.91 seconds"
+      ]
+    },
+    {
+      "route": "Euler control",
+      "seed": 63101,
+      "server_ms": 3868,
+      "events": [
+        "Requested to load ZImageTEModel_",
+        "Model ZImageTEModel_ prepared for dynamic VRAM loading. 7671MB Staged. 0 patches attached. Force pre-loaded 145 weights: 383 KB.",
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 3.87 seconds"
+      ]
+    },
+    {
+      "route": "Euler control",
+      "seed": 63102,
+      "server_ms": 930,
+      "events": [
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 0.93 seconds"
+      ]
+    },
+    {
+      "route": "Euler control",
+      "seed": 63103,
+      "server_ms": 933,
+      "events": [
+        "Model Lumina2 prepared for dynamic VRAM loading. 5888MB Staged. 0 patches attached. Force pre-loaded 205 weights: 2087 KB.",
+        "Model AutoencodingEngine prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 108 weights: 182 KB.",
+        "Prompt executed in 0.93 seconds"
+      ]
+    }
+  ]
+}

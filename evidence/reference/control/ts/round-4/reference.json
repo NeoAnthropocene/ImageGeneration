@@ -1,0 +1,9 @@
+{
+  "source": "reference/control/ts/round-3/image.png",
+  "basename": "ref_control_ts_r4.png",
+  "sha256_png": "bf7101b9c0fd30089e4b767cfaabbfed0e5cb86c1195a033c8f7290a61df355c",
+  "sha256_rgb": "91cc24ad4c75e0d5a5107ecbd83be34dfb899ce39e8a540e7d747aedf882c515",
+  "bytes": 383422,
+  "prepared_utc": "2026-12-18T12:17:04.299+00:00",
+  "input_stage_ms": 21.25
+}

@@ -1,0 +1,30 @@
+{
+  "route": "kit",
+  "round": 4,
+  "prior_png": "agent-comparison/evidence/revisions/kit/round-3/image.png",
+  "native_calls": 0,
+  "native_attempts": [],
+  "direct_metadata_attempts": [
+    {
+      "path": "agent-comparison/work/revisions-kit/recipes/brief/card.json",
+      "status": "ok"
+    },
+    {
+      "path": "agent-comparison/evidence/revisions/kit/round-3/settings.json",
+      "status": "ok"
+    }
+  ],
+  "errors": [],
+  "graph_changes": [
+    {
+      "node_id": "5",
+      "input": "text",
+      "before": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged cobalt-blue shadow diagonally to the right across the charcoal slate. Keep the right half open so the blue shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt-blue core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props.",
+      "after": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the charcoal slate. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props."
+    }
+  ],
+  "prior_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged cobalt-blue shadow diagonally to the right across the charcoal slate. Keep the right half open so the blue shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt-blue core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props.",
+  "new_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the charcoal slate. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props.",
+  "seed": 63102,
+  "image_observation": "A whole yellow lemon is left of the blue glass bottle on charcoal slate, with a narrow visible gap and separate rightward shadows."
+}

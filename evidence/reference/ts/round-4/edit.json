@@ -1,0 +1,28 @@
+{
+  "route": "ts",
+  "round": 4,
+  "prior_png": "agent-comparison/evidence/reference/ts/round-3/image.png",
+  "prior_png_sha256": "9cf9c53c2aa6c27252ed9949f341a46cad1fc31dc525f7b15a12a8f07bd27481",
+  "prior_png_viewed": true,
+  "reference_input": "ref_ts_r4.png",
+  "denoise": 0.65,
+  "seed": 63102,
+  "graph_changes": [
+    "4.text",
+    "10.image"
+  ],
+  "prior_positive_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal-gray slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between the lemon and the bottle. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the dark charcoal slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+  "positive_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of matte charcoal-gray slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between the lemon and the bottle. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the dark charcoal slate to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people.",
+  "native_calls": 1,
+  "native_errors": [],
+  "direct_metadata_calls": 0,
+  "direct_metadata_errors": [],
+  "attempts": [
+    {
+      "session": "sdk.session",
+      "operation": "build_sdk",
+      "status": "ok",
+      "build_http": []
+    }
+  ]
+}

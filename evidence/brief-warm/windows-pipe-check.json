@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-18T07:16:47.674+00:00",
+  "subprocess": {
+    "exit_code": 0,
+    "version_confirmed": true,
+    "elapsed_ms": 862.49
+  },
+  "invoked": "python313/Scripts/comfy.exe --version",
+  "history_count": 0,
+  "queue_empty": true,
+  "sandbox": "allow named pipes via scoped escalation"
+}

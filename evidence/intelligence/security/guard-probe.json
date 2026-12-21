@@ -1,0 +1,9 @@
+{
+  "external_tcp": "ERR_ARTOKUN_NETWORK_DENIED",
+  "other_loopback": "ERR_ARTOKUN_NETWORK_DENIED",
+  "dns": "ERR_ARTOKUN_NETWORK_DENIED",
+  "listener": "ERR_ARTOKUN_NETWORK_DENIED",
+  "child": "ERR_ACCESS_DENIED",
+  "outside_fs": "ERR_ACCESS_DENIED",
+  "allowed_loopback": 200
+}

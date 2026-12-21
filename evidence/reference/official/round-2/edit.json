@@ -1,0 +1,38 @@
+{
+  "route": "official",
+  "round": 2,
+  "prior_graph": "evidence/reference/official/round-1/graph.json",
+  "prior_png": "evidence/reference/official/round-1/image.png",
+  "prior_png_sha256": "5fd49da26692674d4201774ae1dd71d8623c867f691e1270bc3ed765f98afa0c",
+  "prior_png_observation": "The dark cobalt rim and cool blue glass are visible with a blue-green caustic inside the rightward shadow. Pink stone still fills the foreground and background.",
+  "prior_prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of honed pale blush-pink limestone. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped cast shadow with a vivid cobalt blue caustic on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, subtle stone pores, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+  "new_prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped cast shadow with a vivid cobalt blue caustic on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+  "reference_input": "ref_official_r2.png",
+  "denoise": 0.65,
+  "seed": 63102,
+  "graph_changes": {
+    "5.inputs.text": {
+      "before": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of honed pale blush-pink limestone. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped cast shadow with a vivid cobalt blue caustic on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, subtle stone pores, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+      "after": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped cast shadow with a vivid cobalt blue caustic on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props."
+    },
+    "11.inputs.image": {
+      "before": "ref_official_r1.png",
+      "after": "ref_official_r2.png"
+    }
+  },
+  "native_calls": {
+    "validate_workflow": 1
+  },
+  "native_attempts": 1,
+  "direct_metadata_attempts": 0,
+  "errors": [],
+  "validation": {
+    "content": [
+      {
+        "text": "{\n  \"workflow\": \"authored.json\",\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"partner_nodes\": [],\n  \"spends_credits\": false,\n  \"object_info_source\": {\n    \"mode\": \"local\",\n    \"host\": \"127.0.0.1\",\n    \"port\": 18765\n  }\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

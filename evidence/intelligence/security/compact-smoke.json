@@ -1,0 +1,29 @@
+{
+  "server_version": "0.52.214",
+  "native_compact_surface": [
+    "list_tools",
+    "describe_tool",
+    "call_tool"
+  ],
+  "smoke": {
+    "3": "comfyui-mcp tool catalog \u2014 4 of 4 tools. Workflow: pick a tool \u2192 describe_tool {\"name\": ...} for its parameters \u2192 call_tool {\"name\": ..., \"args\": {...}}.\n## workflows (1)\n- get_system_stats: Inspect the connected ComfyUI server: what it is running on, what it has logged, and whether it is healthy enough to dispatch work to.\n\n## workflow-authoring (3)\n- visualize_workflow: DRAW a diagram of, or convert, workflow JSON you PASS IN (a JSON string or object) \u2014 it does NOT read the user's live canvas, so for 'show me what's on the can\u2026\n- create_workflow: Author and check ComfyUI workflow JSON.\n- get_workflow: Return, list, summarize or query a SAVE",
+    "4": "# get_workflow  (category: workflow-authoring)\n\nReturn, list, summarize or query a SAVED workflow FILE \u2014 files on disk, named from the library or given as a path/JSON \u2014 NOT the graph open on the user's canvas (that is panel_graph_outline). Every action here is READ-ONLY; saving and locking are save_workflow. Driven by the `action` parameter:\n- action:\"get\" \u2014 the full JSON of one saved workflow FILE named from the library. Defaults to converted API format; pass format:'ui' for the raw on-disk UI JSON. Use action:\"analyze\" instead if you just need to UNDERSTAND the workflow \u2014 it returns a structured summary without flooding context with JSON. U",
+    "5": "Found 1 workflow(s) \u2014 each name below is what get_workflow (action:\"get\" / \"analyze\" / \"query\") takes as `filename`. Every name here sits at the library root, which this listing cannot tell apart from a subfolder read that did not happen: the usual reading is that the library has no workflow subfolders, and the other one is that something besides that ComfyUI's userdata API answered. If its sidebar DOES show folders, it is the second \u2014 check the URL/port.\n\n1. benchmark.json",
+    "6": "2 match(es) of 2 in scope (graph: 2 nodes) \u00b7 traversal\n#1 EmptyImage \u00b7 width=64 height=64 batch_size=1 color=0  \u2192 2\n#2 SaveImage \u00b7 filename_prefix=probe  \u2190 images:1",
+    "7": "{\n  \"count\": 1,\n  \"nodes\": [\n    {\n      \"name\": \"EmptyImage\",\n      \"display_name\": \"Empty Image\",\n      \"category\": \"image\",\n      \"description\": \"\",\n      \"input_required\": {\n        \"width\": \"INT\",\n        \"height\": \"INT\",\n        \"batch_size\": \"INT\",\n        \"color\": \"INT\"\n      },\n      \"input_optional\": {},\n      \"output_types\": [\n        \"IMAGE\"\n      ],\n      \"output_names\": [\n        \"IMAGE\"\n      ]\n    }\n  ],\n  \"hint\": \"Structural summary (enum dropdown values collapsed to counts). Pass verbose=true for full definitions including dropdown values.\"\n}",
+    "8": "{\n  \"workflow\": {\n    \"1\": {\n      \"class_type\": \"EmptyImage\",\n      \"inputs\": {\n        \"width\": 96,\n        \"height\": 64,\n        \"batch_size\": 1,\n        \"color\": 0\n      }\n    },\n    \"2\": {\n      \"class_type\": \"SaveImage\",\n      \"inputs\": {\n        \"images\": [\n          \"1\",\n          0\n        ],\n        \"filename_prefix\": \"probe\"\n      }\n    }\n  },\n  \"added_node_ids\": []\n}",
+    "9": "## Static workflow checks passed\n\nNo issues found by the static checks. Custom-node VALIDATE_INPUTS callbacks and runtime requirements were NOT verified (ComfyUI runs those only when the prompt is queued), so this is not a guarantee the workflow will execute.\n\n### Graph health\n- 2 nodes, 2 types (top: EmptyImage x1, SaveImage x1) \u2014 0 warning(s), 0 info."
+  },
+  "bridge_requests": [
+    "GET /api/userdata",
+    "GET /api/userdata/workflows%2Fbenchmark.json",
+    "GET /object_info",
+    "GET /system_stats"
+  ],
+  "wrapper_denials": [
+    "Only the benchmark workflow is available by filename",
+    "File paths and remote sources are denied",
+    "Action denied: get_system_stats",
+    "Tool denied: enqueue_workflow"
+  ]
+}

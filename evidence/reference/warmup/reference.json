@@ -1,0 +1,8 @@
+{
+  "source": "isolated unscored calibration input",
+  "basename": "ref_unscored_input.png",
+  "sha256_png": "4f034c4d70fb0affefb0c2cf441b4aade0bd745e9c44e7367be775fc012f6749",
+  "sha256_rgb": "e4695c360446e80af967eae51e3aa6ac90c3addca02461ef2a86f0ff56074211",
+  "bytes": 2079,
+  "prepared_utc": "2026-12-18T12:05:08.826+00:00"
+}

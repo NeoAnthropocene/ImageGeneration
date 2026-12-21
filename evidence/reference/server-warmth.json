@@ -1,0 +1,292 @@
+{
+  "log_source": "isolated ComfyUI stderr, verified job order",
+  "jobs": [
+    {
+      "mode": "warmup",
+      "route": "ts",
+      "round": 0,
+      "model_load_requests": [
+        "AutoencodingEngine",
+        "ZImageTEModel_",
+        "Lumina2"
+      ],
+      "cached_nodes": []
+    },
+    {
+      "mode": "main",
+      "route": "ts",
+      "round": 1,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "ts",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "ts",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "ts",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "official",
+      "round": 1,
+      "model_load_requests": [
+        "ZImageTEModel_",
+        "Lumina2"
+      ],
+      "cached_nodes": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "official",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "official",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "official",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "kit",
+      "round": 1,
+      "model_load_requests": [
+        "ZImageTEModel_"
+      ],
+      "cached_nodes": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "kit",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "kit",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "main",
+      "route": "kit",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "ts",
+      "round": 1,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "ts",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "ts",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "ts",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "official",
+      "round": 1,
+      "model_load_requests": [
+        "ZImageTEModel_",
+        "Lumina2"
+      ],
+      "cached_nodes": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "official",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "official",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "official",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "kit",
+      "round": 1,
+      "model_load_requests": [
+        "ZImageTEModel_"
+      ],
+      "cached_nodes": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "kit",
+      "round": 2,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "kit",
+      "round": 3,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "mode": "control",
+      "route": "kit",
+      "round": 4,
+      "model_load_requests": [],
+      "cached_nodes": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  ]
+}

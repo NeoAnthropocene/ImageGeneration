@@ -1,0 +1,9 @@
+{
+  "source": "reference/control/official/round-1/image.png",
+  "basename": "ref_control_official_r2.png",
+  "sha256_png": "1268558252f7b34a94df9b46a3f452a2969c6c57b21c598ac77bc9b69f5e5cb8",
+  "sha256_rgb": "6c1b59a55d57cbf9035a1b159022f944115f532b5394ea10c90229e453416759",
+  "bytes": 328481,
+  "prepared_utc": "2026-12-18T12:17:31.614+00:00",
+  "input_stage_ms": 18.07
+}

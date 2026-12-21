@@ -1,0 +1,318 @@
+{
+  "still": {
+    "archived_native_calls": {
+      "call_tool": 7,
+      "list_tools": 1,
+      "describe_tool": 2
+    },
+    "error_results": 0,
+    "metadata_bridge_requests": 11,
+    "sessions": 5,
+    "protocol_messages": 15,
+    "batches": [
+      {
+        "file": "still-convert.receipt.json",
+        "sha256": "ad50bbc95835062278b40c2392cc41110ea03a4389548a47148b0589e89b41c0",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "strip"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "query"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 3
+      },
+      {
+        "file": "still-discover.receipt.json",
+        "sha256": "719bc3d8d38c51fc0a0075daa1fe07201f4f3dd47759cfaeac779402286b7c3d",
+        "operations": [
+          {
+            "mode": "list_tools",
+            "tool": null,
+            "action": null
+          },
+          {
+            "mode": "describe_tool",
+            "tool": "get_workflow",
+            "action": null
+          },
+          {
+            "mode": "describe_tool",
+            "tool": "create_workflow",
+            "action": null
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 0
+      },
+      {
+        "file": "still-inspect.receipt.json",
+        "sha256": "10a500505f72db90163dd282faac19662232fca6831a44c7b3d1ab6796c34f99",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "analyze"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "strip"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 5
+      },
+      {
+        "file": "still-normalize.receipt.json",
+        "sha256": "80766218a34b4b0811ea6def533ee7431d2e166c5162ba9ac8cae177d3d6c679",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "strip"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 2
+      },
+      {
+        "file": "still-validate.receipt.json",
+        "sha256": "988ea32929915da353becb51e4d1a1174b26f716a54659d171984c530eb0d300",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "validate"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      }
+    ]
+  },
+  "video": {
+    "archived_native_calls": {
+      "call_tool": 28,
+      "list_tools": 1,
+      "describe_tool": 3
+    },
+    "error_results": 0,
+    "metadata_bridge_requests": 5,
+    "sessions": 5,
+    "protocol_messages": 15,
+    "batches": [
+      {
+        "file": "video-author.receipt.json",
+        "sha256": "b8ae60b26a8be3cbbcf8e6b1c7ada9185a2fe67bae90198bbfe1656b80286090",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "modify"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      },
+      {
+        "file": "video-discover.receipt.json",
+        "sha256": "208115eee09b5946317dd65ef41d5523e3ad72d89004dfdbbf84a17679c87003",
+        "operations": [
+          {
+            "mode": "list_tools",
+            "tool": null,
+            "action": null
+          },
+          {
+            "mode": "describe_tool",
+            "tool": "create_workflow",
+            "action": null
+          },
+          {
+            "mode": "describe_tool",
+            "tool": "visualize_workflow",
+            "action": null
+          },
+          {
+            "mode": "describe_tool",
+            "tool": "get_workflow",
+            "action": null
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      },
+      {
+        "file": "video-final.receipt.json",
+        "sha256": "be407d91bf2275fc1a9564fd6aa6918429131dade075340a5b637fda7e78651f",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "validate"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      },
+      {
+        "file": "video-schema.receipt.json",
+        "sha256": "ce427e90b10e05de78544577609b33595756319fbb4a5f95365a6a11c8660b7b",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "node_info"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      },
+      {
+        "file": "video-validate.receipt.json",
+        "sha256": "88ff401d06428189b41935f13a800cf08860fca92e23fc781ff7289a3238c024",
+        "operations": [
+          {
+            "mode": "call_tool",
+            "tool": "create_workflow",
+            "action": "validate"
+          },
+          {
+            "mode": "call_tool",
+            "tool": "get_workflow",
+            "action": "strip"
+          }
+        ],
+        "mcp_error_results": 0,
+        "metadata_bridge_requests": 1
+      }
+    ]
+  }
+}

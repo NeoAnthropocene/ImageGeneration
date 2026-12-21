@@ -1,0 +1,39 @@
+{
+  "method": "Artokun compact create_workflow",
+  "round": 2,
+  "prior_graph": "agent-comparison\\work\\fill-suite\\reference\\round-1\\graph.json",
+  "prior_image": "agent-comparison\\evidence\\artokun\\reference\\round-1\\image.png",
+  "reference_basename": "ref_artokun_r2.png",
+  "observation": "R1 shows cobalt-blue glass concentrated around the rim, visible blue caustics, a brass leaf, and an unchanged pale stone scene. The slate replaces the entire stone plane beneath the bottle and shadow.",
+  "prior_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "new_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "seed_binding": "8.seed",
+  "seed": 63102,
+  "denoise": 0.65,
+  "output_prefix": "emerald-pear",
+  "operations": [
+    {
+      "op": "set_input",
+      "node_id": "5",
+      "input_name": "text",
+      "value": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects."
+    },
+    {
+      "op": "set_input",
+      "node_id": "11",
+      "input_name": "image",
+      "value": "ref_artokun_r2.png"
+    }
+  ],
+  "tool_calls": [
+    "create_workflow modify",
+    "create_workflow validate"
+  ],
+  "harness_errors": [
+    "First validation passed, but the local receipt reader expected JSON. It was changed to read the native Markdown verdict, and modify and validate were repeated. First receipts are saved."
+  ],
+  "validation": {
+    "valid": true,
+    "text": "## Static workflow checks passed\n\nNo issues found by the static checks. Custom-node VALIDATE_INPUTS callbacks and runtime requirements were NOT verified (ComfyUI runs those only when the prompt is queued), so this is not a guarantee the workflow will execute.\n\n### Graph health\n- 11 nodes, 11 types (top: CLIPLoader x1, CLIPTextEncode x1, ConditioningZeroOut x1, KSampler x1) \u2014 0 warning(s), 0 info."
+  }
+}
