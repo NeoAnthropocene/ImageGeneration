@@ -1,0 +1,80 @@
+{
+  "route": "kit",
+  "round": 2,
+  "seed": 63102,
+  "unscored": false,
+  "prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged cobalt-blue shadow diagonally to the right across the charcoal slate. Keep the right half open so the blue shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt-blue core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+  "previous_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged cobalt-blue shadow diagonally to the right across the pink stone. Keep the right half open so the blue shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt-blue core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+  "submitted_utc": "2026-12-18T11:54:19.603+00:00",
+  "queued_utc": "2026-12-18T11:54:19.739+00:00",
+  "started_utc": "2026-12-18T11:54:19.739+00:00",
+  "ended_utc": "2026-12-18T11:54:21.346+00:00",
+  "prompt_id": "536f65af-a72a-4155-91e3-51565c5aa9a1",
+  "server_ms": 1607,
+  "native_tool_ms": 2250.02,
+  "setup_ms": 148.96,
+  "setup_repeated": true,
+  "setup_operations": [
+    "initialize",
+    "notifications/initialized"
+  ],
+  "preflight_tool": "show_recipe",
+  "preflight_tool_ms": 0.9,
+  "render_tool": "generate",
+  "graph_match": true,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "source_filename": "revisions_kit_00002_.png",
+  "sha256_rgb": "200db8aee92cf54513884ceff1e50238d710ec809bc2b5a65aa71c43847a0fb5",
+  "sha256_png": "1390258ec561fb0c3716ec6878923a84d9965f8e9c3e2dd8c6fd9042e43ee084",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "queued 1 job(s) of brief\ndone 1/1, seed 63102, 1.6 s: <workspace>\\agent-comparison\\work\\revisions-kit\\outputs\\brief\\20261218-125419-01-536f65af.png"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 20.65
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 24.72
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 17.5
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.84
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.78
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 25.03
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 15.76
+    }
+  ],
+  "cold_vram_free": null,
+  "warmed_vram_free": null,
+  "handoff_sha256": "42b653c340a5b806d8051b372c1efbd4339b3bb53669041064f6ab1995e092b8"
+}

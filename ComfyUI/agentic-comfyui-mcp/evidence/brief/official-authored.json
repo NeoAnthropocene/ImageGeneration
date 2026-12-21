@@ -1,0 +1,112 @@
+{
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "z_image_turbo_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_3_4b.safetensors",
+        "type": "lumina2"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "ae.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "text": "Square editorial product photograph on a seamless slab of honed pale blush-pink limestone. One upright perfume bottle stands left of center, its entire silhouette visible with breathing room. The bottle is a pear made of thick, translucent emerald-green glass: a plump rounded lower body tapers gracefully to a narrow neck, and a small flattened base rests directly on the stone. One elongated sculpted brass leaf plugs the neck as the stopper, angled slightly upward, with one fine central vein and a clear tip. The glass front is completely bare and unlettered. Hard, low afternoon sunlight enters from the left. From the bottle's foot a long, crisp, distinctly emerald-green cast shadow stretches to the right over the pink stone, colored by sunlight passing through the glass. The shadow is fully in frame and is the second strong shape in the composition. Slightly elevated three-quarter camera view, fine pores in the matte stone, a bright rim of reflected sunlight along the curved glass and the fine brushed grain of the brass. Clean luxury still life with the bottle as the only object. No labels, lettering, logos, people or hands."
+      }
+    },
+    "5": {
+      "class_type": "ConditioningZeroOut",
+      "inputs": {
+        "conditioning": [
+          "4",
+          0
+        ]
+      }
+    },
+    "6": {
+      "class_type": "EmptySD3LatentImage",
+      "inputs": {
+        "width": 512,
+        "height": 512,
+        "batch_size": 1
+      }
+    },
+    "7": {
+      "class_type": "ModelSamplingAuraFlow",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "shift": 3.0
+      }
+    },
+    "8": {
+      "class_type": "KSampler",
+      "inputs": {
+        "model": [
+          "7",
+          0
+        ],
+        "positive": [
+          "4",
+          0
+        ],
+        "negative": [
+          "5",
+          0
+        ],
+        "latent_image": [
+          "6",
+          0
+        ],
+        "seed": 63101,
+        "steps": 9,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1.0
+      }
+    },
+    "9": {
+      "class_type": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "8",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "10": {
+      "class_type": "SaveImage",
+      "inputs": {
+        "images": [
+          "9",
+          0
+        ],
+        "filename_prefix": "brief_official"
+      }
+    }
+  },
+  "seed_binding": "8.seed"
+}

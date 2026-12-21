@@ -1,0 +1,364 @@
+{
+  "started_utc": "2026-12-18T07:15:08.520+00:00",
+  "finished_utc": "2026-12-18T07:15:42.924+00:00",
+  "system": {
+    "system": {
+      "os": "win32",
+      "ram_total": 102556131328,
+      "ram_free": 58572890112,
+      "comfyui_version": "0.49.0",
+      "required_frontend_version": "1.61.21",
+      "installed_templates_version": "0.11.135",
+      "required_templates_version": "0.11.135",
+      "comfy_package_versions": [
+        {
+          "name": "comfyui-frontend-package",
+          "installed": "1.61.21",
+          "required": "1.61.21"
+        },
+        {
+          "name": "comfyui-workflow-templates",
+          "installed": "0.11.135",
+          "required": "0.11.135"
+        },
+        {
+          "name": "comfyui-embedded-docs",
+          "installed": "0.5.20",
+          "required": "0.5.20"
+        },
+        {
+          "name": "comfy-aimdo",
+          "installed": "0.6.2",
+          "required": "0.6.2"
+        },
+        {
+          "name": "comfy-kitchen",
+          "installed": "0.2.44",
+          "required": "0.2.44"
+        }
+      ],
+      "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+      "pytorch_version": "2.13.0+cu130",
+      "embedded_python": false,
+      "deploy_environment": "local-git",
+      "argv": [
+        "main.py",
+        "--listen",
+        "127.0.0.1",
+        "--port",
+        "18765",
+        "--base-directory",
+        "<workspace>/agent-comparison/work/warm-server",
+        "--models-directory",
+        "<workspace>/models",
+        "--output-directory",
+        "<workspace>/agent-comparison/work/warm-server/output",
+        "--offline",
+        "--disable-all-custom-nodes",
+        "--disable-assets",
+        "--disable-product-tips",
+        "--disable-auto-launch"
+      ]
+    },
+    "devices": [
+      {
+        "name": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+        "type": "cuda",
+        "index": 0,
+        "vram_total": 17094475776,
+        "vram_free": 15767437312,
+        "torch_vram_total": 0,
+        "torch_vram_free": 0
+      }
+    ]
+  },
+  "skill_files_verified": 48,
+  "mcp_source_sha256": "d921967f1a68b1c4a4402d77d88b074e30cd72b334f0f95f9cce180c795ad8dc",
+  "regression_scope": "Three model searches and ten node lookups covering the prior failure pattern; exact historic argument strings were not retained.",
+  "legacy_setup_ms": 1075.46,
+  "fixed_setup_ms": 3269.33,
+  "legacy_missing_cli": true,
+  "workspace_cli": "python313/Scripts/comfy.exe",
+  "workspace_interpreter": "python313/Scripts/python.exe",
+  "legacy": [
+    {
+      "tool": "models",
+      "args": {
+        "query": "z_image_turbo",
+        "folder": "diffusion_models"
+      },
+      "error": true,
+      "elapsed_ms": 626.92,
+      "result_sha256": "a07599a6fa7647516b83aad28d941591bad1169a3951725b5ef9fec17343737a"
+    },
+    {
+      "tool": "models",
+      "args": {
+        "query": "qwen_3_4b",
+        "folder": "text_encoders"
+      },
+      "error": true,
+      "elapsed_ms": 510.91,
+      "result_sha256": "a07599a6fa7647516b83aad28d941591bad1169a3951725b5ef9fec17343737a"
+    },
+    {
+      "tool": "models",
+      "args": {
+        "query": "ae.safetensors",
+        "folder": "vae"
+      },
+      "error": true,
+      "elapsed_ms": 529.64,
+      "result_sha256": "a07599a6fa7647516b83aad28d941591bad1169a3951725b5ef9fec17343737a"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "UNETLoader"
+      },
+      "error": true,
+      "elapsed_ms": 850.1,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "CLIPLoader"
+      },
+      "error": true,
+      "elapsed_ms": 894.03,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "VAELoader"
+      },
+      "error": true,
+      "elapsed_ms": 906.02,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "CLIPTextEncode"
+      },
+      "error": true,
+      "elapsed_ms": 882.18,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "ConditioningZeroOut"
+      },
+      "error": true,
+      "elapsed_ms": 870.51,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "EmptySD3LatentImage"
+      },
+      "error": true,
+      "elapsed_ms": 888.94,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "ModelSamplingAuraFlow"
+      },
+      "error": true,
+      "elapsed_ms": 903.89,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "KSampler"
+      },
+      "error": true,
+      "elapsed_ms": 877.86,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "VAEDecode"
+      },
+      "error": true,
+      "elapsed_ms": 922.16,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "SaveImage"
+      },
+      "error": true,
+      "elapsed_ms": 906.4,
+      "result_sha256": "86cd98000e752f8ee9c3116870238828e22a783654b886e9252b10b737e5ebf6"
+    }
+  ],
+  "fixed": [
+    {
+      "tool": "models",
+      "args": {
+        "query": "z_image_turbo",
+        "folder": "diffusion_models"
+      },
+      "error": false,
+      "elapsed_ms": 1360.22,
+      "result_sha256": "a4083233341249bcd8a8e8a2f8e0c75f8b8f600ec2967eb8e766574916938f23"
+    },
+    {
+      "tool": "models",
+      "args": {
+        "query": "qwen_3_4b",
+        "folder": "text_encoders"
+      },
+      "error": false,
+      "elapsed_ms": 1207.96,
+      "result_sha256": "0989af51cde6fc14f614a78374da6e4236fd8b520af662f045880d4dff0d300b"
+    },
+    {
+      "tool": "models",
+      "args": {
+        "query": "ae.safetensors",
+        "folder": "vae"
+      },
+      "error": false,
+      "elapsed_ms": 1241.98,
+      "result_sha256": "ddf94453fa211accf802a6f48f256b04f38957288a95e2edfba34aa5003f6dcb"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "UNETLoader"
+      },
+      "error": false,
+      "elapsed_ms": 3477.74,
+      "result_sha256": "2736e7a57212ed3c9b6c249cdd66178b6b3186a714d3c72b2d3f8e1522c4221d"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "CLIPLoader"
+      },
+      "error": false,
+      "elapsed_ms": 1207.07,
+      "result_sha256": "e9521df125036b51236dac129e2df1ab9864b8e441e68a8aebe7acfe1f2b241c"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "VAELoader"
+      },
+      "error": false,
+      "elapsed_ms": 1193.03,
+      "result_sha256": "7bc36482937a7aa13fcdc46ff67fb462733efefcfba812a8974ff37325eb7462"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "CLIPTextEncode"
+      },
+      "error": false,
+      "elapsed_ms": 1220.58,
+      "result_sha256": "ff59eefa1deb1fb9e1bd1063b4203b960495ec2132d6e95904b331cfdcd81843"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "ConditioningZeroOut"
+      },
+      "error": false,
+      "elapsed_ms": 1203.18,
+      "result_sha256": "9e9b62938e1d3ed04e0c5b2bf15108181b722d3ccd7f18fd97fbca214b56066d"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "EmptySD3LatentImage"
+      },
+      "error": false,
+      "elapsed_ms": 1196.68,
+      "result_sha256": "7eb58a7ba9de5f737367afce826f87cf06d71952f6a5aa72a953afe002d02be4"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "ModelSamplingAuraFlow"
+      },
+      "error": false,
+      "elapsed_ms": 1201.06,
+      "result_sha256": "c7ecbb85832a20b153ef89e1ac00e7a1b20bdd21e59688c31ba4f0c9be15398c"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "KSampler"
+      },
+      "error": false,
+      "elapsed_ms": 1171.77,
+      "result_sha256": "7821207b17b345865c48925005eeb968dd4f33f89bb7d9ed36c1bcda4b2b84ec"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "VAEDecode"
+      },
+      "error": false,
+      "elapsed_ms": 1190.04,
+      "result_sha256": "ab30ac2b0ce8317991c819d6abad3514a6530a1de593ece97dfbe599c06d7ebf"
+    },
+    {
+      "tool": "nodes",
+      "args": {
+        "action": "get",
+        "name": "SaveImage"
+      },
+      "error": false,
+      "elapsed_ms": 1168.04,
+      "result_sha256": "f49e3e0a90102c2cd561f629b58ebdef4b5495b7352bad1a5fa4750ddf79fc5b"
+    }
+  ],
+  "validation": {
+    "tool": "validate_workflow",
+    "args": {
+      "workflow_path": "authored.json"
+    },
+    "error": false,
+    "elapsed_ms": 1197.67,
+    "result_sha256": "1e13ead891add90695ee9e421dabe507696a4af108236e6adf03db0ba05c4d20",
+    "valid": true
+  },
+  "async_cli_subprocess": {
+    "error": "PermissionError",
+    "winerror": 5,
+    "elapsed_ms": 0.53
+  },
+  "history_count": 0,
+  "queue_empty": true
+}

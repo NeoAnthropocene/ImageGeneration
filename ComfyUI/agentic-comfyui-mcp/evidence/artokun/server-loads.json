@@ -1,0 +1,125 @@
+{
+  "jobs": [
+    {
+      "series": "swatches",
+      "index": "669933",
+      "requested_models": []
+    },
+    {
+      "series": "swatches",
+      "index": "993366",
+      "requested_models": []
+    },
+    {
+      "series": "swatches",
+      "index": "336699",
+      "requested_models": []
+    },
+    {
+      "series": "swatches",
+      "index": "cc6633",
+      "requested_models": []
+    },
+    {
+      "series": "fox",
+      "index": "47000",
+      "requested_models": [
+        "ZImageTEModel_",
+        "Lumina2",
+        "AutoencodingEngine"
+      ]
+    },
+    {
+      "series": "fox",
+      "index": "47001",
+      "requested_models": []
+    },
+    {
+      "series": "fox",
+      "index": "47002",
+      "requested_models": []
+    },
+    {
+      "series": "fox",
+      "index": "47003",
+      "requested_models": []
+    },
+    {
+      "series": "brief",
+      "index": "63101",
+      "requested_models": [
+        "ZImageTEModel_"
+      ]
+    },
+    {
+      "series": "brief",
+      "index": "63102",
+      "requested_models": []
+    },
+    {
+      "series": "brief",
+      "index": "63103",
+      "requested_models": []
+    },
+    {
+      "series": "revisions",
+      "index": "1",
+      "requested_models": []
+    },
+    {
+      "series": "revisions",
+      "index": "2",
+      "requested_models": []
+    },
+    {
+      "series": "revisions",
+      "index": "3",
+      "requested_models": []
+    },
+    {
+      "series": "revisions",
+      "index": "4",
+      "requested_models": []
+    },
+    {
+      "series": "reference",
+      "index": "1",
+      "requested_models": []
+    },
+    {
+      "series": "reference",
+      "index": "2",
+      "requested_models": []
+    },
+    {
+      "series": "reference",
+      "index": "3",
+      "requested_models": []
+    },
+    {
+      "series": "reference",
+      "index": "4",
+      "requested_models": []
+    },
+    {
+      "series": "matched",
+      "index": "1",
+      "requested_models": []
+    },
+    {
+      "series": "matched",
+      "index": "2",
+      "requested_models": []
+    },
+    {
+      "series": "matched",
+      "index": "3",
+      "requested_models": []
+    },
+    {
+      "series": "matched",
+      "index": "4",
+      "requested_models": []
+    }
+  ]
+}

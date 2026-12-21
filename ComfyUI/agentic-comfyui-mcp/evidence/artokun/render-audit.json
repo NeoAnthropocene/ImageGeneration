@@ -1,0 +1,342 @@
+{
+  "complete": true,
+  "serial_jobs": 23,
+  "counts": {
+    "swatches": 4,
+    "fox": 4,
+    "brief": 3,
+    "revisions": 4,
+    "reference": 4,
+    "matched": 4
+  },
+  "jobs": [
+    {
+      "series": "swatches",
+      "index": "669933",
+      "prompt_id": "6fd34a38-a7fc-4368-a143-0cc0ca5515e7",
+      "queue_to_success_ms": 8,
+      "host_wait_ms": 201.3,
+      "sha256_png": "3c28feecfee35546634f594bba45cef7ec02952202f3d224ab6965c77093059b",
+      "historical_rgb_comparison": {
+        "same_rgb": true,
+        "mae_rgb": 0.0
+      }
+    },
+    {
+      "series": "swatches",
+      "index": "993366",
+      "prompt_id": "861385d5-0a1d-4052-b729-379014500de8",
+      "queue_to_success_ms": 8,
+      "host_wait_ms": 48.75,
+      "sha256_png": "d9fbf30d34c4df4f42b86516f32a8a0f05430854dcbd0720481fc1fe03c01ec2",
+      "historical_rgb_comparison": {
+        "same_rgb": true,
+        "mae_rgb": 0.0
+      }
+    },
+    {
+      "series": "swatches",
+      "index": "336699",
+      "prompt_id": "e0e13ca2-da7e-4c63-a60a-f9280fda45e4",
+      "queue_to_success_ms": 8,
+      "host_wait_ms": 155.09,
+      "sha256_png": "8dda0dc972a618f87e48886c0b6cf7292183b78b31f22deba9d2a5d3732df7d9",
+      "historical_rgb_comparison": {
+        "same_rgb": true,
+        "mae_rgb": 0.0
+      }
+    },
+    {
+      "series": "swatches",
+      "index": "cc6633",
+      "prompt_id": "53ba96c8-3a4a-4c82-9a6a-07ffb670566e",
+      "queue_to_success_ms": 8,
+      "host_wait_ms": 45.34,
+      "sha256_png": "83fa1e4e2db7821c74f003fdab97eeb643e54992847e8623f97368d6afaac52f",
+      "historical_rgb_comparison": {
+        "same_rgb": true,
+        "mae_rgb": 0.0
+      }
+    },
+    {
+      "series": "fox",
+      "index": "47000",
+      "prompt_id": "620c642f-7210-439c-a60d-25903e442bb9",
+      "queue_to_success_ms": 5463,
+      "host_wait_ms": 5653.53,
+      "sha256_png": "1d6a4b0cc9bab9e24802e5b8de56d18705937389badc2091df7c2e637db7922e",
+      "historical_rgb_comparison": {
+        "warmup": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        }
+      }
+    },
+    {
+      "series": "fox",
+      "index": "47001",
+      "prompt_id": "d143c354-167a-457b-8c04-1d587ce11f32",
+      "queue_to_success_ms": 759,
+      "host_wait_ms": 867.51,
+      "sha256_png": "834e89e025f4369063af583d4bff01226294a005ebec9b6c76fc4e6baf4cd164",
+      "historical_rgb_comparison": {
+        "official": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "ts": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "kit": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        }
+      }
+    },
+    {
+      "series": "fox",
+      "index": "47002",
+      "prompt_id": "dd4b9e5e-4ddf-484f-92de-da6ac868bdb9",
+      "queue_to_success_ms": 760,
+      "host_wait_ms": 819.57,
+      "sha256_png": "9bb0153dbe4acca3efe1f7ba485840a2f880cc76cc8d547a32d02ff9596a114a",
+      "historical_rgb_comparison": {
+        "official": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "ts": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "kit": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        }
+      }
+    },
+    {
+      "series": "fox",
+      "index": "47003",
+      "prompt_id": "d0b1d13e-302f-41a6-86c7-e40bbf0e8911",
+      "queue_to_success_ms": 754,
+      "host_wait_ms": 767.48,
+      "sha256_png": "321cf31d2cd8897edb18450bd050fce16011f703767738177490e3ee6e00dd2f",
+      "historical_rgb_comparison": {
+        "official": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "ts": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        },
+        "kit": {
+          "same_rgb": true,
+          "mae_rgb": 0.0
+        }
+      }
+    },
+    {
+      "series": "brief",
+      "index": "63101",
+      "prompt_id": "46a47179-881f-4cfc-8d02-f6ab50c7c6ef",
+      "queue_to_success_ms": 2821,
+      "host_wait_ms": 3039.43,
+      "sha256_png": "212e5972fa604a0d7da9563562caa27c99863ca89d00381231a49d8a5367562f"
+    },
+    {
+      "series": "brief",
+      "index": "63102",
+      "prompt_id": "5c919161-3cee-470d-82cb-fa05650c771f",
+      "queue_to_success_ms": 882,
+      "host_wait_ms": 987.92,
+      "sha256_png": "5d10f69d0698147f9637f288f2b7fa8d841fc16a6557568ea3fb209db46e4d8b"
+    },
+    {
+      "series": "brief",
+      "index": "63103",
+      "prompt_id": "fadb6106-1844-4ead-b42c-47ee3bfc4301",
+      "queue_to_success_ms": 866,
+      "host_wait_ms": 891.62,
+      "sha256_png": "be4b4aa88e0ffb245d2e5cccf88eba3e5e16d17f5a0cdf02c4437ff5473d325d"
+    },
+    {
+      "series": "revisions",
+      "index": "1",
+      "prompt_id": "b0a0fcd0-84df-4e34-a663-69f9228e4858",
+      "queue_to_success_ms": 1432,
+      "host_wait_ms": 1643.25,
+      "sha256_png": "45cf0e148ad7fd27c710bf4e8699a98cdb38099ac681100daf7621bf0b7562a2",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 14.142606099446615
+      }
+    },
+    {
+      "series": "revisions",
+      "index": "2",
+      "prompt_id": "36e4131d-8a9a-49cb-bb02-5e0c2612a32d",
+      "queue_to_success_ms": 1464,
+      "host_wait_ms": 1674.05,
+      "sha256_png": "74daf266cc177927e1f602b6ef26148cd066857817354711e55b39313ef8c204",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 98.02295557657878
+      }
+    },
+    {
+      "series": "revisions",
+      "index": "3",
+      "prompt_id": "67da87ac-d7cb-4465-b6af-cfc6c25e2e28",
+      "queue_to_success_ms": 2079,
+      "host_wait_ms": 2311.18,
+      "sha256_png": "1eb1b3acdb58ddb7f105be740642842ff1c691b84d2a89457dbc54d425818a4b",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 25.3063227335612
+      }
+    },
+    {
+      "series": "revisions",
+      "index": "4",
+      "prompt_id": "3192de46-3527-4249-a90b-f727ea55125c",
+      "queue_to_success_ms": 1564,
+      "host_wait_ms": 1765.47,
+      "sha256_png": "6ceb879745764cb6c4097c60eaf71bdd6957a89d926b462e312fc1d7946a404b",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 10.167126973470053
+      }
+    },
+    {
+      "series": "reference",
+      "index": "1",
+      "prompt_id": "c011e6a9-21ee-4b8b-a06d-3422f20a5430",
+      "queue_to_success_ms": 1867,
+      "host_wait_ms": 2078.05,
+      "sha256_png": "ebf54ca0b795316cda0a863c5ec535af3b4fb086577999af2335594801efd140",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 10.106620788574219
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 17.404510498046875
+      }
+    },
+    {
+      "series": "reference",
+      "index": "2",
+      "prompt_id": "11d440ea-43c1-4d88-839a-dac272653ba5",
+      "queue_to_success_ms": 1614,
+      "host_wait_ms": 1836.46,
+      "sha256_png": "d6a0e341aa8df28e288b7653d07449c43984cdffa7a0f738086732fcf2e33d32",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 13.2296994527181
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 85.85962168375652
+      }
+    },
+    {
+      "series": "reference",
+      "index": "3",
+      "prompt_id": "105a1cc3-648b-4d8f-96d6-a590f0113a10",
+      "queue_to_success_ms": 2078,
+      "host_wait_ms": 2297.9,
+      "sha256_png": "8c95e1fd0ff393551ea58f0aa0e5ea0012e8a7f0c951bb4131f899d129b17eda",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 14.979070027669271
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 70.42093149820964
+      }
+    },
+    {
+      "series": "reference",
+      "index": "4",
+      "prompt_id": "4ab17bb4-942e-484d-8d80-adbc5162f3c7",
+      "queue_to_success_ms": 1668,
+      "host_wait_ms": 1893.93,
+      "sha256_png": "bc92b12cae704997d6f195adc1bf21e96c37b29ddc22a8fbd250055c77f4360c",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 12.466873168945312
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 59.59253946940104
+      }
+    },
+    {
+      "series": "matched",
+      "index": "1",
+      "prompt_id": "3dabfd6b-4301-4cd8-a11e-c93a490cf656",
+      "queue_to_success_ms": 1635,
+      "host_wait_ms": 1860.29,
+      "sha256_png": "45186463031491798a0b2e4bebcaa5e70b0eedd9d09f71e3387870717964892b",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 10.225252787272135
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 17.466346740722656
+      }
+    },
+    {
+      "series": "matched",
+      "index": "2",
+      "prompt_id": "f441e5d1-a6d6-4b3a-97a2-9858bf50cd39",
+      "queue_to_success_ms": 1676,
+      "host_wait_ms": 1762.87,
+      "sha256_png": "6baf0069c0a1b62ce72957a57ef7e123be0589bcf19f09aac524762eb2bc9130",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 13.748371124267578
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 85.1206283569336
+      }
+    },
+    {
+      "series": "matched",
+      "index": "3",
+      "prompt_id": "86a0ce91-2e12-4b6d-9a1b-7f832dff9658",
+      "queue_to_success_ms": 1756,
+      "host_wait_ms": 1879.2,
+      "sha256_png": "dc497ce7551eac5c41a5eb6635337f0c7be14f1b1b84072cd7993218c9055fc1",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 14.271912892659506
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 70.71030807495117
+      }
+    },
+    {
+      "series": "matched",
+      "index": "4",
+      "prompt_id": "2058540f-b541-4710-9aa4-a16752649f39",
+      "queue_to_success_ms": 1883,
+      "host_wait_ms": 1918.37,
+      "sha256_png": "b5b64bc58087c1c1ac4a7cff82a25defebc605c8da49e236a861644a4d4e7ed0",
+      "change_from_prior_png": {
+        "same_rgb": false,
+        "mae_rgb": 12.686598459879557
+      },
+      "difference_from_prompt_only": {
+        "same_rgb": false,
+        "mae_rgb": 59.730977376302086
+      }
+    }
+  ]
+}

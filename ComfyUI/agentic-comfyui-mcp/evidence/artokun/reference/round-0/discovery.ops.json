@@ -1,0 +1,2 @@
+[{"mode":"list_tools"},{"mode":"describe_tool","name":"create_workflow"},{"mode":"call_tool","name":"create_workflow","args":{"action":"node_info","node_type":"LoadImage"}},{"mode":"call_tool","name":"create_workflow","args":{"action":"node_info","node_type":"VAEEncode"}}]
+

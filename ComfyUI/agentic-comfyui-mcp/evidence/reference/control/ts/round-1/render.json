@@ -1,0 +1,102 @@
+{
+  "mode": "control",
+  "route": "ts",
+  "round": 1,
+  "unscored": true,
+  "seed": 63102,
+  "denoise": 0.65,
+  "prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the pink stone to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+  "reference": {
+    "source": "brief/images/ts-63102.png",
+    "basename": "ref_control_ts_r1.png",
+    "sha256_png": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b",
+    "sha256_rgb": "336c0192b566e05af83e76eed9e7cdc68db0346d8b3e9b21704ca2c85e7a4124",
+    "bytes": 351491,
+    "prepared_utc": "2026-12-18T12:16:56.306+00:00",
+    "input_stage_ms": 16.92
+  },
+  "reference_effective_basename": "ref_control_ts_r1.png",
+  "reference_sha256_in_png": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b",
+  "native_reference_upload": false,
+  "load_image_node": "10",
+  "vae_encode_node": "6",
+  "vae_loader_node": "3",
+  "sampler_node": "7",
+  "prompt_id": "229c1852-280c-4a87-98ff-048996277d3a",
+  "submitted_utc": "2026-12-18T12:16:57.003+00:00",
+  "queued_utc": "2026-12-18T12:16:57.023+00:00",
+  "started_utc": "2026-12-18T12:16:57.024+00:00",
+  "ended_utc": "2026-12-18T12:16:58.580+00:00",
+  "server_ms": 1556,
+  "native_tool_ms": 1775.36,
+  "setup_ms": 670.01,
+  "validation_tool": "build_sdk",
+  "validation_ms": 4.29,
+  "render_tool": "run_sdk",
+  "cached_nodes": [
+    "1",
+    "2",
+    "3"
+  ],
+  "graph_match": true,
+  "source_filename": "reference_control_ts_00001_.png",
+  "sha256_rgb": "fb0a09540f4211889774f26bc03ba5f07573713f9bfc8e6741e2932826113ebe",
+  "sha256_png": "6181407b07123fa6a95a8e6dc349f196e6196810ac78748520bcf2aea60b0f92",
+  "receipt": {
+    "seed": 63102,
+    "filename": "reference_control_ts_00001_.png",
+    "width": 512,
+    "height": 512,
+    "http": [
+      {
+        "method": "POST",
+        "path": "/api/prompt",
+        "status": 200,
+        "headers_ms": 16.82389999999998
+      },
+      {
+        "method": "GET",
+        "path": "/api/view",
+        "status": 200,
+        "headers_ms": 195.3375000000001
+      }
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 6.49
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.79
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 3.22
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 2.47
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 11.91
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 22.75
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 16.56
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "route": "official",
+  "round": 2,
+  "seed": 63102,
+  "unscored": false,
+  "prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped deep cobalt blue cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+  "previous_prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of honed pale blush-pink limestone. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped deep cobalt blue cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, subtle stone pores, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+  "submitted_utc": "2026-12-18T11:50:58.751+00:00",
+  "queued_utc": "2026-12-18T11:50:59.730+00:00",
+  "started_utc": "2026-12-18T11:50:59.730+00:00",
+  "ended_utc": "2026-12-18T11:51:01.764+00:00",
+  "prompt_id": "619a9a42-7247-4a77-8a9e-afd9b41d8240",
+  "server_ms": 2034,
+  "native_tool_ms": 3282.91,
+  "setup_ms": 2742.17,
+  "setup_repeated": true,
+  "setup_operations": [
+    "initialize",
+    "notifications/initialized",
+    "tools/list"
+  ],
+  "preflight_tool": "validate_workflow",
+  "preflight_tool_ms": 985.6,
+  "render_tool": "run_workflow",
+  "graph_match": true,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7"
+  ],
+  "source_filename": "revisions_official_00002_.png",
+  "sha256_rgb": "0334d5c8933730b00242658413fb6fb29f531210448ae45949fea8b60153762d",
+  "sha256_png": "d8fd5f03315b09a0ec52aa97e8b2b2091c9b2365d99897489c60a9857e7dc3d2",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "{\n  \"workflow\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-official\\\\63102.json\",\n  \"status\": \"completed\",\n  \"prompt_id\": \"619a9a42-7247-4a77-8a9e-afd9b41d8240\",\n  \"client_id\": \"6a27804b-d1b8-463f-8688-4085747c3183\",\n  \"outputs\": [\n    \"http://127.0.0.1:18765/view?filename=revisions_official_00002_.png&subfolder=&type=output\"\n  ],\n  \"outputs_by_node\": {\n    \"10\": [\n      \"http://127.0.0.1:18765/view?filename=revisions_official_00002_.png&subfolder=&type=output\"\n    ]\n  },\n  \"outputs_by_item\": {},\n  \"cached_node_ids\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"4\",\n    \"7\"\n  ],\n  \"executed_node_ids\": [\n    \"5\",\n    \"6\",\n    \"8\",\n    \"9\",\n    \"10\"\n  ],\n  \"elapsed_seconds\": 2.0688486099243164,\n  \"host\": \"127.0.0.1\",\n  \"port\": 18765,\n  \"state_file\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-mcp\\\\profile\\\\AppData\\\\Local\\\\comfy-cli\\\\jobs\\\\619a9a42-7247-4a77-8a9e-afd9b41d8240.json\"\n}"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 3.53
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.8
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 3.41
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 11.56
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 1.05
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 1.21
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.04
+    }
+  ],
+  "cold_vram_free": null,
+  "warmed_vram_free": null,
+  "handoff_sha256": "3f6309d894620905c5f2327cd00edf660784201a6249470d17ee3873326edf1a"
+}

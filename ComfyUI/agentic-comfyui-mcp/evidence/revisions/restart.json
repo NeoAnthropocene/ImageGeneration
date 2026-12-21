@@ -1,0 +1,10 @@
+{
+  "verified_restart_utc": "2026-12-18T11:48:26.888+00:00",
+  "prior_process": 33200,
+  "resumed_process": 51008,
+  "preserved_jobs": 5,
+  "preserved_scored_jobs": 4,
+  "new_session_initial_jobs": 0,
+  "new_session_queue_empty": true,
+  "reason": "Isolated process was unavailable when the interrupted turn resumed."
+}

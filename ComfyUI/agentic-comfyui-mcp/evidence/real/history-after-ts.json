@@ -1,0 +1,3062 @@
+{
+  "b9b62384-d2de-4eb6-946d-040644361709": {
+    "prompt": [
+      0,
+      "b9b62384-d2de-4eb6-946d-040644361709",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47000,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_warmup"
+          }
+        }
+      },
+      {
+        "create_time": 1797493912168
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_warmup_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "b9b62384-d2de-4eb6-946d-040644361709",
+            "timestamp": 1797493912168
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "b9b62384-d2de-4eb6-946d-040644361709",
+            "timestamp": 1797493912170
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "b9b62384-d2de-4eb6-946d-040644361709",
+            "timestamp": 1797493919754
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "bc7ff6ef-e0ca-4d4e-8af8-511aacc27a12": {
+    "prompt": [
+      1,
+      "bc7ff6ef-e0ca-4d4e-8af8-511aacc27a12",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47001,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "client_id": "3906c10a-d5e8-48e2-816e-9b2292508ab8",
+        "create_time": 1797493939465
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "bc7ff6ef-e0ca-4d4e-8af8-511aacc27a12",
+            "timestamp": 1797493939466
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "bc7ff6ef-e0ca-4d4e-8af8-511aacc27a12",
+            "timestamp": 1797493939466
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "bc7ff6ef-e0ca-4d4e-8af8-511aacc27a12",
+            "timestamp": 1797493940410
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "1a33b94a-19c5-418e-8a81-b2c8bba64e57": {
+    "prompt": [
+      2,
+      "1a33b94a-19c5-418e-8a81-b2c8bba64e57",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47002,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "client_id": "3906c10a-d5e8-48e2-816e-9b2292508ab8",
+        "create_time": 1797493945486
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00002_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "1a33b94a-19c5-418e-8a81-b2c8bba64e57",
+            "timestamp": 1797493945486
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "1a33b94a-19c5-418e-8a81-b2c8bba64e57",
+            "timestamp": 1797493945487
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "1a33b94a-19c5-418e-8a81-b2c8bba64e57",
+            "timestamp": 1797493946237
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "ea05d125-a95b-462a-b01e-43cb940338ef": {
+    "prompt": [
+      3,
+      "ea05d125-a95b-462a-b01e-43cb940338ef",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47003,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "client_id": "3906c10a-d5e8-48e2-816e-9b2292508ab8",
+        "create_time": 1797493950953
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00003_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "ea05d125-a95b-462a-b01e-43cb940338ef",
+            "timestamp": 1797493950954
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "ea05d125-a95b-462a-b01e-43cb940338ef",
+            "timestamp": 1797493950954
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "ea05d125-a95b-462a-b01e-43cb940338ef",
+            "timestamp": 1797493951707
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "5e51e456-d06f-44d6-a9e0-db9a0c4d2f0b": {
+    "prompt": [
+      4,
+      "5e51e456-d06f-44d6-a9e0-db9a0c4d2f0b",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47001,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "cfc75754-fd16-4a8e-9203-78c942204b06",
+        "create_time": 1797494085453
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00004_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "5e51e456-d06f-44d6-a9e0-db9a0c4d2f0b",
+            "timestamp": 1797494085453
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "5e51e456-d06f-44d6-a9e0-db9a0c4d2f0b",
+            "timestamp": 1797494085454
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "5e51e456-d06f-44d6-a9e0-db9a0c4d2f0b",
+            "timestamp": 1797494086510
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "1320a964-88d9-40c0-9d27-0d2f346a0a30": {
+    "prompt": [
+      5,
+      "1320a964-88d9-40c0-9d27-0d2f346a0a30",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47002,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "af0847ad-87ea-4b78-b1f9-7d6612c0ef6e",
+        "create_time": 1797494151737
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00005_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "1320a964-88d9-40c0-9d27-0d2f346a0a30",
+            "timestamp": 1797494151737
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "1320a964-88d9-40c0-9d27-0d2f346a0a30",
+            "timestamp": 1797494151738
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "1320a964-88d9-40c0-9d27-0d2f346a0a30",
+            "timestamp": 1797494152764
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "f3020f72-cd82-4423-8a77-bd3aaa775880": {
+    "prompt": [
+      6,
+      "f3020f72-cd82-4423-8a77-bd3aaa775880",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 47003,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "82f29ee0-e6e0-4273-a6e3-0e01aa606fe8",
+        "create_time": 1797494162512
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00006_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "f3020f72-cd82-4423-8a77-bd3aaa775880",
+            "timestamp": 1797494162512
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "f3020f72-cd82-4423-8a77-bd3aaa775880",
+            "timestamp": 1797494162513
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "f3020f72-cd82-4423-8a77-bd3aaa775880",
+            "timestamp": 1797494163259
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "56466c62-a42b-4941-bdc8-8b10ba4dca9f": {
+    "prompt": [
+      7,
+      "56466c62-a42b-4941-bdc8-8b10ba4dca9f",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "seed": 47001,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 10,
+            "last_link_id": 10,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  0,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  "default"
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "ModelSamplingAuraFlow",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  3,
+                  "flow"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 6,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 3
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  272
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 7,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 4
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 6
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 7
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      4
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  47001,
+                  "fixed",
+                  8,
+                  1,
+                  "res_multistep",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 8
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      8
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 10,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 10
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      10
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "real_agent"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                1,
+                0,
+                4,
+                0,
+                "MODEL"
+              ],
+              [
+                2,
+                2,
+                0,
+                5,
+                0,
+                "CLIP"
+              ],
+              [
+                3,
+                5,
+                0,
+                6,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                4,
+                4,
+                0,
+                8,
+                0,
+                "MODEL"
+              ],
+              [
+                5,
+                5,
+                0,
+                8,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                8,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                3,
+                "LATENT"
+              ],
+              [
+                8,
+                8,
+                0,
+                9,
+                0,
+                "LATENT"
+              ],
+              [
+                9,
+                3,
+                0,
+                9,
+                1,
+                "VAE"
+              ],
+              [
+                10,
+                9,
+                0,
+                10,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "fox",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "c715d7a9d3fd4c649fb195321199ab26",
+        "create_time": 1797494543745
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00007_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "56466c62-a42b-4941-bdc8-8b10ba4dca9f",
+            "timestamp": 1797494543745
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "56466c62-a42b-4941-bdc8-8b10ba4dca9f",
+            "timestamp": 1797494543746
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "56466c62-a42b-4941-bdc8-8b10ba4dca9f",
+            "timestamp": 1797494544597
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "32cc1be8-2074-4346-ba53-4019acc03797": {
+    "prompt": [
+      8,
+      "32cc1be8-2074-4346-ba53-4019acc03797",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "seed": 47002,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 10,
+            "last_link_id": 10,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  0,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  "default"
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "ModelSamplingAuraFlow",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  3,
+                  "flow"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 6,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 3
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  272
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 7,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 4
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 6
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 7
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      4
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  47002,
+                  "fixed",
+                  8,
+                  1,
+                  "res_multistep",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 8
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      8
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 10,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 10
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      10
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "real_agent"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                1,
+                0,
+                4,
+                0,
+                "MODEL"
+              ],
+              [
+                2,
+                2,
+                0,
+                5,
+                0,
+                "CLIP"
+              ],
+              [
+                3,
+                5,
+                0,
+                6,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                4,
+                4,
+                0,
+                8,
+                0,
+                "MODEL"
+              ],
+              [
+                5,
+                5,
+                0,
+                8,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                8,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                3,
+                "LATENT"
+              ],
+              [
+                8,
+                8,
+                0,
+                9,
+                0,
+                "LATENT"
+              ],
+              [
+                9,
+                3,
+                0,
+                9,
+                1,
+                "VAE"
+              ],
+              [
+                10,
+                9,
+                0,
+                10,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "fox",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "c715d7a9d3fd4c649fb195321199ab26",
+        "create_time": 1797494546722
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00008_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "32cc1be8-2074-4346-ba53-4019acc03797",
+            "timestamp": 1797494546723
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "32cc1be8-2074-4346-ba53-4019acc03797",
+            "timestamp": 1797494546724
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "32cc1be8-2074-4346-ba53-4019acc03797",
+            "timestamp": 1797494547485
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  },
+  "c6a1f708-30ed-454b-be7d-feb391e6f62d": {
+    "prompt": [
+      9,
+      "c6a1f708-30ed-454b-be7d-feb391e6f62d",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "seed": 47003,
+            "steps": 8,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "real_agent"
+          }
+        }
+      },
+      {
+        "extra_pnginfo": {
+          "workflow": {
+            "last_node_id": 10,
+            "last_link_id": 10,
+            "nodes": [
+              {
+                "type": "UNETLoader",
+                "id": 1,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  0,
+                  172
+                ],
+                "size": [
+                  200,
+                  80
+                ],
+                "widgets_values": [
+                  "z_image_turbo_int8_convrot.safetensors",
+                  "default"
+                ]
+              },
+              {
+                "type": "CLIPLoader",
+                "id": 2,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "CLIP",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "CLIP"
+                  }
+                ],
+                "pos": [
+                  0,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  "qwen_3_4b.safetensors",
+                  "lumina2",
+                  "default"
+                ]
+              },
+              {
+                "type": "VAELoader",
+                "id": 3,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "VAE",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "VAE"
+                  }
+                ],
+                "pos": [
+                  900,
+                  292
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "ae.safetensors"
+                ]
+              },
+              {
+                "type": "ModelSamplingAuraFlow",
+                "id": 4,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 1
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "MODEL",
+                    "links": [
+                      1
+                    ],
+                    "slot_index": 0,
+                    "name": "MODEL"
+                  }
+                ],
+                "pos": [
+                  600,
+                  172
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  3,
+                  "flow"
+                ]
+              },
+              {
+                "type": "CLIPTextEncode",
+                "id": 5,
+                "inputs": [
+                  {
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 2
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      2
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  300,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "Studio photograph of a tiny handmade ceramic orange fox curled asleep inside a deep cobalt blue teacup, ivory tabletop, one sprig of rosemary, soft window light from the left, matte glaze, delicate speckles, shallow depth of field, square composition."
+                ]
+              },
+              {
+                "type": "ConditioningZeroOut",
+                "id": 6,
+                "inputs": [
+                  {
+                    "name": "conditioning",
+                    "type": "CONDITIONING",
+                    "link": 3
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "CONDITIONING",
+                    "links": [
+                      3
+                    ],
+                    "slot_index": 0,
+                    "name": "CONDITIONING"
+                  }
+                ],
+                "pos": [
+                  600,
+                  272
+                ],
+                "size": [
+                  200,
+                  40
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "EmptySD3LatentImage",
+                "id": 7,
+                "inputs": [],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  600,
+                  32
+                ],
+                "size": [
+                  200,
+                  100
+                ],
+                "widgets_values": [
+                  512,
+                  512,
+                  1
+                ]
+              },
+              {
+                "type": "KSampler",
+                "id": 8,
+                "inputs": [
+                  {
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 4
+                  },
+                  {
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 5
+                  },
+                  {
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 6
+                  },
+                  {
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 7
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "LATENT",
+                    "links": [
+                      4
+                    ],
+                    "slot_index": 0,
+                    "name": "LATENT"
+                  }
+                ],
+                "pos": [
+                  900,
+                  32
+                ],
+                "size": [
+                  200,
+                  220
+                ],
+                "widgets_values": [
+                  47003,
+                  "fixed",
+                  8,
+                  1,
+                  "res_multistep",
+                  "simple",
+                  1
+                ]
+              },
+              {
+                "type": "VAEDecode",
+                "id": 9,
+                "inputs": [
+                  {
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 8
+                  },
+                  {
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 9
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      8
+                    ],
+                    "slot_index": 0,
+                    "name": "IMAGE"
+                  }
+                ],
+                "pos": [
+                  1200,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": []
+              },
+              {
+                "type": "SaveImage",
+                "id": 10,
+                "inputs": [
+                  {
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 10
+                  }
+                ],
+                "outputs": [
+                  {
+                    "type": "IMAGE",
+                    "links": [
+                      10
+                    ],
+                    "slot_index": 0,
+                    "name": "images"
+                  }
+                ],
+                "pos": [
+                  1500,
+                  32
+                ],
+                "size": [
+                  200,
+                  60
+                ],
+                "widgets_values": [
+                  "real_agent"
+                ]
+              }
+            ],
+            "links": [
+              [
+                1,
+                1,
+                0,
+                4,
+                0,
+                "MODEL"
+              ],
+              [
+                2,
+                2,
+                0,
+                5,
+                0,
+                "CLIP"
+              ],
+              [
+                3,
+                5,
+                0,
+                6,
+                0,
+                "CONDITIONING"
+              ],
+              [
+                4,
+                4,
+                0,
+                8,
+                0,
+                "MODEL"
+              ],
+              [
+                5,
+                5,
+                0,
+                8,
+                1,
+                "CONDITIONING"
+              ],
+              [
+                6,
+                6,
+                0,
+                8,
+                2,
+                "CONDITIONING"
+              ],
+              [
+                7,
+                7,
+                0,
+                8,
+                3,
+                "LATENT"
+              ],
+              [
+                8,
+                8,
+                0,
+                9,
+                0,
+                "LATENT"
+              ],
+              [
+                9,
+                3,
+                0,
+                9,
+                1,
+                "VAE"
+              ],
+              [
+                10,
+                9,
+                0,
+                10,
+                0,
+                "IMAGE"
+              ]
+            ],
+            "config": {},
+            "extra": {},
+            "groups": [],
+            "version": 0.4
+          },
+          "comfy_ts_workflow_id": "fox",
+          "comfy_ts_version": "2.25.1"
+        },
+        "client_id": "c715d7a9d3fd4c649fb195321199ab26",
+        "create_time": 1797494549312
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "real_agent_00009_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "c6a1f708-30ed-454b-be7d-feb391e6f62d",
+            "timestamp": 1797494549312
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "prompt_id": "c6a1f708-30ed-454b-be7d-feb391e6f62d",
+            "timestamp": 1797494549313
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "c6a1f708-30ed-454b-be7d-feb391e6f62d",
+            "timestamp": 1797494550062
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pid": 7440,
+  "exe": "%USERPROFILE%/.lmstudio/extensions/backends/llama.cpp-win-x86_64-avx2-2.27.1/llama-server.exe",
+  "arguments": [
+    "-m",
+    "%USERPROFILE%\\.lmstudio\\models\\KevinJK51\\Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop-GGUF\\Qwen3.6-12B-IQ-Q4_K_S.gguf",
+    "--alias",
+    "brief-test",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18766",
+    "--n-gpu-layers",
+    "0",
+    "--ctx-size",
+    "32768",
+    "--parallel",
+    "1",
+    "--reasoning",
+    "off"
+  ]
+}

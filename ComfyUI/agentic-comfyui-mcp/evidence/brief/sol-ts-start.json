@@ -1,0 +1,13 @@
+{
+  "thread_digest": "0078120ed124116d",
+  "observed_utc": "2026-12-17T08:52:35.311+00:00",
+  "event_utc": "2026-12-17T08:52:30.216Z",
+  "total_token_usage": {
+    "input_tokens": 23455,
+    "cached_input_tokens": 22915,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 23531
+  }
+}

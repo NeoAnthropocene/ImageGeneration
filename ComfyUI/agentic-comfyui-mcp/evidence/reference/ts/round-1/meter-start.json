@@ -1,0 +1,17 @@
+{
+  "route": "ts",
+  "round": 1,
+  "checkpoint": "start",
+  "thread_digest": "f49dda26a50febfc",
+  "observed_utc": "2026-12-18T12:05:36.142+00:00",
+  "event_utc": "2026-12-18T12:05:33.863Z",
+  "total_token_usage": {
+    "input_tokens": 370498,
+    "cached_input_tokens": 361433,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1632,
+    "reasoning_output_tokens": 43,
+    "total_tokens": 372130
+  },
+  "excluded_seconds_since_previous_end": 104.437
+}

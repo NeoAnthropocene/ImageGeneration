@@ -1,0 +1,278 @@
+{
+  "complete": true,
+  "serial_jobs": 14,
+  "unscored_jobs": 2,
+  "scored_jobs": 12,
+  "jobs": [
+    {
+      "route": "ts",
+      "round": 0,
+      "seed": 63100,
+      "prompt_id": "48af774f-b464-4703-b29a-1e69c51f69a3",
+      "queued_utc": "2026-12-18T07:34:23.358+00:00",
+      "ended_utc": "2026-12-18T07:34:27.958+00:00",
+      "server_ms": 4600,
+      "native_tool_ms": 4809.61,
+      "native_setup_ms": 622.2,
+      "native_preflight_ms": 4.05,
+      "driver_read_calls": 8,
+      "png_sha256": "1906bb1824acc4dd8ebbc83a6a10b31c33e9fce5eb72a845effbfeefa18bf390",
+      "comparison_with_previous": null
+    },
+    {
+      "route": "ts",
+      "round": 1,
+      "seed": 63102,
+      "prompt_id": "5121db4e-a8ac-4445-b6db-a9ec8bb08e75",
+      "queued_utc": "2026-12-18T07:34:29.191+00:00",
+      "ended_utc": "2026-12-18T07:34:31.549+00:00",
+      "server_ms": 2357,
+      "native_tool_ms": 2381.15,
+      "native_setup_ms": 623.65,
+      "native_preflight_ms": 4.15,
+      "driver_read_calls": 7,
+      "png_sha256": "70418f2bb3a5774b79ab5c4f33dbd25a4ec2bd6c89d617272f004497af8890d8",
+      "comparison_with_previous": {
+        "mae_rgb": 29.89455795288086,
+        "different_pixels": 262056,
+        "previous_image_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b",
+        "baseline_image_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b"
+      }
+    },
+    {
+      "route": "ts",
+      "round": 2,
+      "seed": 63102,
+      "prompt_id": "2ac26853-e7ac-44f7-939b-88fd544d7955",
+      "queued_utc": "2026-12-18T07:35:02.176+00:00",
+      "ended_utc": "2026-12-18T07:35:04.208+00:00",
+      "server_ms": 2031,
+      "native_tool_ms": 2268.31,
+      "native_setup_ms": 725.68,
+      "native_preflight_ms": 3.97,
+      "driver_read_calls": 7,
+      "png_sha256": "aee8663d4ab788f6f181bf54beaf09da16fe42deb62254e130aa53660116b899",
+      "comparison_with_previous": {
+        "mae_rgb": 116.15231068929036,
+        "different_pixels": 262144,
+        "previous_image_sha256": "70418f2bb3a5774b79ab5c4f33dbd25a4ec2bd6c89d617272f004497af8890d8",
+        "baseline_image_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b"
+      }
+    },
+    {
+      "route": "ts",
+      "round": 3,
+      "seed": 63102,
+      "prompt_id": "a5532879-c5d7-4997-993c-baf445ce6c7b",
+      "queued_utc": "2026-12-18T07:35:56.088+00:00",
+      "ended_utc": "2026-12-18T07:35:58.219+00:00",
+      "server_ms": 2130,
+      "native_tool_ms": 2345.59,
+      "native_setup_ms": 655.14,
+      "native_preflight_ms": 4.12,
+      "driver_read_calls": 7,
+      "png_sha256": "994ac0582b26626135dc5b6cf5162f1b703cfa53f71ef5266162732d00de6b23",
+      "comparison_with_previous": {
+        "mae_rgb": 27.55469512939453,
+        "different_pixels": 261296,
+        "previous_image_sha256": "aee8663d4ab788f6f181bf54beaf09da16fe42deb62254e130aa53660116b899",
+        "baseline_image_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b"
+      }
+    },
+    {
+      "route": "ts",
+      "round": 4,
+      "seed": 63102,
+      "prompt_id": "5c20a0cf-8edd-4102-bc70-91c3701c71bb",
+      "queued_utc": "2026-12-18T07:36:29.499+00:00",
+      "ended_utc": "2026-12-18T07:36:31.156+00:00",
+      "server_ms": 1656,
+      "native_tool_ms": 1857.84,
+      "native_setup_ms": 634.32,
+      "native_preflight_ms": 3.94,
+      "driver_read_calls": 7,
+      "png_sha256": "1bdb0873a33787522934b23430958ae2a0f6c47e06bce6a10103cff57591ae20",
+      "comparison_with_previous": {
+        "mae_rgb": 17.354735056559246,
+        "different_pixels": 260549,
+        "previous_image_sha256": "994ac0582b26626135dc5b6cf5162f1b703cfa53f71ef5266162732d00de6b23",
+        "baseline_image_sha256": "3535eaf1d91b2f0a607ea5113180f68237a791aa3a943ad342dd841abc5e3a5b"
+      }
+    },
+    {
+      "route": "official",
+      "round": 0,
+      "seed": 63100,
+      "prompt_id": "91b68edf-1579-46c0-a41c-17ba146ac3a9",
+      "queued_utc": "2026-12-18T11:49:06.743+00:00",
+      "ended_utc": "2026-12-18T11:49:13.965+00:00",
+      "server_ms": 7222,
+      "native_tool_ms": 8435.16,
+      "native_setup_ms": 4779.21,
+      "native_preflight_ms": 3238.99,
+      "driver_read_calls": 8,
+      "png_sha256": "01e4dc45c0ab2fb6651f8999bbac8d5dedbb72a3c6f80e23febda2b8d33a60a6",
+      "comparison_with_previous": null
+    },
+    {
+      "route": "official",
+      "round": 1,
+      "seed": 63102,
+      "prompt_id": "3e7c6a9a-1297-493d-8526-e6c25a465547",
+      "queued_utc": "2026-12-18T11:50:19.931+00:00",
+      "ended_utc": "2026-12-18T11:50:21.934+00:00",
+      "server_ms": 2003,
+      "native_tool_ms": 3206.1,
+      "native_setup_ms": 2717.36,
+      "native_preflight_ms": 964.66,
+      "driver_read_calls": 7,
+      "png_sha256": "460fff55cb41004c0904e168b8e5450226e7b7f72bf522b504b8508542eaf24f",
+      "comparison_with_previous": {
+        "mae_rgb": 30.325154622395832,
+        "different_pixels": 262127,
+        "previous_image_sha256": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96",
+        "baseline_image_sha256": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96"
+      }
+    },
+    {
+      "route": "official",
+      "round": 2,
+      "seed": 63102,
+      "prompt_id": "619a9a42-7247-4a77-8a9e-afd9b41d8240",
+      "queued_utc": "2026-12-18T11:50:59.730+00:00",
+      "ended_utc": "2026-12-18T11:51:01.764+00:00",
+      "server_ms": 2034,
+      "native_tool_ms": 3282.91,
+      "native_setup_ms": 2742.17,
+      "native_preflight_ms": 985.6,
+      "driver_read_calls": 7,
+      "png_sha256": "d8fd5f03315b09a0ec52aa97e8b2b2091c9b2365d99897489c60a9857e7dc3d2",
+      "comparison_with_previous": {
+        "mae_rgb": 75.21527862548828,
+        "different_pixels": 262144,
+        "previous_image_sha256": "460fff55cb41004c0904e168b8e5450226e7b7f72bf522b504b8508542eaf24f",
+        "baseline_image_sha256": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96"
+      }
+    },
+    {
+      "route": "official",
+      "round": 3,
+      "seed": 63102,
+      "prompt_id": "36356c20-eeb0-4c3c-99ac-93229fc39e91",
+      "queued_utc": "2026-12-18T11:51:43.127+00:00",
+      "ended_utc": "2026-12-18T11:51:44.694+00:00",
+      "server_ms": 1566,
+      "native_tool_ms": 2746.41,
+      "native_setup_ms": 2738.91,
+      "native_preflight_ms": 990.76,
+      "driver_read_calls": 7,
+      "png_sha256": "98699d85c4b99af2f9f046cc95b4f85ef73f926bf106614a7fc6727114ebd529",
+      "comparison_with_previous": {
+        "mae_rgb": 56.98378372192383,
+        "different_pixels": 262142,
+        "previous_image_sha256": "d8fd5f03315b09a0ec52aa97e8b2b2091c9b2365d99897489c60a9857e7dc3d2",
+        "baseline_image_sha256": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96"
+      }
+    },
+    {
+      "route": "official",
+      "round": 4,
+      "seed": 63102,
+      "prompt_id": "fcd1e564-b306-4898-a828-004a15f1a527",
+      "queued_utc": "2026-12-18T11:52:24.005+00:00",
+      "ended_utc": "2026-12-18T11:52:25.576+00:00",
+      "server_ms": 1570,
+      "native_tool_ms": 2750.52,
+      "native_setup_ms": 2698.42,
+      "native_preflight_ms": 1026.06,
+      "driver_read_calls": 7,
+      "png_sha256": "28e0f3cde5915a3f3848e7a7b69ffb4fdc47739bcb4e30cc784b977e8109622f",
+      "comparison_with_previous": {
+        "mae_rgb": 36.31774775187174,
+        "different_pixels": 262119,
+        "previous_image_sha256": "98699d85c4b99af2f9f046cc95b4f85ef73f926bf106614a7fc6727114ebd529",
+        "baseline_image_sha256": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96"
+      }
+    },
+    {
+      "route": "kit",
+      "round": 1,
+      "seed": 63102,
+      "prompt_id": "3a52b16b-c4a8-442e-8ae6-c61c021e8c6e",
+      "queued_utc": "2026-12-18T11:53:50.146+00:00",
+      "ended_utc": "2026-12-18T11:53:52.825+00:00",
+      "server_ms": 2678,
+      "native_tool_ms": 3224.44,
+      "native_setup_ms": 147.38,
+      "native_preflight_ms": 5.48,
+      "driver_read_calls": 7,
+      "png_sha256": "20d20a7824614a0bc14d07da3d911e4081bfbb7cc305cce8da167704722aba25",
+      "comparison_with_previous": {
+        "mae_rgb": 33.461317698160805,
+        "different_pixels": 262126,
+        "previous_image_sha256": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979",
+        "baseline_image_sha256": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979"
+      }
+    },
+    {
+      "route": "kit",
+      "round": 2,
+      "seed": 63102,
+      "prompt_id": "536f65af-a72a-4155-91e3-51565c5aa9a1",
+      "queued_utc": "2026-12-18T11:54:19.739+00:00",
+      "ended_utc": "2026-12-18T11:54:21.346+00:00",
+      "server_ms": 1607,
+      "native_tool_ms": 2250.02,
+      "native_setup_ms": 148.96,
+      "native_preflight_ms": 0.9,
+      "driver_read_calls": 7,
+      "png_sha256": "1390258ec561fb0c3716ec6878923a84d9965f8e9c3e2dd8c6fd9042e43ee084",
+      "comparison_with_previous": {
+        "mae_rgb": 101.48414738972981,
+        "different_pixels": 262143,
+        "previous_image_sha256": "20d20a7824614a0bc14d07da3d911e4081bfbb7cc305cce8da167704722aba25",
+        "baseline_image_sha256": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979"
+      }
+    },
+    {
+      "route": "kit",
+      "round": 3,
+      "seed": 63102,
+      "prompt_id": "07bb1eed-2db7-4381-91ab-fd4dad63722e",
+      "queued_utc": "2026-12-18T11:54:47.297+00:00",
+      "ended_utc": "2026-12-18T11:54:48.926+00:00",
+      "server_ms": 1629,
+      "native_tool_ms": 2147.15,
+      "native_setup_ms": 147.97,
+      "native_preflight_ms": 0.94,
+      "driver_read_calls": 7,
+      "png_sha256": "56af8722dde177f26407590fa67d3da7cb475efa64bbc1c01a8319884f919167",
+      "comparison_with_previous": {
+        "mae_rgb": 34.93295669555664,
+        "different_pixels": 262109,
+        "previous_image_sha256": "1390258ec561fb0c3716ec6878923a84d9965f8e9c3e2dd8c6fd9042e43ee084",
+        "baseline_image_sha256": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979"
+      }
+    },
+    {
+      "route": "kit",
+      "round": 4,
+      "seed": 63102,
+      "prompt_id": "d4654839-fd44-4b16-b0e2-599c323805a1",
+      "queued_utc": "2026-12-18T11:55:12.746+00:00",
+      "ended_utc": "2026-12-18T11:55:14.305+00:00",
+      "server_ms": 1559,
+      "native_tool_ms": 2192.1,
+      "native_setup_ms": 147.04,
+      "native_preflight_ms": 0.92,
+      "driver_read_calls": 7,
+      "png_sha256": "d76ae5a1649ebc83c6949993c2814e53404f73b69fd30bb2269916038304120c",
+      "comparison_with_previous": {
+        "mae_rgb": 22.281248728434246,
+        "different_pixels": 261778,
+        "previous_image_sha256": "56af8722dde177f26407590fa67d3da7cb475efa64bbc1c01a8319884f919167",
+        "baseline_image_sha256": "6cb7aa132f46c54129b63825d23ebadc5af6276c881280d83f8f51c47b7f2979"
+      }
+    }
+  ]
+}

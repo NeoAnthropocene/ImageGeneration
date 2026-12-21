@@ -1,0 +1,12 @@
+{
+  "route": "kit",
+  "source": "brief/kit-authored.json",
+  "source_sha256": "2611aed673cba81c691e1f9e9f25a8e68e5f785a4420463d2456bfb03cd34969",
+  "seed_binding": "7.seed",
+  "prompt_binding": "5.text",
+  "seed": 63102,
+  "stage_ms": 508.22,
+  "script_sha256": "e632a57bb9f3654272cfc752efa4780c607a720786b74be01a0715da6bfd994b",
+  "native_import_matches": true,
+  "native_card_restored_from": "brief/sol-kit-generated-card.json"
+}

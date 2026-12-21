@@ -1,0 +1,129 @@
+[
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "validate",
+      "workflow": {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Exactly one small whole yellow lemon rests on the slate to the left of the bottle near its base, with a clearly visible strip of bare slate between the lemon and the glass. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos or people. The only objects are the bottle and the one whole lemon."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "VAEEncode",
+          "inputs": {
+            "pixels": [
+              "11",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "denoise": 0.65,
+            "latent_image": [
+              "7",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "emerald-pear"
+          }
+        },
+        "11": {
+          "class_type": "LoadImage",
+          "inputs": {
+            "image": "ref_artokun_r3.png"
+          }
+        }
+      }
+    }
+  }
+]

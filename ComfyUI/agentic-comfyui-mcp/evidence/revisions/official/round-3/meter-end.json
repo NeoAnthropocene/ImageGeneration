@@ -1,0 +1,28 @@
+{
+  "route": "official",
+  "round": 3,
+  "checkpoint": "end",
+  "thread_digest": "d25b00804009cf0b",
+  "observed_utc": "2026-12-18T11:51:26.410+00:00",
+  "event_utc": "2026-12-18T11:51:23.823Z",
+  "total_token_usage": {
+    "input_tokens": 1524420,
+    "cached_input_tokens": 1481388,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3019,
+    "reasoning_output_tokens": 73,
+    "total_tokens": 1527439
+  },
+  "baseline_event_utc": "2026-12-18T11:51:06.274Z",
+  "active_seconds": 18.045,
+  "token_event_span_seconds": 17.549,
+  "token_delta": {
+    "input_tokens": 192248,
+    "cached_input_tokens": 191202,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 394,
+    "reasoning_output_tokens": 30,
+    "total_tokens": 192642,
+    "uncached_input_tokens": 1046
+  }
+}

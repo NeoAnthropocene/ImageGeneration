@@ -1,0 +1,1020 @@
+{
+  "last_node_id": 20,
+  "last_link_id": 24,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "title": "Verified Hero still",
+      "pos": [
+        0,
+        50
+      ],
+      "size": [
+        350,
+        325
+      ],
+      "order": 0,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            8
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "intel_official_hero.png",
+        "image"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "VAELoader",
+      "title": "LTX-2.5 video VAE",
+      "pos": [
+        0,
+        430
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 1,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            7,
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "ltx-2.5-video-vae-bf16.safetensors"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "title": "LTX-2.5 audio VAE",
+      "pos": [
+        0,
+        610
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 2,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "ltx-2.5-audio-vae-bf16.safetensors"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "UNETLoader",
+      "title": "LTX-2.5 distilled transformer",
+      "pos": [
+        0,
+        790
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 3,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "CLIPLoader",
+      "title": "Projected Gemma 4 text encoder",
+      "pos": [
+        0,
+        970
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 4,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+        "ltxv",
+        "default"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "title": "Slow push-in on the bottle",
+      "pos": [
+        415,
+        970
+      ],
+      "size": [
+        350,
+        325
+      ],
+      "order": 5,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            2,
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "A continuous square editorial product shot beginning on the supplied frame. Over the shot the camera makes a slow, subtle, clearly visible straight push-in toward the glass bottle, with no pan or rotation. The thick transparent emerald-green perfume bottle stays stationary on the honed pale gray marble, with the same silhouette and sculpted brass leaf stopper. The whole bottle remains in frame with headroom. Keep the cool diffuse window light from the left, its green cast shadow on the marble, and the same restrained set. No lettering, titles or additional props."
+      ]
+    },
+    {
+      "id": 7,
+      "type": "ConditioningZeroOut",
+      "title": "Empty negative conditioning",
+      "pos": [
+        415,
+        1320
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 6,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 8,
+      "type": "LTXVConditioning",
+      "title": "Condition at 24 fps",
+      "pos": [
+        830,
+        1010
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 7,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 3
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVConditioning"
+      },
+      "widgets_values": [
+        24.0
+      ]
+    },
+    {
+      "id": 9,
+      "type": "LTXVImgToVideo",
+      "title": "Condition video on the Hero frame",
+      "pos": [
+        830,
+        50
+      ],
+      "size": [
+        350,
+        325
+      ],
+      "order": 8,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 5
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 6
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 7
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            13
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "links": [
+            14
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVImgToVideo"
+      },
+      "widgets_values": [
+        256,
+        256,
+        17,
+        1,
+        0.95
+      ]
+    },
+    {
+      "id": 10,
+      "type": "LTXVEmptyLatentAudio",
+      "title": "Matching audio latent for AV sampling",
+      "pos": [
+        830,
+        430
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 9,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "audio_vae",
+          "type": "VAE",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Latent",
+          "type": "LATENT",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVEmptyLatentAudio"
+      },
+      "widgets_values": [
+        17,
+        24.0,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "type": "LTXVConcatAVLatent",
+      "title": "Combine video and audio latents",
+      "pos": [
+        1245,
+        60
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 10,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "video_latent",
+          "type": "LATENT",
+          "link": 10
+        },
+        {
+          "name": "audio_latent",
+          "type": "LATENT",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVConcatAVLatent"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 12,
+      "type": "CFGGuider",
+      "title": "Distilled guidance at CFG 1",
+      "pos": [
+        1245,
+        240
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 11,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 12
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 13
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            16
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CFGGuider"
+      },
+      "widgets_values": [
+        1.0
+      ]
+    },
+    {
+      "id": 13,
+      "type": "RandomNoise",
+      "title": "Fixed seed 63102",
+      "pos": [
+        1245,
+        420
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 12,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "widgets_values": [
+        63102,
+        "fixed"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "KSamplerSelect",
+      "title": "Euler sampler",
+      "pos": [
+        1245,
+        600
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 13,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "widgets_values": [
+        "euler"
+      ]
+    },
+    {
+      "id": 15,
+      "type": "ManualSigmas",
+      "title": "Eight-step distilled sigma schedule",
+      "pos": [
+        1245,
+        780
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 14,
+      "mode": 0,
+      "flags": {},
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ManualSigmas"
+      },
+      "widgets_values": [
+        "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "SamplerCustomAdvanced",
+      "title": "Single denoising pass",
+      "pos": [
+        1660,
+        60
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 15,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 15
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 16
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 17
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 18
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            20
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 17,
+      "type": "LTXVSeparateAVLatent",
+      "title": "Extract sampled video latent",
+      "pos": [
+        1660,
+        240
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 16,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "av_latent",
+          "type": "LATENT",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video_latent",
+          "type": "LATENT",
+          "links": [
+            21
+          ]
+        },
+        {
+          "name": "audio_latent",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVSeparateAVLatent"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 18,
+      "type": "VAEDecode",
+      "title": "Decode 17 video frames",
+      "pos": [
+        1660,
+        420
+      ],
+      "size": [
+        350,
+        132
+      ],
+      "order": 17,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 21
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            23
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 19,
+      "type": "CreateVideo",
+      "title": "Assemble frames at 24 fps",
+      "pos": [
+        2075,
+        60
+      ],
+      "size": [
+        350,
+        325
+      ],
+      "order": 18,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0,
+        "auto",
+        "sRGB",
+        "auto",
+        "none"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "SaveVideo",
+      "title": "Save one Hero MP4",
+      "pos": [
+        2490,
+        60
+      ],
+      "size": [
+        350,
+        325
+      ],
+      "order": 19,
+      "mode": 0,
+      "flags": {},
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 24
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "intel/hero-motion",
+        "mp4",
+        "h264",
+        "auto"
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      5,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      6,
+      0,
+      7,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      3,
+      6,
+      0,
+      8,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      4,
+      7,
+      0,
+      8,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      5,
+      8,
+      0,
+      9,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      6,
+      8,
+      1,
+      9,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      7,
+      2,
+      0,
+      9,
+      2,
+      "VAE"
+    ],
+    [
+      8,
+      1,
+      0,
+      9,
+      3,
+      "IMAGE"
+    ],
+    [
+      9,
+      3,
+      0,
+      10,
+      0,
+      "VAE"
+    ],
+    [
+      10,
+      9,
+      2,
+      11,
+      0,
+      "LATENT"
+    ],
+    [
+      11,
+      10,
+      0,
+      11,
+      1,
+      "LATENT"
+    ],
+    [
+      12,
+      4,
+      0,
+      12,
+      0,
+      "MODEL"
+    ],
+    [
+      13,
+      9,
+      0,
+      12,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      14,
+      9,
+      1,
+      12,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      15,
+      13,
+      0,
+      16,
+      0,
+      "NOISE"
+    ],
+    [
+      16,
+      12,
+      0,
+      16,
+      1,
+      "GUIDER"
+    ],
+    [
+      17,
+      14,
+      0,
+      16,
+      2,
+      "SAMPLER"
+    ],
+    [
+      18,
+      15,
+      0,
+      16,
+      3,
+      "SIGMAS"
+    ],
+    [
+      19,
+      11,
+      0,
+      16,
+      4,
+      "LATENT"
+    ],
+    [
+      20,
+      16,
+      0,
+      17,
+      0,
+      "LATENT"
+    ],
+    [
+      21,
+      17,
+      0,
+      18,
+      0,
+      "LATENT"
+    ],
+    [
+      22,
+      2,
+      0,
+      18,
+      1,
+      "VAE"
+    ],
+    [
+      23,
+      18,
+      0,
+      19,
+      0,
+      "IMAGE"
+    ],
+    [
+      24,
+      19,
+      0,
+      20,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

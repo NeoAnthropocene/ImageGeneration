@@ -1,0 +1,41 @@
+{
+  "route": "kit",
+  "round": 0,
+  "native_calls": 2,
+  "native_attempts": [
+    {
+      "name": "add_recipe",
+      "args": {
+        "replace": true
+      },
+      "result": {
+        "returncode": 0,
+        "stdout": "Made recipe brief in <workspace>\\agent-comparison\\work\\ref-kit\\recipes\\brief\nSettings found: prompt, loadimage, seed\nNeeds: 0 node pack(s), 3 model file(s)\nNext: open card.json, give the settings clear names and help text, fill in title, does and tips,\nremove settings nobody should change, then test: python3 comfy_agent.py run brief --count 1\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "show_recipe",
+      "args": {},
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "brief: authored\nSettings (name=value):\n  prompt: CLIPTextEncode (text; default Square luxury fragrance editorial still life, photographed from jus...)\n  seed: same seed and settings give the same result (seed; default 63102)\n  reference: Previous rendered PNG (image; required)"
+          }
+        ]
+      }
+    }
+  ],
+  "direct_metadata_attempts": [],
+  "errors": [],
+  "graph_changes": {
+    "10": "LoadImage image input",
+    "4": "VAEEncode of 10.0 and 3.0",
+    "7.denoise": 0.65,
+    "9.filename_prefix": "reference_kit"
+  },
+  "reference_input": "10.image",
+  "denoise": 0.65,
+  "seed": 63102
+}

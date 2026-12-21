@@ -1,0 +1,139 @@
+{
+  "official_mcp": {
+    "version": "0.11.0",
+    "launch": "workspace Python via isolated stdio with pinned comfy.exe",
+    "comfy_cli_version": "1.15.0",
+    "distributions": [
+      {
+        "distribution": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "distribution": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "distribution": "attrs",
+        "version": "26.1.0"
+      },
+      {
+        "distribution": "cffi",
+        "version": "2.1.1"
+      },
+      {
+        "distribution": "click",
+        "version": "8.5.1"
+      },
+      {
+        "distribution": "comfy-mcp",
+        "version": "0.11.0"
+      },
+      {
+        "distribution": "cryptography",
+        "version": "51.0.1"
+      },
+      {
+        "distribution": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "distribution": "httpcore2",
+        "version": "2.18.1"
+      },
+      {
+        "distribution": "httpx2",
+        "version": "2.18.1"
+      },
+      {
+        "distribution": "idna",
+        "version": "3.22"
+      },
+      {
+        "distribution": "jsonschema",
+        "version": "4.26.0"
+      },
+      {
+        "distribution": "jsonschema-specifications",
+        "version": "2025.9.1"
+      },
+      {
+        "distribution": "mcp",
+        "version": "2.3.0"
+      },
+      {
+        "distribution": "mcp-types",
+        "version": "2.3.0"
+      },
+      {
+        "distribution": "opentelemetry-api",
+        "version": "1.46.2"
+      },
+      {
+        "distribution": "pycparser",
+        "version": "3.12"
+      },
+      {
+        "distribution": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "distribution": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "distribution": "PyJWT",
+        "version": "2.15.1"
+      },
+      {
+        "distribution": "python-multipart",
+        "version": "0.0.36"
+      },
+      {
+        "distribution": "pywin32",
+        "version": "312"
+      },
+      {
+        "distribution": "referencing",
+        "version": "0.37.0"
+      },
+      {
+        "distribution": "rpds-py",
+        "version": "2026.9.1"
+      },
+      {
+        "distribution": "sse-starlette",
+        "version": "4.0.1"
+      },
+      {
+        "distribution": "starlette",
+        "version": "1.10.0"
+      },
+      {
+        "distribution": "truststore",
+        "version": "0.10.5"
+      },
+      {
+        "distribution": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "distribution": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "distribution": "uvicorn",
+        "version": "0.58.0"
+      }
+    ]
+  },
+  "artifact_verification": {
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "pyav_version": "18.0.0",
+    "pillow_version": "12.2.0"
+  },
+  "artokun_security_evidence": "security/README.md",
+  "isolated_engines": [
+    "preflight.json",
+    "preflight-official.json"
+  ]
+}

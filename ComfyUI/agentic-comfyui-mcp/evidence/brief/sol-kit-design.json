@@ -1,0 +1,91 @@
+{
+  "route": "Recipe Kit",
+  "agent": "GPT-6.2 Sol",
+  "source": {
+    "brief": "Create a square editorial product photograph of a pear-shaped emerald green glass perfume bottle with a single brass leaf for a stopper. Set it on pale pink stone in hard afternoon sunlight. Show a long green shadow falling to the right. No lettering, logos or people.",
+    "instruction_path": "agent-comparison/work/brief-kit/SKILL.md",
+    "instruction_sha256": "657daf3908b9a025f9c179941d91b56cfb03b81745e68d1ffe1390deaa72bd0b",
+    "native_adapter": "agent-comparison/evidence/brief/kit.py",
+    "node_and_model_metadata": "http://127.0.0.1:18765/object_info",
+    "sampling_and_encoder_reference": [
+      "comfy/supported_models.py:1241",
+      "comfy/sd.py:2111"
+    ],
+    "workflow_source": "Independently authored from the creative brief and live local schema. No existing workflow, template, rendition, or other arm used."
+  },
+  "native_stop": "No recipes yet. Make one from a workflow: python3 comfy_agent.py add WORKFLOW.json --name NAME",
+  "calls": {
+    "native": [
+      {
+        "name": "list",
+        "outcome": "empty catalog"
+      },
+      {
+        "name": "add_recipe",
+        "outcome": "success"
+      },
+      {
+        "name": "show_recipe",
+        "outcome": "success"
+      }
+    ],
+    "native_count": 3,
+    "direct_metadata": [
+      {
+        "method": "GET",
+        "path": "/object_info",
+        "purpose": "node and model discovery"
+      },
+      {
+        "method": "GET",
+        "path": "/object_info",
+        "purpose": "validate authored graph"
+      }
+    ],
+    "direct_metadata_count": 2,
+    "native_internal_metadata": "The native add implementation queries per-class /object_info and /models inventory. This worker did not instrument or individually count the adapter\u2019s own HTTP requests.",
+    "shell_invocations_including_meter": 14,
+    "errors": [
+      {
+        "operation": "first start meter",
+        "error": "No cumulative token-count event in this worker's session",
+        "recovery": "retry succeeded"
+      },
+      {
+        "operation": "optional local source search",
+        "error": "PowerShell denied local named pipe on two rg invocations in one shell call",
+        "recovery": "direct Get-Content reads succeeded"
+      }
+    ]
+  },
+  "design": {
+    "composition": "Bottle on the left third and a sharply defined green transmitted shadow toward the right, with room for its tip. Lens angle just above the pink limestone. Glass and the leaf differentiated by transmitted green and warm specular light.",
+    "model_and_scheduling": "Native Z-Image Turbo diffusion model with Qwen3 4B and ae VAE. Model-provided shift 3.0, nine Euler/simple steps at CFG 1.0, one 512 by 512 latent per seed.",
+    "model_files": [
+      "z_image_turbo_int8_convrot.safetensors",
+      "qwen_3_4b.safetensors",
+      "ae.safetensors"
+    ],
+    "prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the pink stone. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+    "seeds": [
+      63101,
+      63102,
+      63103
+    ],
+    "seed_binding": "7.seed",
+    "output_prefix": "brief_kit"
+  },
+  "validation": "Live schema verified all nine classes, required/optional sockets, link output types, combo values, numeric bounds, and the output node. Native add succeeded; native copy matches authored and portable graphs. Native show verified the live card.",
+  "rendered": false,
+  "artifacts": {
+    "portable_graph": "kit-authored.json",
+    "original_native_card": "sol-kit-generated-card.json",
+    "native_import_and_show": "sol-kit-native-import.json",
+    "native_recipe": "../../work/brief-kit/recipes/brief"
+  },
+  "usage": {
+    "start": "sol-kit-start.json",
+    "native_stop": "sol-kit-native-stop.json",
+    "full_end": "sol-kit-end.json"
+  }
+}

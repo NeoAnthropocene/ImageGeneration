@@ -1,0 +1,9 @@
+{
+  "pin": "919ca17db5f3782353118bf2b96ddeb93ca70c0a",
+  "core_docs": 21,
+  "full_inventory_docs": 48,
+  "core_utf8_bytes": 78956,
+  "core_sha256": "6ff49fc722d419ea965224b4087d73493ccc44ebdc2f607a47786f4a9af3542e",
+  "validation": "All 48 document bytes match the prior official inventory SHA-256 values and the pinned GitHub archive. The 21-document core was reconstructed byte-for-byte from the previous diagnostics corpus.",
+  "pinned_source": "https://github.com/Comfy-Org/comfy-skills/tree/919ca17db5f3782353118bf2b96ddeb93ca70c0a"
+}

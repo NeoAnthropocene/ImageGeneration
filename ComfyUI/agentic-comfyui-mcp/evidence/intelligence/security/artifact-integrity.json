@@ -1,0 +1,24 @@
+{
+  "registry": "https://registry.npmjs.org/comfyui-mcp/0.52.214",
+  "version": "0.52.214",
+  "commit": "648e4d50d5dd0de0f5c587267d44aa386a609c6d",
+  "integrity": "sha512-lRaXA4uEw73tsv5zrZJq5x8OY3ztwo+lLoUwTxa31z4WtfMz0LuRfURH6dPh07wiDaaithQyiqWsAGvMrFrAHQ==",
+  "sha1": "1fc91174f60355dca30a5c1ad672705e69bcb46d",
+  "archive_files": 1201,
+  "archive_bytes": 5682027,
+  "archive_declared_unpacked_bytes": 25207436,
+  "archive_has_lock": false,
+  "archive_entrypoint": {
+    "comfyui-mcp": "dist/index.js"
+  },
+  "lifecycle": {
+    "prepare": "tsc"
+  },
+  "registry_signatures_present": true,
+  "attestations_advertised": {
+    "url": "https://registry.npmjs.org/-/npm/v1/attestations/comfyui-mcp@0.52.214",
+    "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+    }
+  }
+}

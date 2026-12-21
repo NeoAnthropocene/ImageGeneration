@@ -1,0 +1,47 @@
+{
+  "route": "artokun",
+  "stage": "still",
+  "prompt_id": "765353f1-e105-44d3-86b0-2dc23294ecaa",
+  "dispatch_route": "official MCP 0.11.0 (common)",
+  "authored_prompt_sha256": "63abfa0c4eb585bcf2653bbaffd966a34ff8a03224b3e41244f050b9b8301247",
+  "authored_workflow_sha256": "44be9e5458615f48351c4dabac95197e3a70530aa9d2e5f7befa568e7ec06867",
+  "submitted_utc": "2026-12-18T12:39:14.087+00:00",
+  "queued_utc": "2026-12-18T12:39:14.942+00:00",
+  "started_utc": "2026-12-18T12:39:14.942+00:00",
+  "ended_utc": "2026-12-18T12:39:20.988+00:00",
+  "server_ms": 6046,
+  "waited_ms": 7166.56,
+  "setup_ms": 2612.32,
+  "native_validation_ms": 943.11,
+  "cached_nodes": [],
+  "reference": {
+    "basename": "intel_artokun_hero.png",
+    "sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+    "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98",
+    "prepared_utc": "2026-12-18T12:39:21.386+00:00",
+    "file_stage_ms": 4.38
+  },
+  "files": {
+    "hero": {
+      "file": "hero.png",
+      "sha256_file": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+      "width": 512,
+      "height": 512,
+      "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98"
+    },
+    "catalog": {
+      "file": "catalog.png",
+      "sha256_file": "78223bf8e1f3ba25c2620d2fa54f2bb6a5608777ca758565618d468864fa5628",
+      "width": 512,
+      "height": 512,
+      "sha256_rgb": "865bf2e349678fb491212069e5caf4cdfe0453817379ecdfcec872abe069a492"
+    },
+    "catalog-thumb": {
+      "file": "catalog-thumb.png",
+      "sha256_file": "e70eb9af735ed517982802a675d51b6fb2461988a02fb784b7cf7ab1a103b0dc",
+      "width": 256,
+      "height": 256,
+      "sha256_rgb": "91e6613a54eb3228e3d3165044af917a9bb512e3e6836ae62945e313a2375ee4"
+    }
+  }
+}

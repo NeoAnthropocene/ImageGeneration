@@ -1,0 +1,351 @@
+{
+  "765353f1-e105-44d3-86b0-2dc23294ecaa": {
+    "prompt": [
+      0,
+      "765353f1-e105-44d3-86b0-2dc23294ecaa",
+      {
+        "101": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "filename_prefix": "intel_artokun_hero",
+            "images": [
+              "207",
+              0
+            ]
+          }
+        },
+        "143": {
+          "class_type": "KSampler",
+          "inputs": {
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "denoise": 1.0,
+            "model": [
+              "151",
+              0
+            ],
+            "positive": [
+              "167",
+              0
+            ],
+            "negative": [
+              "173",
+              0
+            ],
+            "latent_image": [
+              "153",
+              0
+            ]
+          }
+        },
+        "148": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "143",
+              0
+            ],
+            "vae": [
+              "169",
+              0
+            ]
+          }
+        },
+        "151": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "shift": 3.0,
+            "model": [
+              "168",
+              0
+            ]
+          }
+        },
+        "153": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "167": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square catalog photograph of an opaque ivory ceramic perfume bottle with a dark wood stopper, centered against matte cool blue plaster. Frontal camera, diffuse light from both sides, unlettered bottle and no other props.",
+            "clip": [
+              "170",
+              0
+            ]
+          }
+        },
+        "168": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "169": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "170": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "173": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "167",
+              0
+            ]
+          }
+        },
+        "201": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "filename_prefix": "intel_artokun_catalog",
+            "images": [
+              "148",
+              0
+            ]
+          }
+        },
+        "202": {
+          "class_type": "ImageScale",
+          "inputs": {
+            "upscale_method": "area",
+            "width": 256,
+            "height": 256,
+            "crop": "disabled",
+            "image": [
+              "148",
+              0
+            ]
+          }
+        },
+        "203": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "filename_prefix": "intel_artokun_catalog-thumb",
+            "images": [
+              "202",
+              0
+            ]
+          }
+        },
+        "204": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "205": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "206": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "209",
+              0
+            ]
+          }
+        },
+        "207": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "212",
+              0
+            ],
+            "vae": [
+              "205",
+              0
+            ]
+          }
+        },
+        "208": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "209": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble. Cool, diffuse morning window light comes from the left. The emerald glass casts a short, soft green shadow to the right, clearly visible against the light matte marble. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+            "clip": [
+              "204",
+              0
+            ]
+          }
+        },
+        "210": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "211": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "shift": 3.0,
+            "model": [
+              "208",
+              0
+            ]
+          }
+        },
+        "212": {
+          "class_type": "KSampler",
+          "inputs": {
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "denoise": 1.0,
+            "model": [
+              "211",
+              0
+            ],
+            "positive": [
+              "209",
+              0
+            ],
+            "negative": [
+              "206",
+              0
+            ],
+            "latent_image": [
+              "210",
+              0
+            ]
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "a8c1f754-1f62-4e9e-8fd2-c08190624574",
+        "create_time": 1797597554942
+      },
+      [
+        "201",
+        "101",
+        "203"
+      ]
+    ],
+    "outputs": {
+      "201": {
+        "images": [
+          {
+            "filename": "intel_artokun_catalog_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      },
+      "203": {
+        "images": [
+          {
+            "filename": "intel_artokun_catalog-thumb_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 256,
+              "height": 256
+            }
+          }
+        ]
+      },
+      "101": {
+        "images": [
+          {
+            "filename": "intel_artokun_hero_00001_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "765353f1-e105-44d3-86b0-2dc23294ecaa",
+            "timestamp": 1797597554942
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "765353f1-e105-44d3-86b0-2dc23294ecaa",
+            "timestamp": 1797597554944
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "765353f1-e105-44d3-86b0-2dc23294ecaa",
+            "timestamp": 1797597560988
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "201": {
+        "node_id": "201",
+        "display_node": "201",
+        "parent_node": null,
+        "real_node_id": "201"
+      },
+      "203": {
+        "node_id": "203",
+        "display_node": "203",
+        "parent_node": null,
+        "real_node_id": "203"
+      },
+      "101": {
+        "node_id": "101",
+        "display_node": "101",
+        "parent_node": null,
+        "real_node_id": "101"
+      }
+    }
+  }
+}

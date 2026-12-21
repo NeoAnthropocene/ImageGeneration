@@ -1,0 +1,10 @@
+{
+  "source": "reference/control/kit/round-3/image.png",
+  "basename": "ref_control_kit_r4.png",
+  "sha256_png": "7ce4ba1c5ca69cf2f4ddbf2304efac4b974fcd947b9adb0b15f9be85029db625",
+  "sha256_rgb": "0997015bf4b6b32f54382fec6e74f1f810deba13a9f5278f0b8f0a8d20ea6dec",
+  "bytes": 361350,
+  "prepared_utc": "2026-12-18T12:18:06.783+00:00",
+  "kit_setting": "reference-inputs/ref_control_kit_r4.png",
+  "input_stage_ms": 21.77
+}

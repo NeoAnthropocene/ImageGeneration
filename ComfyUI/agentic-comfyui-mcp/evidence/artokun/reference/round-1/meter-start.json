@@ -1,0 +1,18 @@
+{
+  "thread_digest": "e22660d58f24c2f5",
+  "observed_utc": "2026-12-18T13:15:45.019+00:00",
+  "event_utc": "2026-12-18T13:15:40.651Z",
+  "total_token_usage": {
+    "input_tokens": 681162,
+    "cached_input_tokens": 639626,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2780,
+    "reasoning_output_tokens": 34,
+    "total_tokens": 683942
+  },
+  "tool_calls": {
+    "function_call": 1,
+    "custom_tool_call": 14,
+    "web_search_call": 0
+  }
+}

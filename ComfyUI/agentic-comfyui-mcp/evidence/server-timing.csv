@@ -1,0 +1,17 @@
+method,run,rgb_hex,server_start_to_success_ms,cached_node_count,status
+Recipe Kit CLI,1,#CC6633,13,0,success
+Recipe Kit CLI,2,#669933,7,0,success
+Recipe Kit CLI,3,#993366,9,0,success
+Recipe Kit CLI,4,#336699,6,0,success
+Recipe Kit MCP,1,#CC6633,7,0,success
+Recipe Kit MCP,2,#669933,5,0,success
+Recipe Kit MCP,3,#993366,6,0,success
+Recipe Kit MCP,4,#336699,9,0,success
+comfy-ts SDK,1,#669933,8,0,success
+comfy-ts SDK,2,#993366,7,0,success
+comfy-ts SDK,3,#336699,7,0,success
+comfy-ts SDK,4,#CC6633,7,0,success
+Official MCP,1,#336699,10,0,success
+Official MCP,2,#CC6633,8,0,success
+Official MCP,3,#669933,7,0,success
+Official MCP,4,#993366,7,0,success

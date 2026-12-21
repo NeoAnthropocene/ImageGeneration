@@ -1,0 +1,39 @@
+{
+  "method": "Artokun compact create_workflow",
+  "round": 3,
+  "prior_graph": "agent-comparison\\work\\fill-suite\\reference\\round-2\\graph.json",
+  "prior_image": "agent-comparison\\evidence\\artokun\\reference\\round-2\\image.png",
+  "reference_basename": "ref_artokun_r3.png",
+  "observation": "R2 shows strong cobalt edges and caustics, the brass stopper, and a long rightward shadow. The stone is still light gray-beige. The prompt retains matte charcoal slate and places one small lemon in the space at the left of the bottle base.",
+  "prior_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "new_prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Exactly one small whole yellow lemon rests on the slate to the left of the bottle near its base, with a clearly visible strip of bare slate between the lemon and the glass. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos or people. The only objects are the bottle and the one whole lemon.",
+  "seed_binding": "8.seed",
+  "seed": 63102,
+  "denoise": 0.65,
+  "output_prefix": "emerald-pear",
+  "operations": [
+    {
+      "op": "set_input",
+      "node_id": "5",
+      "input_name": "text",
+      "value": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal-gray slate. Its translucent deep cobalt-blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Exactly one small whole yellow lemon rests on the slate to the left of the bottle near its base, with a clearly visible strip of bare slate between the lemon and the glass. Hard low afternoon sun comes from the left and throws a long, sharply defined shadow from the bottle's foot across the bare stone to the right. Bright cobalt-blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained dark slate with a subtle natural cleft, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos or people. The only objects are the bottle and the one whole lemon."
+    },
+    {
+      "op": "set_input",
+      "node_id": "11",
+      "input_name": "image",
+      "value": "ref_artokun_r3.png"
+    }
+  ],
+  "tool_calls": [
+    "create_workflow modify",
+    "create_workflow validate"
+  ],
+  "harness_errors": [
+    "First validation passed, but the local receipt reader expected JSON. It was changed to read the native Markdown verdict, and modify and validate were repeated. First receipts are saved."
+  ],
+  "validation": {
+    "valid": true,
+    "text": "## Static workflow checks passed\n\nNo issues found by the static checks. Custom-node VALIDATE_INPUTS callbacks and runtime requirements were NOT verified (ComfyUI runs those only when the prompt is queued), so this is not a guarantee the workflow will execute.\n\n### Graph health\n- 11 nodes, 11 types (top: CLIPLoader x1, CLIPTextEncode x1, ConditioningZeroOut x1, KSampler x1) \u2014 0 warning(s), 0 info."
+  }
+}

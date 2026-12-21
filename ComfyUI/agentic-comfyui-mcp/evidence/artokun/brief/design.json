@@ -1,0 +1,175 @@
+{
+  "arm": "Artokun compact",
+  "phase": "blank creative brief",
+  "authoring_window": {
+    "start": "meter-start.json",
+    "end": "meter-end.json"
+  },
+  "supplied_skill_corpus": {
+    "documents_read": 21,
+    "local_commands": 7,
+    "skill_documents": 14,
+    "available": 48,
+    "lines": 859
+  },
+  "models": {
+    "family": "Z-Image Turbo",
+    "diffusion": {
+      "unet_name": "z_image_turbo_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "text_encoder": {
+      "clip_name": "qwen_3_4b.safetensors",
+      "type": "lumina2"
+    },
+    "vae": {
+      "vae_name": "ae.safetensors"
+    }
+  },
+  "sampling": {
+    "settings": {
+      "seed": 63101,
+      "steps": 9,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1
+    },
+    "flow_shift": 3,
+    "negative_conditioning": "ConditioningZeroOut",
+    "seeds_for_dispatch": [
+      63101,
+      63102,
+      63103
+    ],
+    "latent": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    }
+  },
+  "design_choices": "Off-center bottle, hard sunlight entering from the left, and continuous bare stone to make the long rightward green shadow a distinct feature. Configure a short Euler/simple flow pass with unit CFG for the distilled Turbo model.",
+  "positive_prompt_binding": "5.text",
+  "seed_binding": "8.seed",
+  "output_prefix": "emerald-pear",
+  "graph_edits": {
+    "source": {},
+    "native_add_nodes_in_order": [
+      "UNETLoader",
+      "CLIPLoader",
+      "VAELoader",
+      "ModelSamplingAuraFlow",
+      "CLIPTextEncode",
+      "ConditioningZeroOut",
+      "EmptySD3LatentImage",
+      "KSampler",
+      "VAEDecode",
+      "SaveImage"
+    ],
+    "direct_graph_edits": 0
+  },
+  "validation": {
+    "status": "passed static checks",
+    "issues": 0,
+    "runtime_verified": false,
+    "receipt": "validate.native.json"
+  },
+  "method": {
+    "compact_operations_successful": 14,
+    "compact_mode_counts": {
+      "list_tools": 1,
+      "describe_tool": 1,
+      "call_tool": 12
+    },
+    "compact_action_counts": {
+      "node_info": 10,
+      "modify": 1,
+      "validate": 1
+    },
+    "direct_metadata_calls": 0,
+    "native_metadata_get_count": 2,
+    "wrapper_protocol": {
+      "successful_mcp_sessions": 4,
+      "initialize_requests": 4,
+      "initialize_notifications": 4,
+      "tools_list_requests": 4
+    },
+    "local_scripting": "PowerShell wrote operation request files. Python captured receipts, removed stderr server logs, summarized node metadata, copied the native exported graph into the validation request and handoff, and checked the handoff contract.",
+    "artokun_launch_attempts": 7,
+    "graph_modify_attempts": 1,
+    "graph_validate_attempts": 1,
+    "queue_calls": 0,
+    "render_calls": 0
+  },
+  "compact_stages": [
+    {
+      "stage": "list",
+      "operations": "list.ops.json",
+      "receipt": "list.native.json",
+      "compact_operation_count": 2,
+      "bridge_requests": [],
+      "timing": {
+        "launcher_process_wall_seconds": 0.7302329
+      }
+    },
+    {
+      "stage": "schemas",
+      "operations": "schemas.ops.json",
+      "receipt": "schemas.native.json",
+      "compact_operation_count": 10,
+      "bridge_requests": [
+        "GET /object_info"
+      ],
+      "timing": {
+        "start_utc": "2026-12-18T13:07:29.577166+00:00",
+        "elapsed_seconds": 1.11758990000817
+      }
+    },
+    {
+      "stage": "modify",
+      "operations": "modify.ops.json",
+      "receipt": "modify.native.json",
+      "compact_operation_count": 1,
+      "bridge_requests": [],
+      "timing": {
+        "start_utc": "2026-12-18T13:07:51.605125+00:00",
+        "elapsed_seconds": 0.681662300019525
+      }
+    },
+    {
+      "stage": "validate",
+      "operations": "validate.ops.json",
+      "receipt": "validate.native.json",
+      "compact_operation_count": 1,
+      "bridge_requests": [
+        "GET /object_info"
+      ],
+      "timing": {
+        "start_utc": "2026-12-18T13:07:57.393942+00:00",
+        "elapsed_seconds": 1.1142898999969475
+      }
+    }
+  ],
+  "errors": [
+    {
+      "stage": "meter start",
+      "message": "No cumulative token-count event in the worker session on the first attempt."
+    },
+    {
+      "stage": "meter start retry",
+      "message": "Output directory did not exist. Created the assigned directory and retried before inspection."
+    },
+    {
+      "stage": "compact discovery",
+      "message": "Initial operation used tool rather than mode and was rejected before transport with KeyError: mode. Exact failed payload saved as list-rejected.ops.json."
+    },
+    {
+      "stage": "compact discovery stdout capture",
+      "message": "Two PowerShell attempts to capture python stdout failed with local named pipe access denied before Python ran. Standalone invocation succeeded. Subsequent receipts were captured with a Python subprocess."
+    },
+    {
+      "stage": "document and schema display",
+      "message": "Initial display output was truncated by tool limits. Read the corpus in overlapping ranges and extracted the named live schemas from the complete saved reply."
+    }
+  ]
+}

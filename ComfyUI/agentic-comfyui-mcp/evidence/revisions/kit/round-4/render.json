@@ -1,0 +1,80 @@
+{
+  "route": "kit",
+  "round": 4,
+  "seed": 63102,
+  "unscored": false,
+  "prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the charcoal slate. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props.",
+  "previous_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged cobalt-blue shadow diagonally to the right across the charcoal slate. Keep the right half open so the blue shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt-blue core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props.",
+  "submitted_utc": "2026-12-18T11:55:12.618+00:00",
+  "queued_utc": "2026-12-18T11:55:12.746+00:00",
+  "started_utc": "2026-12-18T11:55:12.746+00:00",
+  "ended_utc": "2026-12-18T11:55:14.305+00:00",
+  "prompt_id": "d4654839-fd44-4b16-b0e2-599c323805a1",
+  "server_ms": 1559,
+  "native_tool_ms": 2192.1,
+  "setup_ms": 147.04,
+  "setup_repeated": true,
+  "setup_operations": [
+    "initialize",
+    "notifications/initialized"
+  ],
+  "preflight_tool": "show_recipe",
+  "preflight_tool_ms": 0.92,
+  "render_tool": "generate",
+  "graph_match": true,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "source_filename": "revisions_kit_00004_.png",
+  "sha256_rgb": "4f39aba861b100d59ddc72a9d234c68565edf4fa7f36bbe1c1c800b62ee1098f",
+  "sha256_png": "d76ae5a1649ebc83c6949993c2814e53404f73b69fd30bb2269916038304120c",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "queued 1 job(s) of brief\ndone 1/1, seed 63102, 1.6 s: <workspace>\\agent-comparison\\work\\revisions-kit\\outputs\\brief\\20261218-125512-01-d4654839.png"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 5.3
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 20.18
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 3.24
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.64
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 12.15
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.98
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 23.69
+    }
+  ],
+  "cold_vram_free": null,
+  "warmed_vram_free": null,
+  "handoff_sha256": "9134a8989edc8ac252b9d50fa068480778e6b53ca0b6430e6525d312fa44872f"
+}

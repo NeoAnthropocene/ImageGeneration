@@ -1,0 +1,85 @@
+{
+  "still-native.jsonl": {
+    "sha256": "cf005dc69c4a4b63f201e49b6becf5261d2ebab638b30460dc2e84b734675be2",
+    "archived_native_calls": {
+      "list_workflow_slots": 2,
+      "list_workflow_notes": 1,
+      "validate_workflow": 3,
+      "models": 3,
+      "nodes": 11
+    },
+    "mcp_error_results": 0,
+    "validation": [
+      {
+        "workflow": "fixture.json",
+        "valid": false,
+        "error_count": 4,
+        "warning_count": 0
+      },
+      {
+        "workflow": "still.workflow.json",
+        "valid": false,
+        "error_count": 3,
+        "warning_count": 0
+      },
+      {
+        "workflow": "still.prompt.json",
+        "valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      }
+    ]
+  },
+  "still-retry-native.jsonl": {
+    "sha256": "eb2b3542f2180d89f19b5715861a12480923ff5326abef21ba56e0df2739c4fb",
+    "archived_native_calls": {
+      "validate_workflow": 2
+    },
+    "mcp_error_results": 0,
+    "validation": [
+      {
+        "workflow": "still.workflow.json",
+        "valid": false,
+        "error_count": 3,
+        "warning_count": 0
+      },
+      {
+        "workflow": "still.prompt.json",
+        "valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      }
+    ]
+  },
+  "video-native.jsonl": {
+    "sha256": "2db6089646be848244a827443621e7ceb8eee027b0b95f268eaa92ede265a9d1",
+    "archived_native_calls": {
+      "nodes": 23,
+      "models": 3,
+      "validate_workflow": 2,
+      "list_workflow_slots": 1,
+      "list_workflow_notes": 1
+    },
+    "mcp_error_results": 0,
+    "validation": [
+      {
+        "workflow": "video.workflow.json",
+        "valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      },
+      {
+        "workflow": "video.prompt.json",
+        "valid": true,
+        "error_count": 0,
+        "warning_count": 0
+      }
+    ]
+  },
+  "video-direct-metadata.jsonl": {
+    "sha256": "c429f7129225018c193fe260cddf16dfe63cb27ba436462fc6337ded9a9a06dd",
+    "manual_metadata_requests": {
+      "GET": 4
+    }
+  }
+}

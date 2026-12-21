@@ -1,0 +1,31 @@
+{
+  "series": "brief",
+  "index": "63101",
+  "seed": 63101,
+  "port": 18765,
+  "engine": "cuda",
+  "prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent emerald green glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined translucent green shadow from the bottle's foot across the bare stone to the right. Bright green refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects.",
+  "prompt_id": "46a47179-881f-4cfc-8d02-f6ab50c7c6ef",
+  "unscored": false,
+  "route": "common guarded ComfyUI POST",
+  "submitted_utc": "2026-12-18T13:09:02.580+00:00",
+  "queued_utc": "2026-12-18T13:09:02.582+00:00",
+  "started_utc": "2026-12-18T13:09:02.582+00:00",
+  "ended_utc": "2026-12-18T13:09:05.403+00:00",
+  "server_ms": 2821,
+  "queue_to_success_ms": 2821,
+  "enqueue_ms": 2.17,
+  "host_wait_ms": 3039.43,
+  "history_polls": 23,
+  "host_graph_validation_ms": 54.01,
+  "cached_nodes": [
+    "1",
+    "3",
+    "4",
+    "7"
+  ],
+  "sha256_rgb": "aaa85b9b23dcc93e8c2ed19a4ef25e201a72a72d3b5983db695a71fe5e240536",
+  "sha256_png": "212e5972fa604a0d7da9563562caa27c99863ca89d00381231a49d8a5367562f",
+  "native_artokun_render_calls": 0,
+  "source_filename": "fill_brief_00001_.png"
+}

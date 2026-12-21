@@ -1,0 +1,15 @@
+{
+  "add_recipe": {
+    "returncode": 0,
+    "stdout": "Made recipe brief in C:\\AI\\ComfyUI_exp\\agent-comparison\\work\\brief-kit\\recipes\\brief\nSettings found: prompt, seed, width, height\nNeeds: 0 node pack(s), 3 model file(s)\nNext: open card.json, give the settings clear names and help text, fill in title, does and tips,\nremove settings nobody should change, then test: python3 comfy_agent.py run brief --count 1\n",
+    "stderr": ""
+  },
+  "show_recipe": {
+    "content": [
+      {
+        "type": "text",
+        "text": "brief: Pear-Shaped Emerald Perfume Bottle\nCreates a square editorial product photo of emerald glass and a brass leaf on sunlit pink stone.\nSettings (name=value):\n  prompt: Photo description (text; default Square luxury fragrance editorial still life, photographed from jus...)\n  seed: Random seed for one image (seed; default 63101)\n  width: Image width in pixels (number; default 512)\n  height: Image height in pixels (number; default 512)\nTip: Use seed 63101, 63102, or 63103 for separate variations."
+      }
+    ]
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "order": [
+    "kit",
+    "official",
+    "ts"
+  ],
+  "environment": {
+    "os": "win32",
+    "comfyui_version": "0.49.0",
+    "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "pytorch_version": "2.13.0+cu130",
+    "device": {
+      "name": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+      "type": "cuda",
+      "vram_total": 17094475776
+    },
+    "flags": [
+      "--offline",
+      "--disable-all-custom-nodes",
+      "--disable-assets",
+      "--disable-product-tips",
+      "--disable-auto-launch"
+    ]
+  },
+  "workflow_sha256": "e6b4d991b5d14219d081a3ad661a6e1c3faf82a98ff052722b4faba6736eaf31",
+  "jobs": [
+    {
+      "method": "warmup",
+      "seed": 47000,
+      "source": "real_warmup_00001_.png",
+      "file": "images/warmup-47000.png",
+      "queued_utc": "2026-12-17T07:51:52.168+00:00",
+      "started_utc": "2026-12-17T07:51:52.168+00:00",
+      "finished_utc": "2026-12-17T07:51:59.754+00:00",
+      "server_ms": 7586,
+      "gap_ms": null,
+      "cached": [],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "4d9c22d8cddc5d4541f84003399aec319d8f33fdb65e27afc260f19df7905197",
+      "sha256_png": "3a81561e05b9f0ec0dc47ae4bb7dc0c34e85edfa9bedba3591e197463681413b"
+    },
+    {
+      "method": "kit",
+      "seed": 47001,
+      "source": "real_agent_00001_.png",
+      "file": "images/kit-47001.png",
+      "queued_utc": "2026-12-17T07:52:19.465+00:00",
+      "started_utc": "2026-12-17T07:52:19.466+00:00",
+      "finished_utc": "2026-12-17T07:52:20.410+00:00",
+      "server_ms": 944,
+      "gap_ms": 19712,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "9f81ab443d2a4f786c9540c63d35ce01bc2db5acfa18584fdc9c6dcbf5d66a21",
+      "sha256_png": "27d7bfed3af06d887f50e9bf606901816f9350539f4e1d57a33dc0b5237774ee"
+    },
+    {
+      "method": "kit",
+      "seed": 47002,
+      "source": "real_agent_00002_.png",
+      "file": "images/kit-47002.png",
+      "queued_utc": "2026-12-17T07:52:25.486+00:00",
+      "started_utc": "2026-12-17T07:52:25.486+00:00",
+      "finished_utc": "2026-12-17T07:52:26.237+00:00",
+      "server_ms": 751,
+      "gap_ms": 5076,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "1d327e8a0a717134c180fd624c2d26e744253c46bb962a36942fddff379ab96d",
+      "sha256_png": "f228cbbbcb398e30d896a73994b68953906ee2738f94758ef6db495f387d9b9c"
+    },
+    {
+      "method": "kit",
+      "seed": 47003,
+      "source": "real_agent_00003_.png",
+      "file": "images/kit-47003.png",
+      "queued_utc": "2026-12-17T07:52:30.953+00:00",
+      "started_utc": "2026-12-17T07:52:30.954+00:00",
+      "finished_utc": "2026-12-17T07:52:31.707+00:00",
+      "server_ms": 753,
+      "gap_ms": 4717,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "e2c1b43e340d143ca7fb9a278af83228607b0a7f729c60bac024fe4923660a67",
+      "sha256_png": "2e2845b6b3d5ea79e728085f249fbc7d85ecff5c0e9e13aa7ff0d39956bb5170"
+    },
+    {
+      "method": "official",
+      "seed": 47001,
+      "source": "real_agent_00004_.png",
+      "file": "images/official-47001.png",
+      "queued_utc": "2026-12-17T07:54:45.453+00:00",
+      "started_utc": "2026-12-17T07:54:45.453+00:00",
+      "finished_utc": "2026-12-17T07:54:46.510+00:00",
+      "server_ms": 1057,
+      "gap_ms": 133746,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "9f81ab443d2a4f786c9540c63d35ce01bc2db5acfa18584fdc9c6dcbf5d66a21",
+      "sha256_png": "27d7bfed3af06d887f50e9bf606901816f9350539f4e1d57a33dc0b5237774ee"
+    },
+    {
+      "method": "official",
+      "seed": 47002,
+      "source": "real_agent_00005_.png",
+      "file": "images/official-47002.png",
+      "queued_utc": "2026-12-17T07:55:51.737+00:00",
+      "started_utc": "2026-12-17T07:55:51.737+00:00",
+      "finished_utc": "2026-12-17T07:55:52.764+00:00",
+      "server_ms": 1027,
+      "gap_ms": 65227,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "1d327e8a0a717134c180fd624c2d26e744253c46bb962a36942fddff379ab96d",
+      "sha256_png": "f228cbbbcb398e30d896a73994b68953906ee2738f94758ef6db495f387d9b9c"
+    },
+    {
+      "method": "official",
+      "seed": 47003,
+      "source": "real_agent_00006_.png",
+      "file": "images/official-47003.png",
+      "queued_utc": "2026-12-17T07:56:02.512+00:00",
+      "started_utc": "2026-12-17T07:56:02.512+00:00",
+      "finished_utc": "2026-12-17T07:56:03.259+00:00",
+      "server_ms": 747,
+      "gap_ms": 9748,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "prompt"
+      ],
+      "sha256_rgb": "e2c1b43e340d143ca7fb9a278af83228607b0a7f729c60bac024fe4923660a67",
+      "sha256_png": "2e2845b6b3d5ea79e728085f249fbc7d85ecff5c0e9e13aa7ff0d39956bb5170"
+    },
+    {
+      "method": "ts",
+      "seed": 47001,
+      "source": "real_agent_00007_.png",
+      "file": "images/ts-47001.png",
+      "queued_utc": "2026-12-17T08:02:23.745+00:00",
+      "started_utc": "2026-12-17T08:02:23.745+00:00",
+      "finished_utc": "2026-12-17T08:02:24.597+00:00",
+      "server_ms": 852,
+      "gap_ms": 380486,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "comfy_ts_version",
+        "comfy_ts_workflow_id",
+        "prompt",
+        "workflow"
+      ],
+      "sha256_rgb": "9f81ab443d2a4f786c9540c63d35ce01bc2db5acfa18584fdc9c6dcbf5d66a21",
+      "sha256_png": "5a2d55e8b940cf36c21b0ae379e9e01f900a1053c089efd4fd35838e6f4d61d9"
+    },
+    {
+      "method": "ts",
+      "seed": 47002,
+      "source": "real_agent_00008_.png",
+      "file": "images/ts-47002.png",
+      "queued_utc": "2026-12-17T08:02:26.722+00:00",
+      "started_utc": "2026-12-17T08:02:26.723+00:00",
+      "finished_utc": "2026-12-17T08:02:27.485+00:00",
+      "server_ms": 762,
+      "gap_ms": 2126,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "comfy_ts_version",
+        "comfy_ts_workflow_id",
+        "prompt",
+        "workflow"
+      ],
+      "sha256_rgb": "1d327e8a0a717134c180fd624c2d26e744253c46bb962a36942fddff379ab96d",
+      "sha256_png": "0b2eaaef15148d46bf9237dcc10ab72d6ee9fe939544aa23aaef567f887073be"
+    },
+    {
+      "method": "ts",
+      "seed": 47003,
+      "source": "real_agent_00009_.png",
+      "file": "images/ts-47003.png",
+      "queued_utc": "2026-12-17T08:02:29.312+00:00",
+      "started_utc": "2026-12-17T08:02:29.312+00:00",
+      "finished_utc": "2026-12-17T08:02:30.062+00:00",
+      "server_ms": 750,
+      "gap_ms": 1827,
+      "cached": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "png_metadata_keys": [
+        "comfy_ts_version",
+        "comfy_ts_workflow_id",
+        "prompt",
+        "workflow"
+      ],
+      "sha256_rgb": "e2c1b43e340d143ca7fb9a278af83228607b0a7f729c60bac024fe4923660a67",
+      "sha256_png": "81cf9ee68d1bd412f50a9738d9c7a68ed4312a9ecf410c553a04efd377aacb2b"
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 47001,
+      "methods": [
+        "kit",
+        "official"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": true
+    },
+    {
+      "seed": 47001,
+      "methods": [
+        "kit",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    },
+    {
+      "seed": 47001,
+      "methods": [
+        "official",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    },
+    {
+      "seed": 47002,
+      "methods": [
+        "kit",
+        "official"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": true
+    },
+    {
+      "seed": 47002,
+      "methods": [
+        "kit",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    },
+    {
+      "seed": 47002,
+      "methods": [
+        "official",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    },
+    {
+      "seed": 47003,
+      "methods": [
+        "kit",
+        "official"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": true
+    },
+    {
+      "seed": 47003,
+      "methods": [
+        "kit",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    },
+    {
+      "seed": 47003,
+      "methods": [
+        "official",
+        "ts"
+      ],
+      "mae_rgb": 0.0,
+      "max_abs_channel": 0,
+      "different_pixels": 0,
+      "same_png_bytes": false
+    }
+  ],
+  "excluded_pilot": {
+    "generated": 4,
+    "reason": "Previous server stopped before a complete comparison; its in-memory history was lost."
+  }
+}

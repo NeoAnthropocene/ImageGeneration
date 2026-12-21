@@ -1,0 +1,9 @@
+{
+  "source": "brief-warm/images/official-63102.png",
+  "basename": "ref_control_official_r1.png",
+  "sha256_png": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96",
+  "sha256_rgb": "9ea207addbe62eeb01e611bd4b218e37c846d589411c9d40e5b09ea16dd9814b",
+  "bytes": 307878,
+  "prepared_utc": "2026-12-18T12:17:23.458+00:00",
+  "input_stage_ms": 14.67
+}
