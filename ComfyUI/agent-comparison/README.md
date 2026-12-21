@@ -6,7 +6,7 @@
 
 I’m building custom creative agents around my local ComfyUI setup. If I get a perfume shot I like, can I ask for four more changes and still get the same bottle back? I also wanted to see how much of a workflow I could hand over, from finding the right nodes to repairing a saved graph and turning a still into video.
 
-[**Open the live dashboard**](https://neoanthropocene.github.io/ImageGeneration/)
+[**Open the live dashboard**](https://neoanthropocene.github.io/ImageGeneration/ComfyUI/agentic-comfyui-mcp/)
 
 | comfy-mcp + comfy-skills | comfy-ts | comfy-recipe-kit | comfyui-mcp compact |
 |:---:|:---:|:---:|:---:|
