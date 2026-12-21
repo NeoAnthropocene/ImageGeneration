@@ -1,0 +1,24 @@
+{
+  "route": "ts",
+  "round": 2,
+  "prior_source": "evidence/revisions/ts/round-1/source.json",
+  "prior_graph": "evidence/revisions/ts/round-1/graph.json",
+  "native_operation_counts": {
+    "sdk_session": 1,
+    "build_sdk": 1,
+    "run_sdk": 0
+  },
+  "direct_metadata_attempts": 0,
+  "errors": [],
+  "validation": {
+    "seed": 63102,
+    "native_graph_matches_expected": true
+  },
+  "prior_png": "evidence/revisions/ts/round-1/image.png",
+  "prior_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the pink stone to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+  "new_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Bare slate, unmarked glass, no lettering, logos or people.",
+  "graph_changes": [
+    "4.inputs.text"
+  ],
+  "native_build_http": []
+}

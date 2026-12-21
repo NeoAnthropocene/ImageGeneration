@@ -1,0 +1,359 @@
+{
+  "official": {
+    "setup": {
+      "active_seconds": 47.189,
+      "tokens": {
+        "input_tokens": 323075,
+        "cached_input_tokens": 287149,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1381,
+        "reasoning_output_tokens": 16,
+        "total_tokens": 324456,
+        "uncached_input_tokens": 35926
+      },
+      "native_attempts": 1,
+      "direct_metadata_attempts": 0,
+      "reported_errors": 0
+    },
+    "rounds": [
+      {
+        "active_seconds": 20.529,
+        "tokens": {
+          "input_tokens": 241816,
+          "cached_input_tokens": 240581,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 474,
+          "reasoning_output_tokens": 27,
+          "total_tokens": 242290,
+          "uncached_input_tokens": 1235
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 1,
+        "server_ms": 2003,
+        "native_tool_ms": 3206.1,
+        "setup_ms": 2717.36,
+        "preflight_tool_ms": 964.66,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 16.078,
+        "tokens": {
+          "input_tokens": 187279,
+          "cached_input_tokens": 186164,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 269,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 187548,
+          "uncached_input_tokens": 1115
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 2034,
+        "native_tool_ms": 3282.91,
+        "setup_ms": 2742.17,
+        "preflight_tool_ms": 985.6,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 18.045,
+        "tokens": {
+          "input_tokens": 192248,
+          "cached_input_tokens": 191202,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 394,
+          "reasoning_output_tokens": 30,
+          "total_tokens": 192642,
+          "uncached_input_tokens": 1046
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 1566,
+        "native_tool_ms": 2746.41,
+        "setup_ms": 2738.91,
+        "preflight_tool_ms": 990.76,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 15.662,
+        "tokens": {
+          "input_tokens": 197633,
+          "cached_input_tokens": 196587,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 256,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 197889,
+          "uncached_input_tokens": 1046
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 1570,
+        "native_tool_ms": 2750.52,
+        "setup_ms": 2698.42,
+        "preflight_tool_ms": 1026.06,
+        "driver_read_calls": 7
+      }
+    ],
+    "totals": {
+      "active_seconds": 70.314,
+      "native_attempts": 4,
+      "direct_metadata_attempts": 0,
+      "reported_errors": 1,
+      "server_ms": 7173,
+      "native_tool_ms": 11985.94,
+      "setup_ms": 10896.86,
+      "preflight_tool_ms": 3967.08,
+      "driver_read_calls": 28,
+      "tokens": {
+        "input_tokens": 818976,
+        "cached_input_tokens": 814534,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1393,
+        "reasoning_output_tokens": 57,
+        "total_tokens": 820369,
+        "uncached_input_tokens": 4442
+      }
+    }
+  },
+  "ts": {
+    "setup": {
+      "active_seconds": 29.382,
+      "tokens": {
+        "input_tokens": 105129,
+        "cached_input_tokens": 98848,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1092,
+        "reasoning_output_tokens": 20,
+        "total_tokens": 106221,
+        "uncached_input_tokens": 6281
+      },
+      "native_attempts": 1,
+      "direct_metadata_attempts": 0,
+      "reported_errors": 0
+    },
+    "rounds": [
+      {
+        "active_seconds": 11.979,
+        "tokens": {
+          "input_tokens": 61500,
+          "cached_input_tokens": 61064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 143,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 61643,
+          "uncached_input_tokens": 436
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 2357,
+        "native_tool_ms": 2381.15,
+        "setup_ms": 623.65,
+        "preflight_tool_ms": 4.15,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 11.176,
+        "tokens": {
+          "input_tokens": 65730,
+          "cached_input_tokens": 65071,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 189,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 65919,
+          "uncached_input_tokens": 659
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 2031,
+        "native_tool_ms": 2268.31,
+        "setup_ms": 725.68,
+        "preflight_tool_ms": 3.97,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 11.487,
+        "tokens": {
+          "input_tokens": 69849,
+          "cached_input_tokens": 69286,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 189,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 70038,
+          "uncached_input_tokens": 563
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 2130,
+        "native_tool_ms": 2345.59,
+        "setup_ms": 655.14,
+        "preflight_tool_ms": 4.12,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 10.593,
+        "tokens": {
+          "input_tokens": 73981,
+          "cached_input_tokens": 73418,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 189,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 74170,
+          "uncached_input_tokens": 563
+        },
+        "native_attempts": 1,
+        "direct_metadata_attempts": 0,
+        "reported_errors": 0,
+        "server_ms": 1656,
+        "native_tool_ms": 1857.84,
+        "setup_ms": 634.32,
+        "preflight_tool_ms": 3.94,
+        "driver_read_calls": 7
+      }
+    ],
+    "totals": {
+      "active_seconds": 45.235,
+      "native_attempts": 4,
+      "direct_metadata_attempts": 0,
+      "reported_errors": 0,
+      "server_ms": 8174,
+      "native_tool_ms": 8852.89,
+      "setup_ms": 2638.79,
+      "preflight_tool_ms": 16.18,
+      "driver_read_calls": 28,
+      "tokens": {
+        "input_tokens": 271060,
+        "cached_input_tokens": 268839,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 710,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 271770,
+        "uncached_input_tokens": 2221
+      }
+    }
+  },
+  "kit": {
+    "setup": {
+      "active_seconds": 17.287,
+      "tokens": {
+        "input_tokens": 75690,
+        "cached_input_tokens": 71350,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 605,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 76295,
+        "uncached_input_tokens": 4340
+      },
+      "native_attempts": 1,
+      "direct_metadata_attempts": 2,
+      "reported_errors": 0
+    },
+    "rounds": [
+      {
+        "active_seconds": 23.948,
+        "tokens": {
+          "input_tokens": 87189,
+          "cached_input_tokens": 86169,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 926,
+          "reasoning_output_tokens": 25,
+          "total_tokens": 88115,
+          "uncached_input_tokens": 1020
+        },
+        "native_attempts": 0,
+        "direct_metadata_attempts": 2,
+        "reported_errors": 0,
+        "server_ms": 2678,
+        "native_tool_ms": 3224.44,
+        "setup_ms": 147.38,
+        "preflight_tool_ms": 5.48,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 11.647,
+        "tokens": {
+          "input_tokens": 94919,
+          "cached_input_tokens": 93740,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 306,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 95225,
+          "uncached_input_tokens": 1179
+        },
+        "native_attempts": 0,
+        "direct_metadata_attempts": 2,
+        "reported_errors": 0,
+        "server_ms": 1607,
+        "native_tool_ms": 2250.02,
+        "setup_ms": 148.96,
+        "preflight_tool_ms": 0.9,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 12.267,
+        "tokens": {
+          "input_tokens": 100645,
+          "cached_input_tokens": 99499,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 336,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 100981,
+          "uncached_input_tokens": 1146
+        },
+        "native_attempts": 0,
+        "direct_metadata_attempts": 2,
+        "reported_errors": 0,
+        "server_ms": 1629,
+        "native_tool_ms": 2147.15,
+        "setup_ms": 147.97,
+        "preflight_tool_ms": 0.94,
+        "driver_read_calls": 7
+      },
+      {
+        "active_seconds": 11.464,
+        "tokens": {
+          "input_tokens": 106479,
+          "cached_input_tokens": 105371,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 324,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 106803,
+          "uncached_input_tokens": 1108
+        },
+        "native_attempts": 0,
+        "direct_metadata_attempts": 2,
+        "reported_errors": 0,
+        "server_ms": 1559,
+        "native_tool_ms": 2192.1,
+        "setup_ms": 147.04,
+        "preflight_tool_ms": 0.92,
+        "driver_read_calls": 7
+      }
+    ],
+    "totals": {
+      "active_seconds": 59.326,
+      "native_attempts": 0,
+      "direct_metadata_attempts": 8,
+      "reported_errors": 0,
+      "server_ms": 7473,
+      "native_tool_ms": 9813.71,
+      "setup_ms": 591.35,
+      "preflight_tool_ms": 8.24,
+      "driver_read_calls": 28,
+      "tokens": {
+        "input_tokens": 389232,
+        "cached_input_tokens": 384779,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1892,
+        "reasoning_output_tokens": 25,
+        "total_tokens": 391124,
+        "uncached_input_tokens": 4453
+      }
+    }
+  }
+}

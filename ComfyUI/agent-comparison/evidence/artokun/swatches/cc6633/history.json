@@ -1,0 +1,87 @@
+{
+  "53ba96c8-3a4a-4c82-9a6a-07ffb670566e": {
+    "prompt": [
+      3,
+      "53ba96c8-3a4a-4c82-9a6a-07ffb670566e",
+      {
+        "1": {
+          "class_type": "EmptyImage",
+          "inputs": {
+            "width": 128,
+            "height": 128,
+            "batch_size": 1,
+            "color": 13395507
+          }
+        },
+        "2": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "1",
+              0
+            ],
+            "filename_prefix": "fill_swatch"
+          }
+        }
+      },
+      {
+        "create_time": 1797599226843
+      },
+      [
+        "2"
+      ]
+    ],
+    "outputs": {
+      "2": {
+        "images": [
+          {
+            "filename": "fill_swatch_00004_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 128,
+              "height": 128
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "53ba96c8-3a4a-4c82-9a6a-07ffb670566e",
+            "timestamp": 1797599226844
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [],
+            "prompt_id": "53ba96c8-3a4a-4c82-9a6a-07ffb670566e",
+            "timestamp": 1797599226844
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "53ba96c8-3a4a-4c82-9a6a-07ffb670566e",
+            "timestamp": 1797599226851
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "2": {
+        "node_id": "2",
+        "display_node": "2",
+        "parent_node": null,
+        "real_node_id": "2"
+      }
+    }
+  }
+}

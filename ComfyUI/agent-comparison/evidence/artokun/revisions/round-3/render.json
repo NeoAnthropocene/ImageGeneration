@@ -1,0 +1,32 @@
+{
+  "series": "revisions",
+  "index": "3",
+  "seed": 63102,
+  "port": 18765,
+  "engine": "cuda",
+  "prompt": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of matte charcoal slate. Exactly one small whole yellow lemon lies fully in frame on the slate to the left of the bottle, with a clear strip of empty slate between the lemon and the bottle. The bottle's translucent deep cobalt blue glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined cobalt-blue-tinted shadow from the bottle's foot across the bare slate to the right. Bright cobalt blue refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte slate, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or other props.",
+  "prompt_id": "67da87ac-d7cb-4465-b6af-cfc6c25e2e28",
+  "unscored": false,
+  "route": "common guarded ComfyUI POST",
+  "submitted_utc": "2026-12-18T13:12:59.058+00:00",
+  "queued_utc": "2026-12-18T13:12:59.076+00:00",
+  "started_utc": "2026-12-18T13:12:59.077+00:00",
+  "ended_utc": "2026-12-18T13:13:01.155+00:00",
+  "server_ms": 2078,
+  "queue_to_success_ms": 2079,
+  "enqueue_ms": 18.88,
+  "host_wait_ms": 2311.18,
+  "history_polls": 18,
+  "host_graph_validation_ms": 83.23,
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7"
+  ],
+  "sha256_rgb": "c126b4fb37c8e36f1e2f80993485a07ce73022f062369b942447ea6c0d4c8cdf",
+  "sha256_png": "1eb1b3acdb58ddb7f105be740642842ff1c691b84d2a89457dbc54d425818a4b",
+  "native_artokun_render_calls": 0,
+  "source_filename": "fill_revisions_00003_.png"
+}

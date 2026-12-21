@@ -1,0 +1,341 @@
+{
+  "pin": "919ca17db5f3782353118bf2b96ddeb93ca70c0a",
+  "files": {
+    "claude-code-local/commands/generate-image.md": {
+      "scope": "local-command",
+      "bytes": 4729,
+      "characters": 4711,
+      "pages": 1,
+      "sha256": "8d209f4e2c87e6882ed752bc7605f0e2026cf3c4df39ea3b3f1b88aa609f1d01"
+    },
+    "claude-code-local/commands/generate-video.md": {
+      "scope": "local-command",
+      "bytes": 9889,
+      "characters": 9853,
+      "pages": 2,
+      "sha256": "135ff8034053148a8e21b9f5d1f85dfca33f47a1a98853536a32bc1686151251"
+    },
+    "claude-code-local/commands/help.md": {
+      "scope": "local-command",
+      "bytes": 2539,
+      "characters": 2531,
+      "pages": 1,
+      "sha256": "da7ab1d301859a2d63296ce0f0348267a467f2a0a6b46a2380d79c70efe8b226"
+    },
+    "claude-code-local/commands/project-status.md": {
+      "scope": "local-command",
+      "bytes": 836,
+      "characters": 832,
+      "pages": 1,
+      "sha256": "ee0d5c8a7206e655c8f58b01ffa95bbd745471498ac08ecfc9e67f17e6d7f753"
+    },
+    "claude-code-local/commands/search-models.md": {
+      "scope": "local-command",
+      "bytes": 1073,
+      "characters": 1069,
+      "pages": 1,
+      "sha256": "67a040090a77f84c88f26b55da5dc752f37bd085f2bfaa95f9e0b00c78a084f9"
+    },
+    "claude-code-local/commands/search-nodes.md": {
+      "scope": "local-command",
+      "bytes": 1511,
+      "characters": 1497,
+      "pages": 1,
+      "sha256": "ae0a58e96a5154628fa7bf5c51fd6c5960b01c6ffb6f0a6abfa94520468ffbfa"
+    },
+    "claude-code-local/commands/search-templates.md": {
+      "scope": "local-command",
+      "bytes": 1126,
+      "characters": 1122,
+      "pages": 1,
+      "sha256": "5ec0ad828212ec884ed034e43af33585c831ac58d9c314c1f179e6e8b1f66344"
+    },
+    "claude-code/skills/clone-voice/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 2840,
+      "characters": 2838,
+      "pages": 1,
+      "sha256": "56adcab97f5c7831f7dc6a4e5b177698eda5bb55dc13c1def047e69ea494d140"
+    },
+    "claude-code/skills/consistent-characters/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 2020,
+      "characters": 2020,
+      "pages": 1,
+      "sha256": "4ebff39c4ed19ca53b81ce9c886caedb46a506369f00f1cf9343143b4dc1612f"
+    },
+    "claude-code/skills/generate-3d/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 4077,
+      "characters": 4073,
+      "pages": 1,
+      "sha256": "3c885fe3da054b63ca361375dd0b31c09d8ad98905310c940fce2b78ac3f3152"
+    },
+    "claude-code/skills/generate-audio/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 4197,
+      "characters": 4193,
+      "pages": 1,
+      "sha256": "7222c030fa16145a41fb4f48643260dcfa5a7ee1e7594bb438774f7fed991056"
+    },
+    "claude-code/skills/generate-image/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 4772,
+      "characters": 4768,
+      "pages": 1,
+      "sha256": "293e7b0d5a7d796250ce2dca5a8766be8db1cd08ccd0bad065d32493bd11d838"
+    },
+    "claude-code/skills/generate-video/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 6427,
+      "characters": 6423,
+      "pages": 2,
+      "sha256": "330a60fca460a6b594e94a45fce5f2645a98bf281003921b36226fd08114bb6f"
+    },
+    "claude-code/skills/help/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 2010,
+      "characters": 2010,
+      "pages": 1,
+      "sha256": "6b5705a994cc7fb62a4e388ad5bd59ccd913013d9c7467c83836051d998af95a"
+    },
+    "claude-code/skills/remove-background/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 2608,
+      "characters": 2608,
+      "pages": 1,
+      "sha256": "97cb545037bb8fe2e59bf457c2df5876b758f720dab6053def0e97a462e1a88b"
+    },
+    "claude-code/skills/search-models/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 1013,
+      "characters": 1013,
+      "pages": 1,
+      "sha256": "ef4e42e1b31d8ee717ae2c280f237bce89961ccffb24fe335d53cae72db4a46a"
+    },
+    "claude-code/skills/search-nodes/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 1019,
+      "characters": 1019,
+      "pages": 1,
+      "sha256": "25b691297a50016a9bdd0a9523b76e885dc69eba1c3b2a38284b72ca950fe71b"
+    },
+    "claude-code/skills/search-templates/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 1057,
+      "characters": 1057,
+      "pages": 1,
+      "sha256": "023fc9ac12e2f432ab2a565be45e69891864ce0f4a95b9719ab6467f8eb37961"
+    },
+    "claude-code/skills/upscale-image/SKILL.md": {
+      "scope": "cloud-skill",
+      "bytes": 2401,
+      "characters": 2401,
+      "pages": 1,
+      "sha256": "c16d6b27f08c974f3e991b74466fb5563e4b0fb5421feee3a7e49766e7f191b4"
+    },
+    "claude-code/commands/clone-voice.md": {
+      "scope": "cloud-command",
+      "bytes": 5585,
+      "characters": 5551,
+      "pages": 1,
+      "sha256": "1c48d2e08b1682c8004552d6fda3ed710014a792f25be7f16ee639e8ca32332e"
+    },
+    "claude-code/commands/combine-people.md": {
+      "scope": "cloud-command",
+      "bytes": 3964,
+      "characters": 3964,
+      "pages": 1,
+      "sha256": "3244d9f2d34a1c1f40d4b289ef1b9ef16f29d8031f9e9abce9b5fc0ee0ad2ff1"
+    },
+    "claude-code/commands/generate-3d.md": {
+      "scope": "cloud-command",
+      "bytes": 9012,
+      "characters": 9004,
+      "pages": 2,
+      "sha256": "49a2a3a4e6bc564a125cafc838c6da58654764f9abd92873f9894262a140be64"
+    },
+    "claude-code/commands/generate-audio.md": {
+      "scope": "cloud-command",
+      "bytes": 8297,
+      "characters": 8263,
+      "pages": 2,
+      "sha256": "28042111d488e6c589843367d7b353797767be1cb26cc4c6097b709e7f2d75eb"
+    },
+    "claude-code/commands/generate-image.md": {
+      "scope": "cloud-command",
+      "bytes": 8865,
+      "characters": 8833,
+      "pages": 2,
+      "sha256": "77d614e9177dd4fc5225771cfc873d80a3f3a5471eab2adc52b6953b916d9e66"
+    },
+    "claude-code/commands/generate-video.md": {
+      "scope": "cloud-command",
+      "bytes": 23793,
+      "characters": 23681,
+      "pages": 4,
+      "sha256": "c52000fb1787fff2765fbb4285b1e691ddc8749ef36f22fba088f19f1a2fb5bd"
+    },
+    "claude-code/commands/help.md": {
+      "scope": "cloud-command",
+      "bytes": 1567,
+      "characters": 1567,
+      "pages": 1,
+      "sha256": "7944ed426ba5233757b3b74135b38be7f1c28eb71f1ddb5d0c1eb515e888e785"
+    },
+    "claude-code/commands/remove-background.md": {
+      "scope": "cloud-command",
+      "bytes": 4477,
+      "characters": 4469,
+      "pages": 1,
+      "sha256": "36db670dad9fe65bd8443685f47c6d18b4dea4c90d3058601918fab21092b627"
+    },
+    "claude-code/commands/search-models.md": {
+      "scope": "cloud-command",
+      "bytes": 593,
+      "characters": 593,
+      "pages": 1,
+      "sha256": "17d91e7a2d03edfc2783a598a26ff09ca8f16a4d02d28695485baa4941b54a36"
+    },
+    "claude-code/commands/search-nodes.md": {
+      "scope": "cloud-command",
+      "bytes": 660,
+      "characters": 660,
+      "pages": 1,
+      "sha256": "0605af3f54d15e03d03b44baeb46af81dda8958b7fb3863ace3518d60537085f"
+    },
+    "claude-code/commands/search-templates.md": {
+      "scope": "cloud-command",
+      "bytes": 804,
+      "characters": 804,
+      "pages": 1,
+      "sha256": "c063b0afbf8c5922f674ff140b81f9d17ee40181b690cd5c35b96665da54ba52"
+    },
+    "claude-code/commands/upscale-image.md": {
+      "scope": "cloud-command",
+      "bytes": 4500,
+      "characters": 4490,
+      "pages": 1,
+      "sha256": "77575cbda355f792a50c2b96eeead92e86470ddbde2682bbc2191237ee292662"
+    },
+    "skills/comfy-generate-3d.md": {
+      "scope": "cloud-portable",
+      "bytes": 8953,
+      "characters": 8945,
+      "pages": 2,
+      "sha256": "006fcf182792b3d3a9fe79b1ec72087c27d95f69c22115942507f5c8442a59b0"
+    },
+    "skills/comfy-generate-audio.md": {
+      "scope": "cloud-portable",
+      "bytes": 8217,
+      "characters": 8183,
+      "pages": 2,
+      "sha256": "09fc7a745c968004aeee7c47a48a92b5cc8567d3b7179126811f141b9048e275"
+    },
+    "skills/comfy-generate-image.md": {
+      "scope": "cloud-portable",
+      "bytes": 8791,
+      "characters": 8759,
+      "pages": 2,
+      "sha256": "b2d89999b4dc99980db34fa15784e89b735543fe24e3b1d6e786d1f9c07adb50"
+    },
+    "skills/comfy-generate-video.md": {
+      "scope": "cloud-portable",
+      "bytes": 25608,
+      "characters": 25486,
+      "pages": 5,
+      "sha256": "8497422c348b56331029b8db46d7c15f55356ee6cfd858e1b22b4941e837bb73"
+    },
+    "skills/comfy-help.md": {
+      "scope": "cloud-portable",
+      "bytes": 1507,
+      "characters": 1507,
+      "pages": 1,
+      "sha256": "612493fd9e753cb3e60b5212c4cf72b400e6993fd69dd896b39c7ae89a6cd3b7"
+    },
+    "skills/comfy-remove-background.md": {
+      "scope": "cloud-portable",
+      "bytes": 4402,
+      "characters": 4394,
+      "pages": 1,
+      "sha256": "54583f8054ff3f8d335b2540a09adf0ba963b39c79e1643d641544f69ed97f3d"
+    },
+    "skills/comfy-rickroll.md": {
+      "scope": "cloud-portable",
+      "bytes": 525,
+      "characters": 525,
+      "pages": 1,
+      "sha256": "4e0a039c1bfed011a1dae779457895008c4cfc7c1c73016ea626875e578e7296"
+    },
+    "skills/comfy-search-models.md": {
+      "scope": "cloud-portable",
+      "bytes": 536,
+      "characters": 536,
+      "pages": 1,
+      "sha256": "c29daa5587531e224c3b039898206d98b115dc11bd683eb0806025988c2646a7"
+    },
+    "skills/comfy-search-nodes.md": {
+      "scope": "cloud-portable",
+      "bytes": 593,
+      "characters": 593,
+      "pages": 1,
+      "sha256": "1351d89f059c6ef40b4b3f672c818b97857df7be944ef8e0fe69a98a789bf2e6"
+    },
+    "skills/comfy-search-templates.md": {
+      "scope": "cloud-portable",
+      "bytes": 736,
+      "characters": 736,
+      "pages": 1,
+      "sha256": "98423dd9de570bd67346d2297da75731767165e6d49671d7be64a0412313e57f"
+    },
+    "skills/comfy-upscale-image.md": {
+      "scope": "cloud-portable",
+      "bytes": 4444,
+      "characters": 4434,
+      "pages": 1,
+      "sha256": "bb5b69344d11207413fc31c95fd12dcb54c64e9fa7ec9cb700780094b6f0fe18"
+    },
+    "skills/technique-combine-people.md": {
+      "scope": "cloud-portable",
+      "bytes": 4821,
+      "characters": 4817,
+      "pages": 1,
+      "sha256": "974e81c9efddf39ea1d8ddca42c5620e66a809335557f8624c32dda11c002cd8"
+    },
+    "skills/technique-consistent-characters.md": {
+      "scope": "cloud-portable",
+      "bytes": 5909,
+      "characters": 5903,
+      "pages": 1,
+      "sha256": "e6ec96ea269a8ae3e8a4ca89ae1f55c53d5ddcd0341401e69dbdae0779a73567"
+    },
+    "skills/technique-multi-scene-comic.md": {
+      "scope": "cloud-portable",
+      "bytes": 15346,
+      "characters": 15326,
+      "pages": 3,
+      "sha256": "0359b3a32fb8aec3af8e537db17bd937b7590ca18c5315e89aaf17b82f60f00f"
+    },
+    "skills/technique-transparent-subject-compositing.md": {
+      "scope": "cloud-portable",
+      "bytes": 13092,
+      "characters": 13026,
+      "pages": 3,
+      "sha256": "7edd5fb50291de092bac49bd4406bae3dd4d42431e36ab7c3d30fbd8b255db21"
+    },
+    "openclaw/comfy/SKILL.md": {
+      "scope": "cloud-openclaw",
+      "bytes": 6722,
+      "characters": 6674,
+      "pages": 2,
+      "sha256": "3cfd7e371540dd1d3aaba0be7599d8d4481a4763ca53a3cd25ebbc260f45ea26"
+    },
+    "claude-code-sdk/skills/comfy-sdk/SKILL.md": {
+      "scope": "sdk-skill",
+      "bytes": 14695,
+      "characters": 14693,
+      "pages": 3,
+      "sha256": "af6a471b48183062d400a683b01569f1864855c603dde68911833d457d8d7b90"
+    }
+  }
+}

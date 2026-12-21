@@ -1,0 +1,123 @@
+{
+  "calls": [
+    {
+      "id": "1",
+      "node": "UNETLoader",
+      "inputs": {
+        "unet_name": "z_image_turbo_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": "2",
+      "node": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen_3_4b.safetensors",
+        "type": "lumina2"
+      }
+    },
+    {
+      "id": "3",
+      "node": "VAELoader",
+      "inputs": {
+        "vae_name": "ae.safetensors"
+      }
+    },
+    {
+      "id": "4",
+      "node": "CLIPTextEncode",
+      "inputs": {
+        "clip": [
+          "2",
+          0
+        ],
+        "text": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled deep cobalt-blue transparent glass perfume bottle stands upright on a continuous slab of matte charcoal-gray slate. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of empty slate between the lemon and the bottle. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly cobalt-blue shadow across the dark charcoal slate to the right, fully in frame. A narrow bright cobalt-blue caustic runs inside the shadow. Fine matte slate grain, sharp glass highlights, restrained luxury editorial styling. Unmarked glass, no lettering, logos or people."
+      }
+    },
+    {
+      "id": "5",
+      "node": "ConditioningZeroOut",
+      "inputs": {
+        "conditioning": [
+          "4",
+          0
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "node": "LoadImage",
+      "inputs": {
+        "image": "ref_ts_r3.png"
+      }
+    },
+    {
+      "id": "6",
+      "node": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "10",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "node": "KSampler",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "seed": 63102,
+        "steps": 9,
+        "cfg": 1.0,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "positive": [
+          "4",
+          0
+        ],
+        "negative": [
+          "5",
+          0
+        ],
+        "latent_image": [
+          "6",
+          0
+        ],
+        "denoise": 0.65
+      }
+    },
+    {
+      "id": "8",
+      "node": "VAEDecode",
+      "inputs": {
+        "samples": [
+          "7",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "node": "SaveImage",
+      "inputs": {
+        "images": [
+          "8",
+          0
+        ],
+        "filename_prefix": "brief_ts"
+      }
+    }
+  ],
+  "seed_binding": "7.seed"
+}

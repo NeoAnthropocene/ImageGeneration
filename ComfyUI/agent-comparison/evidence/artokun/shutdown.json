@@ -1,0 +1,28 @@
+{
+  "isolated_servers": [
+    {
+      "checked_utc": "2026-12-18T13:18:31.280+00:00",
+      "port": 18766,
+      "device": "cpu",
+      "history_count": 4,
+      "queue_empty": true,
+      "service_stopped": true,
+      "stopped_isolated_pids": [
+        55644,
+        47756
+      ]
+    },
+    {
+      "checked_utc": "2026-12-18T13:18:33.670+00:00",
+      "port": 18765,
+      "device": "cuda",
+      "history_count": 19,
+      "queue_empty": true,
+      "service_stopped": true,
+      "stopped_isolated_pids": [
+        42460,
+        9316
+      ]
+    }
+  ]
+}

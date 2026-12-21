@@ -1,0 +1,184 @@
+{
+  "36356c20-eeb0-4c3c-99ac-93229fc39e91": {
+    "prompt": [
+      3,
+      "36356c20-eeb0-4c3c-99ac-93229fc39e91",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2",
+            "device": "default"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of matte charcoal slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent deep cobalt blue glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped deep cobalt blue cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. One small whole yellow lemon rests on the slate to the left of the bottle, with a clear strip of bare slate between the lemon and the bottle. Only the bottle, the single lemon and the slate, with no lettering, labels, logos, people or other props.",
+            "clip": [
+              "2",
+              0
+            ]
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "ModelSamplingAuraFlow",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3.0
+          }
+        },
+        "8": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "7",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "res_multistep",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "4",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "9": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "10": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "revisions_official"
+          }
+        }
+      },
+      {
+        "comfy_usage_source": "comfy-cli",
+        "client_id": "7fc1c96c-bd94-41b3-a4ec-58ef2d984294",
+        "create_time": 1797594703127
+      },
+      [
+        "10"
+      ]
+    ],
+    "outputs": {
+      "10": {
+        "images": [
+          {
+            "filename": "revisions_official_00003_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "36356c20-eeb0-4c3c-99ac-93229fc39e91",
+            "timestamp": 1797594703128
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "7"
+            ],
+            "prompt_id": "36356c20-eeb0-4c3c-99ac-93229fc39e91",
+            "timestamp": 1797594703128
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "36356c20-eeb0-4c3c-99ac-93229fc39e91",
+            "timestamp": 1797594704694
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "10": {
+        "node_id": "10",
+        "display_node": "10",
+        "parent_node": null,
+        "real_node_id": "10"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "structure": "pass",
+  "strict_topology_match": false,
+  "repaired_catalog_path": "direct edge",
+  "prompt_concept_indicators": {
+    "diffuse morning light": true,
+    "pale gray marble": true,
+    "short soft green shadow": true,
+    "pear bottle and leaf stopper": true
+  },
+  "hero_prompt": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble with subtle gray veining. Cool diffuse morning window light from the left casts a short, soft but clearly visible emerald-green shadow just to the right of the bottle. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+  "concepts_need_human_review": true
+}

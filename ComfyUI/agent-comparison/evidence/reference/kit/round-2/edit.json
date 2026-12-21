@@ -1,0 +1,26 @@
+{
+  "route": "kit",
+  "round": 2,
+  "native_calls": 0,
+  "native_attempts": [],
+  "direct_metadata_attempts": [],
+  "errors": [],
+  "prior_png": "agent-comparison/evidence/reference/kit/round-1/image.png",
+  "prior_png_viewed": true,
+  "prior_png_observation": "Deep blue pear-shaped glass and brass leaf on pink stone, with cyan-blue refracted light inside a dark rightward shadow.",
+  "prior_png_sha256": "9977f7c1b24e6a2861d110461af03ea9998019fa75952fb148c9d796d9d9487e",
+  "prior_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged shadow diagonally to the right across the pink stone, with vivid cobalt-blue refracted light inside it. Keep the right half open so the cobalt-blue light in the shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+  "new_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with a subtle natural grain. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged shadow diagonally to the right across the charcoal slate, with vivid cobalt-blue refracted light inside it. Keep the right half open so the cobalt-blue light in the shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+  "graph_changes": {
+    "5.text": {
+      "prior": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged shadow diagonally to the right across the pink stone, with vivid cobalt-blue refracted light inside it. Keep the right half open so the cobalt-blue light in the shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+      "new": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with a subtle natural grain. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged shadow diagonally to the right across the charcoal slate, with vivid cobalt-blue refracted light inside it. Keep the right half open so the cobalt-blue light in the shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props."
+    },
+    "10.image": {
+      "source": "reference-inputs/ref_kit_r2.png",
+      "uploaded_name": "eef07a04-ref_kit_r2.png"
+    }
+  },
+  "seed": 63102,
+  "denoise": 0.65
+}

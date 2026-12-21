@@ -1,0 +1,171 @@
+{
+  "d4654839-fd44-4b16-b0e2-599c323805a1": {
+    "prompt": [
+      8,
+      "d4654839-fd44-4b16-b0e2-599c323805a1",
+      {
+        "1": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        "2": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        "3": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        "4": {
+          "class_type": "EmptySD3LatentImage",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        "5": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with faint natural stippling. Exactly one small whole yellow lemon rests on the slate to the left of the bottle, fully in frame, with a clear strip of empty slate between the fruit and the bottle. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the charcoal slate. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, and no other props."
+          }
+        },
+        "6": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        "7": {
+          "class_type": "KSampler",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "seed": 63102,
+            "steps": 9,
+            "cfg": 1.0,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "4",
+              0
+            ],
+            "denoise": 1.0
+          }
+        },
+        "8": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "7",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        "9": {
+          "class_type": "SaveImage",
+          "inputs": {
+            "images": [
+              "8",
+              0
+            ],
+            "filename_prefix": "revisions_kit"
+          }
+        }
+      },
+      {
+        "client_id": "db7954a3-b85f-4a47-be71-e0ae4798902b",
+        "create_time": 1797594912746
+      },
+      [
+        "9"
+      ]
+    ],
+    "outputs": {
+      "9": {
+        "images": [
+          {
+            "filename": "revisions_kit_00004_.png",
+            "subfolder": "",
+            "type": "output",
+            "metadata": {
+              "kind": "image",
+              "width": 512,
+              "height": 512
+            }
+          }
+        ]
+      }
+    },
+    "status": {
+      "status_str": "success",
+      "completed": true,
+      "messages": [
+        [
+          "execution_start",
+          {
+            "prompt_id": "d4654839-fd44-4b16-b0e2-599c323805a1",
+            "timestamp": 1797594912746
+          }
+        ],
+        [
+          "execution_cached",
+          {
+            "nodes": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "prompt_id": "d4654839-fd44-4b16-b0e2-599c323805a1",
+            "timestamp": 1797594912747
+          }
+        ],
+        [
+          "execution_success",
+          {
+            "prompt_id": "d4654839-fd44-4b16-b0e2-599c323805a1",
+            "timestamp": 1797594914305
+          }
+        ]
+      ]
+    },
+    "meta": {
+      "9": {
+        "node_id": "9",
+        "display_node": "9",
+        "parent_node": null,
+        "real_node_id": "9"
+      }
+    }
+  }
+}

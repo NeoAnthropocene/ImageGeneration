@@ -1,0 +1,62 @@
+{
+  "official_mcp": {
+    "version": "0.11.0",
+    "commit": "df37dc8963aabd7a2f66fd401a23cee8190cd4e0",
+    "server_py_sha256": "d921967f1a68b1c4a4402d77d88b074e30cd72b334f0f95f9cce180c795ad8dc",
+    "source": "https://github.com/Comfy-Org/comfy-mcp/tree/df37dc8963aabd7a2f66fd401a23cee8190cd4e0",
+    "comfy_cli_installed_version": "1.15.0"
+  },
+  "official_skills": {
+    "commit": "919ca17db5f3782353118bf2b96ddeb93ca70c0a",
+    "source": "https://github.com/Comfy-Org/comfy-skills/tree/919ca17db5f3782353118bf2b96ddeb93ca70c0a",
+    "license": "MIT",
+    "previous_pin": "8842c8b895bc1443bc608cce6d37f9db3c15cc5f",
+    "local_command_versions_byte_identical": true,
+    "scopes": {
+      "local-command": {
+        "files": 7,
+        "utf8_bytes": 21703,
+        "qwen_tokens": 5070
+      },
+      "cloud-skill": {
+        "files": 12,
+        "utf8_bytes": 34441,
+        "qwen_tokens": 7842
+      },
+      "cloud-command": {
+        "files": 12,
+        "utf8_bytes": 72117,
+        "qwen_tokens": 17291
+      },
+      "cloud-portable": {
+        "files": 15,
+        "utf8_bytes": 103480,
+        "qwen_tokens": 25075
+      },
+      "cloud-openclaw": {
+        "files": 1,
+        "utf8_bytes": 6722,
+        "qwen_tokens": 1697
+      },
+      "sdk-skill": {
+        "files": 1,
+        "utf8_bytes": 14695,
+        "qwen_tokens": 3785
+      }
+    },
+    "all_files_qwen_tokens": 60760,
+    "injected_document_count": 21,
+    "injected_source_utf8_bytes": 78956,
+    "injected_source_qwen_tokens": 18792,
+    "qwen_context_tokens": 32768,
+    "all_files_available_paginated": true
+  },
+  "sdk": {
+    "version": "2.25.1",
+    "commit": "84b4f869ce8d387e8ecaef74230fb1a1780e94d7",
+    "source": "https://github.com/rvion/comfy-ts/tree/84b4f869ce8d387e8ecaef74230fb1a1780e94d7",
+    "verified_source_files": 301,
+    "verified_runtime_packages": 9,
+    "package_lock_sha256": "7e80d11a7f1621056d6ca8d586d61620bb689b355577373e2a38a1e53b66e313"
+  }
+}

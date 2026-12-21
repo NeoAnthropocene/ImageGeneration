@@ -1,0 +1,16 @@
+# Official MCP video handoff
+
+The editable graph is `video.workflow.json`. Its corresponding executable API graph is `video.prompt.json`. The staged `intel_official_hero.png` is the evaluator-verified bottle photograph. I inspected the actual frame. The motion prompt specifies a gently visible straight push-in, preserves the emerald bottle, brass leaf stopper, cast shadow and marble, and keeps the full silhouette in frame.
+
+- Node 1 loads the exact staged basename and connects its image directly to node 9, `LTXVImgToVideo`. Node 9 encodes the Hero reference with the LTX-2.5 video VAE at strength 0.95 and allocates 256 × 256 video, 17 frames and batch 1.
+- The model is `ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors`. The projected encoder is `gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors`, with the CLIP loader set to `ltxv`. The separate VAEs are `ltx-2.5-video-vae-bf16.safetensors` and `ltx-2.5-audio-vae-bf16.safetensors`, both listed by native `VAELoader`. The AV model samples with a matching empty audio latent at 17 frames, 24 fps and batch 1. The graph decodes only video and packages a silent clip.
+- A single `SamplerCustomAdvanced` uses Euler, CFG 1, fixed seed 63102, and the eight-step distilled sigma sequence `1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0`.
+- `CreateVideo` sets 24 fps. One `SaveVideo` exports H.264 MP4 using prefix `intel/hero-motion`. There are no intermediate outputs.
+
+## Checks and tool receipt
+
+`video-native.jsonl` contains 30 semantic official MCP calls and untouched responses. It records 3 native node searches, 3 native model lookups, 20 node schema gets, 2 validations and 2 slot/notes inspections. The model alias invokes `search_models` and the response reports folder tags across all results. Three stdio sessions performed initialization, initialized notification and tools/list separately. Both graph validations against live local schemas reported valid with zero errors and warnings. The native validator converted the 20-node UI graph internally. No generation or submission was performed in this phase.
+
+The slot tool correctly resolved image sizing, length, seed and output fps. It treated the audio latent's union-typed fps widget as a socket and then misread the following batch widget. Direct local object-info confirms that `frame_rate` is rendered with a FLOAT widget and its preceding and succeeding widgets are `frames_number` and `batch_size`. The frontend array is `[17, 24.0, 1]`, and the API defines those three fields explicitly as 17, 24.0 and 1. The native node listing also elides the nested SaveVideo format choices. Four direct metadata GETs, kept in `video-direct-metadata.jsonl`, checked the nested MP4 codec schema, float union widget, fixed seed widget and an unused float primitive option.
+
+Local Python authored both graphs from one definition using native schemas for sockets and widget ordering, with the direct metadata details above. Native editing and standalone export were unavailable through the approved catalogue. The scoped validation copies were made under the approved fixed basenames. The still workflow and its associated evidence were left untouched during video work.

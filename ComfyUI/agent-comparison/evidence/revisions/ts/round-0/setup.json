@@ -1,0 +1,18 @@
+{
+  "route": "ts",
+  "round": 0,
+  "prior_source": "work/revisions-ts/baseline-source.json",
+  "prior_graph": "work/revisions-ts/baseline-graph.json",
+  "native_operation_counts": {
+    "sdk_session": 1,
+    "build_sdk": 1,
+    "run_sdk": 0
+  },
+  "direct_metadata_attempts": 0,
+  "errors": [],
+  "validation": {
+    "seed": 63102,
+    "native_graph_matches_expected": true
+  },
+  "native_build_http": []
+}

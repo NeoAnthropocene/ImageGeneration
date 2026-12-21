@@ -1,0 +1,37 @@
+[
+  {
+    "file": "control-authoring/edits.native.json",
+    "original_bytes": 19779,
+    "original_sha256": "f995ff2c47304ab13ccdd540544a4c7a4441831885cf9ad24fb71d34eafecb79",
+    "archived_sha256": "4ef3c74d243ab449ffac41ca19e9cf33a99885cfe51267053eca60b5b245dfdd",
+    "host_prefix_normalized": true
+  },
+  {
+    "file": "control-authoring/validations.native.json",
+    "original_bytes": 10555,
+    "original_sha256": "dc13a859ca77400373bbdf842b5afafb344a2206131c5c712ddacd59f3cdcd70",
+    "archived_sha256": "9d261326a90952db24b6da6bb8fc5d76b7eabf21709711dc68dfe3e2921b84e9",
+    "host_prefix_normalized": true
+  },
+  {
+    "file": "control-edits/edits.native.json",
+    "original_bytes": 19763,
+    "original_sha256": "572ff289439c819add12e6cae5a4b69143281ec8d9bc6681b895787f73937dab",
+    "archived_sha256": "a4587b8d373fa01179451b8710f4a8e3fc51960bbe56c7da36e1c18d9e73743a",
+    "host_prefix_normalized": true
+  },
+  {
+    "file": "control-edits/validations.native.json",
+    "original_bytes": 10538,
+    "original_sha256": "72ef57d863b127707f9cd2fdfff375eeb912d562f034a50a3685b3a27a221591",
+    "archived_sha256": "32e88d960a9da539802c0eddd207a63d8fdba58b8cbd7ac93184f295a78d8a97",
+    "host_prefix_normalized": true
+  },
+  {
+    "file": "security/compact-smoke-native.json",
+    "original_bytes": 25268,
+    "original_sha256": "80504944c012bfa37be6f7960d83f7d67b147735023e1f6da448dc7d6c6d93e6",
+    "archived_sha256": "54b9b0a89fa3042abc82762db16ff12ba53fc716952e56e9770b3a6ff04309c8",
+    "host_prefix_normalized": true
+  }
+]

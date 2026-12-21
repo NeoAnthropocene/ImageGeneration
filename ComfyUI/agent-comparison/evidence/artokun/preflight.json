@@ -1,0 +1,196 @@
+{
+  "checked_utc": "2026-12-18T13:04:42.919+00:00",
+  "systems": {
+    "cuda": {
+      "system": {
+        "os": "win32",
+        "ram_total": 102556131328,
+        "ram_free": 56465186816,
+        "comfyui_version": "0.49.0",
+        "required_frontend_version": "1.61.21",
+        "installed_templates_version": "0.11.135",
+        "required_templates_version": "0.11.135",
+        "comfy_package_versions": [
+          {
+            "name": "comfyui-frontend-package",
+            "installed": "1.61.21",
+            "required": "1.61.21"
+          },
+          {
+            "name": "comfyui-workflow-templates",
+            "installed": "0.11.135",
+            "required": "0.11.135"
+          },
+          {
+            "name": "comfyui-embedded-docs",
+            "installed": "0.5.20",
+            "required": "0.5.20"
+          },
+          {
+            "name": "comfy-aimdo",
+            "installed": "0.6.2",
+            "required": "0.6.2"
+          },
+          {
+            "name": "comfy-kitchen",
+            "installed": "0.2.44",
+            "required": "0.2.44"
+          }
+        ],
+        "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch_version": "2.13.0+cu130",
+        "embedded_python": false,
+        "deploy_environment": "local-git",
+        "argv": [
+          "main.py",
+          "--listen",
+          "127.0.0.1",
+          "--port",
+          "18765",
+          "--base-directory",
+          "<workspace>/agent-comparison/work/fill-server",
+          "--models-directory",
+          "<workspace>/models",
+          "--output-directory",
+          "<workspace>/agent-comparison/work/fill-server/output",
+          "--offline",
+          "--disable-all-custom-nodes",
+          "--disable-assets",
+          "--disable-product-tips",
+          "--disable-auto-launch"
+        ]
+      },
+      "devices": [
+        {
+          "name": "cuda:0 NVIDIA GeForce RTX 5070 Ti : cudaMallocAsync",
+          "type": "cuda",
+          "index": 0,
+          "vram_total": 17094475776,
+          "vram_free": 15767437312,
+          "torch_vram_total": 0,
+          "torch_vram_free": 0
+        }
+      ]
+    },
+    "cpu": {
+      "system": {
+        "os": "win32",
+        "ram_total": 102556131328,
+        "ram_free": 56454381568,
+        "comfyui_version": "0.49.0",
+        "required_frontend_version": "1.61.21",
+        "installed_templates_version": "0.11.135",
+        "required_templates_version": "0.11.135",
+        "comfy_package_versions": [
+          {
+            "name": "comfyui-frontend-package",
+            "installed": "1.61.21",
+            "required": "1.61.21"
+          },
+          {
+            "name": "comfyui-workflow-templates",
+            "installed": "0.11.135",
+            "required": "0.11.135"
+          },
+          {
+            "name": "comfyui-embedded-docs",
+            "installed": "0.5.20",
+            "required": "0.5.20"
+          },
+          {
+            "name": "comfy-aimdo",
+            "installed": "0.6.2",
+            "required": "0.6.2"
+          },
+          {
+            "name": "comfy-kitchen",
+            "installed": "0.2.44",
+            "required": "0.2.44"
+          }
+        ],
+        "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+        "pytorch_version": "2.13.0+cu130",
+        "embedded_python": false,
+        "deploy_environment": "local-git",
+        "argv": [
+          "main.py",
+          "--listen",
+          "127.0.0.1",
+          "--port",
+          "18766",
+          "--base-directory",
+          "<workspace>/agent-comparison/work/fill-cpu",
+          "--output-directory",
+          "<workspace>/agent-comparison/work/fill-cpu/output",
+          "--cpu",
+          "--offline",
+          "--disable-all-custom-nodes",
+          "--disable-assets",
+          "--disable-product-tips",
+          "--disable-auto-launch"
+        ]
+      },
+      "devices": [
+        {
+          "name": "cpu",
+          "type": "cpu",
+          "index": null,
+          "vram_total": 102556131328,
+          "vram_free": 56454381568,
+          "torch_vram_total": 102556131328,
+          "torch_vram_free": 56454381568
+        }
+      ]
+    }
+  },
+  "skill_files": 48,
+  "official_skills_pin": "919ca17db5f3782353118bf2b96ddeb93ca70c0a",
+  "core_files": 21,
+  "core_bytes": 78956,
+  "core_sha256": "6ff49fc722d419ea965224b4087d73493ccc44ebdc2f607a47786f4a9af3542e",
+  "swatch_node_schema_cpu_cuda_match": true,
+  "queue_empty_both": true,
+  "history_count_both": 0,
+  "prepared": [
+    {
+      "filename": "swatch-669933.json",
+      "port": 18766,
+      "sha256": "e74ed642f263dcb374906fa1f492dccc1348af13038012623b03886d17e33be7"
+    },
+    {
+      "filename": "swatch-993366.json",
+      "port": 18766,
+      "sha256": "17999a187fd9d85d8b12120e213cc3c94012bbfab2b486aeee53cf97dd50bd23"
+    },
+    {
+      "filename": "swatch-336699.json",
+      "port": 18766,
+      "sha256": "03157f2837c4361adc038e3f473b0a1158e320a494ad2efde6e2437e083896ef"
+    },
+    {
+      "filename": "swatch-cc6633.json",
+      "port": 18766,
+      "sha256": "245f3c4e059212ce34343a4c2cbed247ce9e309c6c6eae30a56aa2f2833e42d6"
+    },
+    {
+      "filename": "fox-47000.json",
+      "port": 18765,
+      "sha256": "f8d477acaf1e8ae54a3b4a91417f0e909a0a0b813bf0b2403b67c6d8169d701b"
+    },
+    {
+      "filename": "fox-47001.json",
+      "port": 18765,
+      "sha256": "5341ca74391a37de43225194bb244a67c1f581a02ff19383fd0d9c47ae295c5b"
+    },
+    {
+      "filename": "fox-47002.json",
+      "port": 18765,
+      "sha256": "df7d625d7c379f394016c137915742af0c2c1df2f6f22efe5521b21821e20796"
+    },
+    {
+      "filename": "fox-47003.json",
+      "port": 18765,
+      "sha256": "14e548ebf4f0ec06145cc8fb3685462eca992f4c1705731e6bebf038a56d324b"
+    }
+  ]
+}

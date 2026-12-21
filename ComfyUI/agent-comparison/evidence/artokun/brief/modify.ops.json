@@ -1,0 +1,139 @@
+[
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "modify",
+      "workflow": {},
+      "operations": [
+        {
+          "op": "add_node",
+          "class_type": "UNETLoader",
+          "id": "1",
+          "inputs": {
+            "unet_name": "z_image_turbo_int8_convrot.safetensors",
+            "weight_dtype": "default"
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "CLIPLoader",
+          "id": "2",
+          "inputs": {
+            "clip_name": "qwen_3_4b.safetensors",
+            "type": "lumina2"
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "VAELoader",
+          "id": "3",
+          "inputs": {
+            "vae_name": "ae.safetensors"
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "ModelSamplingAuraFlow",
+          "id": "4",
+          "inputs": {
+            "model": [
+              "1",
+              0
+            ],
+            "shift": 3
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "CLIPTextEncode",
+          "id": "5",
+          "inputs": {
+            "clip": [
+              "2",
+              0
+            ],
+            "text": "Square editorial perfume photograph, a single sculptural pear-shaped perfume bottle standing left of center on a continuous slab of pale blush-pink limestone. Its translucent emerald green glass swells into a full rounded base and tapers to a short narrow neck. One upward-tilted leaf of satin brass, with a fine embossed midrib, forms the entire fitted stopper. Hard low afternoon sun comes from the left and throws a long, sharply defined translucent green shadow from the bottle's foot across the bare stone to the right. Bright green refraction within the shadow and small clean specular highlights on the thick glass. Slightly elevated three-quarter camera view, whole bottle in sharp focus, generous open space to the right. Fine-grained matte stone, restrained luxury still life. Plain unmarked glass, no labels, lettering, logos, people or extra objects."
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "ConditioningZeroOut",
+          "id": "6",
+          "inputs": {
+            "conditioning": [
+              "5",
+              0
+            ]
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "EmptySD3LatentImage",
+          "id": "7",
+          "inputs": {
+            "width": 512,
+            "height": 512,
+            "batch_size": 1
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "KSampler",
+          "id": "8",
+          "inputs": {
+            "model": [
+              "4",
+              0
+            ],
+            "positive": [
+              "5",
+              0
+            ],
+            "negative": [
+              "6",
+              0
+            ],
+            "latent_image": [
+              "7",
+              0
+            ],
+            "seed": 63101,
+            "steps": 9,
+            "cfg": 1,
+            "sampler_name": "euler",
+            "scheduler": "simple",
+            "denoise": 1
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "VAEDecode",
+          "id": "9",
+          "inputs": {
+            "samples": [
+              "8",
+              0
+            ],
+            "vae": [
+              "3",
+              0
+            ]
+          }
+        },
+        {
+          "op": "add_node",
+          "class_type": "SaveImage",
+          "id": "10",
+          "inputs": {
+            "images": [
+              "9",
+              0
+            ],
+            "filename_prefix": "emerald-pear"
+          }
+        }
+      ]
+    }
+  }
+]

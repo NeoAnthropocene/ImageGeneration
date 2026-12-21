@@ -1,0 +1,121 @@
+{
+  "route": "official_mcp",
+  "official_mcp_version": "0.11.0",
+  "comfyui_url": "http://127.0.0.1:18765",
+  "documents": {
+    "file": "agent-comparison/work/brief-skills/core-documents.txt",
+    "lines": 859,
+    "skill_md_read": 14,
+    "local_commands_read": 7,
+    "unabridged": true
+  },
+  "authoring_tool_calls": {
+    "mcp": {
+      "search_models": {
+        "adapter_name": "models",
+        "attempts": 6,
+        "errors": 3
+      },
+      "nodes": {
+        "action": "get",
+        "attempts": 20,
+        "errors": 10
+      },
+      "validate_workflow": {
+        "attempts": 1,
+        "errors": 0
+      },
+      "run_workflow": {
+        "attempts": 0,
+        "errors": 0
+      }
+    },
+    "metadata": {
+      "initialize": {
+        "attempts": 3,
+        "errors": 0
+      },
+      "notifications/initialized": {
+        "attempts": 3,
+        "errors": 0
+      },
+      "tools/list": {
+        "attempts": 3,
+        "errors": 0
+      },
+      "skill_index": {
+        "attempts": 0,
+        "errors": 0
+      },
+      "skill_page": {
+        "attempts": 0,
+        "errors": 0
+      }
+    },
+    "shell": {
+      "exec_command": {
+        "attempts": 14,
+        "errors": 2,
+        "includes": "filename checks, adapter inspection, four full document reads, two discovery invocations, executable location check, graph authoring and validation, this evidence record, and start and end meters"
+      },
+      "write_stdin": {
+        "attempts": 2,
+        "errors": 0,
+        "includes": "polls of the same discovery process"
+      }
+    }
+  },
+  "errors": [
+    {
+      "tools": [
+        "search_models",
+        "nodes"
+      ],
+      "count": 13,
+      "cause": "Default system Python inferred a neighboring comfy.exe that was absent. All queries succeeded when retried using the existing workspace Python executable."
+    },
+    {
+      "tool": "exec_command",
+      "count": 1,
+      "cause": "rg was denied access to its host pipe. PowerShell filename matching succeeded."
+    },
+    {
+      "tool": "exec_command",
+      "count": 1,
+      "cause": "Executable lookup found no comfy.exe in the staged vendor directory or on the default shell PATH."
+    }
+  ],
+  "settings": {
+    "width": 512,
+    "height": 512,
+    "batch_size": 1,
+    "seeds": [
+      63101,
+      63102,
+      63103
+    ],
+    "initial_seed": 63101,
+    "seed_binding": "8.seed",
+    "prefix": "brief_official",
+    "cfg": 1.0,
+    "steps": 9,
+    "sampler": "euler",
+    "scheduler": "simple",
+    "shift": 3.0
+  },
+  "validation": {
+    "tool": "validate_workflow",
+    "workflow_path": "authored.json",
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "partner_nodes": [],
+    "spends_credits": false,
+    "object_info_source": {
+      "mode": "local",
+      "host": "127.0.0.1",
+      "port": 18765
+    }
+  },
+  "rendered": false
+}

@@ -1,0 +1,89 @@
+{
+  "mode": "main",
+  "route": "official",
+  "round": 4,
+  "unscored": false,
+  "seed": 63102,
+  "denoise": 0.65,
+  "prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of dark matte charcoal-gray slate. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent emerald green glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped cast shadow with a vivid emerald green caustic on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, fine slate texture, warm true-to-life color. Exactly one small whole yellow lemon rests on the slate to the left of the bottle's foot, fully in frame with a clear strip of empty slate between the lemon and bottle. Only the bottle, one lemon and slate, with no lettering, labels, logos, people or other props.",
+  "reference": {
+    "source": "reference/official/round-3/image.png",
+    "basename": "ref_official_r4.png",
+    "sha256_png": "c46df2e13f0f2153f16124bf525bf3ade6aceed4c5e06da8999371e825e679a7",
+    "sha256_rgb": "c2d32b444dd8570d3d66c332ff753fb37b87bbd69b03e7cc8f0ac0685482db53",
+    "bytes": 347085,
+    "prepared_utc": "2026-12-18T12:12:20.266+00:00",
+    "input_stage_ms": 26.98
+  },
+  "reference_effective_basename": "ref_official_r4.png",
+  "reference_sha256_in_png": "c46df2e13f0f2153f16124bf525bf3ade6aceed4c5e06da8999371e825e679a7",
+  "native_reference_upload": false,
+  "load_image_node": "11",
+  "vae_encode_node": "4",
+  "vae_loader_node": "3",
+  "sampler_node": "8",
+  "prompt_id": "a1b8284e-d5e9-40c2-956e-b042252ae571",
+  "submitted_utc": "2026-12-18T12:12:55.243+00:00",
+  "queued_utc": "2026-12-18T12:12:56.175+00:00",
+  "started_utc": "2026-12-18T12:12:56.176+00:00",
+  "ended_utc": "2026-12-18T12:12:58.047+00:00",
+  "server_ms": 1871,
+  "native_tool_ms": 3061.52,
+  "setup_ms": 2652.68,
+  "validation_tool": "validate_workflow",
+  "validation_ms": 949.58,
+  "render_tool": "run_workflow",
+  "cached_nodes": [
+    "1",
+    "2",
+    "3",
+    "7"
+  ],
+  "graph_match": true,
+  "source_filename": "reference_official_00004_.png",
+  "sha256_rgb": "f43eb39fb6c13e53159712fdd2e470d33cfbf929e2e921e25de6140e4204998e",
+  "sha256_png": "a6856219266e01602c2965185f99bb57797a9ce49fd063270cfb3fa47337b3e7",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "{\n  \"workflow\": \"<workspace>\\\\agent-comparison\\\\work\\\\ref-official\\\\63102.json\",\n  \"status\": \"completed\",\n  \"prompt_id\": \"a1b8284e-d5e9-40c2-956e-b042252ae571\",\n  \"client_id\": \"a08cbeaa-ee33-4866-b0be-4cd38bd316c3\",\n  \"outputs\": [\n    \"http://127.0.0.1:18765/view?filename=reference_official_00004_.png&subfolder=&type=output\"\n  ],\n  \"outputs_by_node\": {\n    \"10\": [\n      \"http://127.0.0.1:18765/view?filename=reference_official_00004_.png&subfolder=&type=output\"\n    ]\n  },\n  \"outputs_by_item\": {},\n  \"cached_node_ids\": [\n    \"1\",\n    \"2\",\n    \"3\",\n    \"7\"\n  ],\n  \"executed_node_ids\": [\n    \"11\",\n    \"4\",\n    \"5\",\n    \"6\",\n    \"8\",\n    \"9\",\n    \"10\"\n  ],\n  \"elapsed_seconds\": 1.890413522720337,\n  \"host\": \"127.0.0.1\",\n  \"port\": 18765,\n  \"state_file\": \"<workspace>\\\\agent-comparison\\\\work\\\\ref-mcp\\\\profile\\\\AppData\\\\Local\\\\comfy-cli\\\\jobs\\\\a1b8284e-d5e9-40c2-956e-b042252ae571.json\"\n}"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 5.05
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 13.08
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 18.5
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 25.81
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 14.3
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 23.7
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 16.4
+    }
+  ]
+}

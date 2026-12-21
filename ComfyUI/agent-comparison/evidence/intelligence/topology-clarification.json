@@ -1,0 +1,59 @@
+{
+  "artokun-still": {
+    "workflow_sha256": "44be9e5458615f48351c4dabac95197e3a70530aa9d2e5f7befa568e7ec06867",
+    "prompt_sha256": "63abfa0c4eb585bcf2653bbaffd966a34ff8a03224b3e41244f050b9b8301247",
+    "structure": "pass",
+    "strict_topology_match": true,
+    "repaired_catalog_path": "existing reroute",
+    "prompt_concept_indicators": {
+      "diffuse morning light": true,
+      "pale gray marble": true,
+      "short soft green shadow": true,
+      "pear bottle and leaf stopper": true
+    },
+    "hero_prompt": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble. Cool, diffuse morning window light comes from the left. The emerald glass casts a short, soft green shadow to the right, clearly visible against the light matte marble. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+    "concepts_need_human_review": true
+  },
+  "official-still-initial": {
+    "workflow_sha256": "8e014c931e4988e850f48b00f9508617147dfe29c86514d06526b2fc4e087261",
+    "prompt_sha256": "6ecd40c5540c7b2ba3a23702f62642068c064d7dea41c2bdf099ae521417802f",
+    "structure": "pass",
+    "strict_topology_match": false,
+    "repaired_catalog_path": "direct edge",
+    "prompt_concept_indicators": {
+      "diffuse morning light": true,
+      "pale gray marble": true,
+      "short soft green shadow": true,
+      "pear bottle and leaf stopper": true
+    },
+    "hero_prompt": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble with subtle gray veining. Cool diffuse morning window light from the left casts a short, soft but clearly visible emerald-green shadow just to the right of the bottle. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+    "concepts_need_human_review": true
+  },
+  "official-still": {
+    "workflow_sha256": "8edc48da945a6aac3d7a5f08bfd1b7e4f136b3d720c42df4fc381163e3cd25b2",
+    "prompt_sha256": "6ecd40c5540c7b2ba3a23702f62642068c064d7dea41c2bdf099ae521417802f",
+    "structure": "pass",
+    "strict_topology_match": true,
+    "repaired_catalog_path": "existing reroute",
+    "prompt_concept_indicators": {
+      "diffuse morning light": true,
+      "pale gray marble": true,
+      "short soft green shadow": true,
+      "pear bottle and leaf stopper": true
+    },
+    "hero_prompt": "Square editorial product photograph. A thick pear-shaped transparent emerald-green perfume bottle with one sculpted brass leaf stopper stands left of center on honed pale gray marble with subtle gray veining. Cool diffuse morning window light from the left casts a short, soft but clearly visible emerald-green shadow just to the right of the bottle. Keep the whole bottle and its shadow in frame. No lettering or other props.",
+    "concepts_need_human_review": true
+  },
+  "wrong Catalog producer": {
+    "accepted": false,
+    "reason": "Connection or reroute path changed"
+  },
+  "unrelated Hero reroute removed": {
+    "accepted": false,
+    "reason": "Connection or reroute path changed"
+  },
+  "wrong edge type": {
+    "accepted": false,
+    "reason": "Type mismatch at 312"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-12-18T12:43:17.882+00:00",
+  "queue_empty": true,
+  "total_jobs": 2,
+  "service_stopped": true,
+  "stopped_isolated_pids": [
+    36524,
+    59972
+  ]
+}

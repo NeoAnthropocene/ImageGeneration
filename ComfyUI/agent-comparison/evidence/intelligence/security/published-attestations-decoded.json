@@ -1,0 +1,56 @@
+[
+  {
+    "predicate_type": "https://github.com/npm/attestation/tree/main/specs/publish/v0.1",
+    "subject": [
+      {
+        "name": "pkg:npm/comfyui-mcp@0.52.214",
+        "digest": {
+          "sha512": "951697038b84c3bdedb2fe73ad926ae71f0e637cedc28fa52e85304f16b7d73e16b5f333d0bb917d4447e9d3e1d3bc220da6a2b614328aa5ac006bccac5ac01d"
+        }
+      }
+    ],
+    "builder": null,
+    "build_definition": null,
+    "signature_count": 1
+  },
+  {
+    "predicate_type": "https://slsa.dev/provenance/v1",
+    "subject": [
+      {
+        "name": "pkg:npm/comfyui-mcp@0.52.214",
+        "digest": {
+          "sha512": "951697038b84c3bdedb2fe73ad926ae71f0e637cedc28fa52e85304f16b7d73e16b5f333d0bb917d4447e9d3e1d3bc220da6a2b614328aa5ac006bccac5ac01d"
+        }
+      }
+    ],
+    "builder": {
+      "id": "https://github.com/actions/runner/github-hosted"
+    },
+    "build_definition": {
+      "buildType": "https://slsa-framework.github.io/github-actions-buildtypes/workflow/v1",
+      "externalParameters": {
+        "workflow": {
+          "ref": "refs/tags/v0.52.214",
+          "repository": "https://github.com/artokun/comfyui-mcp",
+          "path": ".github/workflows/release.yml"
+        }
+      },
+      "internalParameters": {
+        "github": {
+          "event_name": "push",
+          "repository_id": "1158621117",
+          "repository_owner_id": "7666455"
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "uri": "git+https://github.com/artokun/comfyui-mcp@refs/tags/v0.52.214",
+          "digest": {
+            "gitCommit": "648e4d50d5dd0de0f5c587267d44aa386a609c6d"
+          }
+        }
+      ]
+    },
+    "signature_count": 1
+  }
+]

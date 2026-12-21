@@ -1,0 +1,34 @@
+{
+  "route": "kit",
+  "round": 0,
+  "native_calls": 1,
+  "native_attempts": [
+    {
+      "name": "show_recipe",
+      "arguments": {},
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "brief: authored\nSettings (name=value):\n  prompt: CLIPTextEncode (text; default Square luxury fragrance editorial still life, photographed from jus...)\n  seed: same seed and settings give the same result (seed; default random)\n  width: width (number; default 512)\n  height: height (number; default 512)"
+          }
+        ]
+      }
+    }
+  ],
+  "direct_metadata_attempts": [
+    {
+      "path": "<workspace>/agent-comparison/work/revisions-kit/recipes/brief/card.json",
+      "status": "ok"
+    },
+    {
+      "path": "<workspace>/agent-comparison/work/revisions-kit/recipes/brief/prompt.json",
+      "status": "ok"
+    }
+  ],
+  "errors": [],
+  "prompt_binding": "5.text",
+  "seed_binding": "7.seed",
+  "seed": 63102,
+  "prior_prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent jewel-toned emerald glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte pale blush-pink limestone slab with faint natural stippling. Hard afternoon sun enters from the upper left and shines through the thick green glass, casting a single long, sharp-edged emerald-green shadow diagonally to the right across the pink stone. Keep the right half open so the green shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep emerald core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props."
+}

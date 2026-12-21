@@ -1,0 +1,81 @@
+{
+  "route": "official",
+  "round": 0,
+  "seed": 63100,
+  "unscored": true,
+  "prompt": "A plain ivory ceramic bowl on a gray kitchen counter under soft morning light.",
+  "previous_prompt": "Square editorial product photograph. A single upright perfume flacon stands just left of center on a continuous slab of honed pale blush-pink limestone. The solid-footed bottle is unmistakably pear-shaped: a low, broad rounded belly narrowing smoothly to a short slender neck. Rich transparent emerald green glass, polished thick edges and a plain, completely unmarked front. One sculpted satin brass leaf serves as the entire stopper, its short metal stem seated directly in the neck and its single veined blade tilting gently upward. Hard low afternoon sunlight enters from the left, making a crisp highlight along the curved glass and a long translucent bottle-shaped emerald green cast shadow on the stone extending from its foot toward the right edge. Keep the whole bottle and leaf in view, with the right half of the square open to show the full length of that shadow. A slightly elevated three-quarter camera view, sharp product detail, subtle stone pores, warm true-to-life color. Only the bottle and the stone, with no lettering, labels, logos, people or other props.",
+  "submitted_utc": "2026-12-18T11:49:05.809+00:00",
+  "queued_utc": "2026-12-18T11:49:06.743+00:00",
+  "started_utc": "2026-12-18T11:49:06.743+00:00",
+  "ended_utc": "2026-12-18T11:49:13.965+00:00",
+  "prompt_id": "91b68edf-1579-46c0-a41c-17ba146ac3a9",
+  "server_ms": 7222,
+  "native_tool_ms": 8435.16,
+  "setup_ms": 4779.21,
+  "setup_repeated": true,
+  "setup_operations": [
+    "initialize",
+    "notifications/initialized",
+    "tools/list"
+  ],
+  "preflight_tool": "validate_workflow",
+  "preflight_tool_ms": 3238.99,
+  "render_tool": "run_workflow",
+  "graph_match": true,
+  "cached_nodes": [],
+  "source_filename": "revisions_unscored_00002_.png",
+  "sha256_rgb": "1a8f3c8743e627c1029ebc3798eaf1bafec322c236c46a28a49c870dd7a3a89d",
+  "sha256_png": "01e4dc45c0ab2fb6651f8999bbac8d5dedbb72a3c6f80e23febda2b8d33a60a6",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "{\n  \"workflow\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-official-warmup\\\\63100.json\",\n  \"status\": \"completed\",\n  \"prompt_id\": \"91b68edf-1579-46c0-a41c-17ba146ac3a9\",\n  \"client_id\": \"4d92654d-faf7-475d-9430-d25a488b272c\",\n  \"outputs\": [\n    \"http://127.0.0.1:18765/view?filename=revisions_unscored_00002_.png&subfolder=&type=output\"\n  ],\n  \"outputs_by_node\": {\n    \"10\": [\n      \"http://127.0.0.1:18765/view?filename=revisions_unscored_00002_.png&subfolder=&type=output\"\n    ]\n  },\n  \"outputs_by_item\": {},\n  \"cached_node_ids\": [],\n  \"executed_node_ids\": [\n    \"3\",\n    \"4\",\n    \"2\",\n    \"5\",\n    \"6\",\n    \"1\",\n    \"7\",\n    \"8\",\n    \"9\",\n    \"10\"\n  ],\n  \"elapsed_seconds\": 7.255810499191284,\n  \"host\": \"127.0.0.1\",\n  \"port\": 18765,\n  \"state_file\": \"<workspace>\\\\agent-comparison\\\\work\\\\revisions-mcp\\\\profile\\\\AppData\\\\Local\\\\comfy-cli\\\\jobs\\\\91b68edf-1579-46c0-a41c-17ba146ac3a9.json\"\n}"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 3.54
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.79
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 16.08
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.13
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.59
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 1.32
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.09
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 15.83
+    }
+  ],
+  "cold_vram_free": 15767437312,
+  "warmed_vram_free": 1241210448,
+  "handoff_sha256": null
+}

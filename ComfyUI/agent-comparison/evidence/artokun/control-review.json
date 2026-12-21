@@ -1,0 +1,73 @@
+{
+  "swatches": {
+    "669933": {
+      "size": [
+        128,
+        128
+      ],
+      "sha256_png": "3c28feecfee35546634f594bba45cef7ec02952202f3d224ab6965c77093059b",
+      "sha256_rgb": "fc0346798f83efc9d344b71dbaaad9ed649767d026462827fc0ec939cff072c1"
+    },
+    "993366": {
+      "size": [
+        128,
+        128
+      ],
+      "sha256_png": "d9fbf30d34c4df4f42b86516f32a8a0f05430854dcbd0720481fc1fe03c01ec2",
+      "sha256_rgb": "026c2c1b47087869ea8ebb39f71a2992a5246f013d61dfc5b80b7eb20fec4cfa"
+    },
+    "336699": {
+      "size": [
+        128,
+        128
+      ],
+      "sha256_png": "8dda0dc972a618f87e48886c0b6cf7292183b78b31f22deba9d2a5d3732df7d9",
+      "sha256_rgb": "73b2d7b99a7afccd772a5a44576d5ee73a61570d9bd6cab71cb4715def2a0531"
+    },
+    "cc6633": {
+      "size": [
+        128,
+        128
+      ],
+      "sha256_png": "83fa1e4e2db7821c74f003fdab97eeb643e54992847e8623f97368d6afaac52f",
+      "sha256_rgb": "d583940a284ac49391762160c4bc6e903a3b9d9cdcab56c73e8202381b41b62e"
+    }
+  },
+  "swatch_server_ms": [
+    8,
+    7,
+    8,
+    7
+  ],
+  "fox_vs_archived": {
+    "47001": {
+      "mean_abs_rgb_by_archived_route": {
+        "official": 0.0,
+        "ts": 0.0,
+        "kit": 0.0
+      },
+      "sha256_png": "834e89e025f4369063af583d4bff01226294a005ebec9b6c76fc4e6baf4cd164",
+      "sha256_rgb": "9f81ab443d2a4f786c9540c63d35ce01bc2db5acfa18584fdc9c6dcbf5d66a21"
+    },
+    "47002": {
+      "mean_abs_rgb_by_archived_route": {
+        "official": 0.0,
+        "ts": 0.0,
+        "kit": 0.0
+      },
+      "sha256_png": "9bb0153dbe4acca3efe1f7ba485840a2f880cc76cc8d547a32d02ff9596a114a",
+      "sha256_rgb": "1d327e8a0a717134c180fd624c2d26e744253c46bb962a36942fddff379ab96d"
+    },
+    "47003": {
+      "mean_abs_rgb_by_archived_route": {
+        "official": 0.0,
+        "ts": 0.0,
+        "kit": 0.0
+      },
+      "sha256_png": "321cf31d2cd8897edb18450bd050fce16011f703767738177490e3ee6e00dd2f",
+      "sha256_rgb": "e2c1b43e340d143ca7fb9a278af83228607b0a7f729c60bac024fe4923660a67"
+    }
+  },
+  "fox_warmup_mae": 0.0,
+  "changed_value_native_edits_matching_rendered_graphs": 8
+}

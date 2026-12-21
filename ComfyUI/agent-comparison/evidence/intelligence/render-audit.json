@@ -1,0 +1,176 @@
+{
+  "complete": true,
+  "serial_jobs": 4,
+  "rows": [
+    {
+      "route": "artokun",
+      "stage": "still",
+      "prompt_id": "765353f1-e105-44d3-86b0-2dc23294ecaa",
+      "dispatch_route": "official MCP 0.11.0 (common)",
+      "authored_prompt_sha256": "63abfa0c4eb585bcf2653bbaffd966a34ff8a03224b3e41244f050b9b8301247",
+      "authored_workflow_sha256": "44be9e5458615f48351c4dabac95197e3a70530aa9d2e5f7befa568e7ec06867",
+      "submitted_utc": "2026-12-18T12:39:14.087+00:00",
+      "queued_utc": "2026-12-18T12:39:14.942+00:00",
+      "started_utc": "2026-12-18T12:39:14.942+00:00",
+      "ended_utc": "2026-12-18T12:39:20.988+00:00",
+      "server_ms": 6046,
+      "waited_ms": 7166.56,
+      "setup_ms": 2612.32,
+      "native_validation_ms": 943.11,
+      "cached_nodes": [],
+      "reference": {
+        "basename": "intel_artokun_hero.png",
+        "sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+        "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98",
+        "prepared_utc": "2026-12-18T12:39:21.386+00:00",
+        "file_stage_ms": 4.38
+      },
+      "files": {
+        "hero": {
+          "file": "hero.png",
+          "sha256_file": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+          "width": 512,
+          "height": 512,
+          "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98"
+        },
+        "catalog": {
+          "file": "catalog.png",
+          "sha256_file": "78223bf8e1f3ba25c2620d2fa54f2bb6a5608777ca758565618d468864fa5628",
+          "width": 512,
+          "height": 512,
+          "sha256_rgb": "865bf2e349678fb491212069e5caf4cdfe0453817379ecdfcec872abe069a492"
+        },
+        "catalog-thumb": {
+          "file": "catalog-thumb.png",
+          "sha256_file": "e70eb9af735ed517982802a675d51b6fb2461988a02fb784b7cf7ab1a103b0dc",
+          "width": 256,
+          "height": 256,
+          "sha256_rgb": "91e6613a54eb3228e3d3165044af917a9bb512e3e6836ae62945e313a2375ee4"
+        }
+      }
+    },
+    {
+      "route": "artokun",
+      "stage": "video",
+      "prompt_id": "4104a1ef-e884-4bf0-891f-2ce701a6cba2",
+      "dispatch_route": "official MCP 0.11.0 (common)",
+      "authored_prompt_sha256": "88babee6e0fc28812238669e712fa0d57647c54ea9e8febc0d3c8489bc550704",
+      "authored_workflow_sha256": "8a96c3ac4b39144899ab0a1d504d045d8fedfc41a9ad3f024e3de39903c97f7e",
+      "submitted_utc": "2026-12-18T12:42:38.516+00:00",
+      "queued_utc": "2026-12-18T12:42:39.417+00:00",
+      "started_utc": "2026-12-18T12:42:39.418+00:00",
+      "ended_utc": "2026-12-18T12:43:03.670+00:00",
+      "server_ms": 24252,
+      "waited_ms": 25486.28,
+      "setup_ms": 2581.92,
+      "native_validation_ms": 962.98,
+      "cached_nodes": [],
+      "reference": {
+        "basename": "intel_artokun_hero.png",
+        "sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+        "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98",
+        "prepared_utc": "2026-12-18T12:39:21.386+00:00",
+        "file_stage_ms": 4.38
+      },
+      "files": {
+        "video": {
+          "file": "video.mp4",
+          "sha256_file": "da093c7c98674793f799458abe937eafa41aa5375bbc499d27f00676193e9d78",
+          "width": 256,
+          "height": 256,
+          "fps": 24,
+          "frames": 17,
+          "duration_seconds": 0.7083333333333334,
+          "first_last_mae_rgb": 6.125213623046875,
+          "embedded_reference_sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c"
+        }
+      }
+    },
+    {
+      "route": "official",
+      "stage": "still",
+      "prompt_id": "b7f14f80-b838-4c16-8611-7a6cf3d3d857",
+      "dispatch_route": "official MCP 0.11.0 (common)",
+      "authored_prompt_sha256": "6ecd40c5540c7b2ba3a23702f62642068c064d7dea41c2bdf099ae521417802f",
+      "authored_workflow_sha256": "8e014c931e4988e850f48b00f9508617147dfe29c86514d06526b2fc4e087261",
+      "original_workflow_file": "still-initial.workflow.json",
+      "submitted_utc": "2026-12-18T12:47:55.708+00:00",
+      "queued_utc": "2026-12-18T12:47:56.636+00:00",
+      "started_utc": "2026-12-18T12:47:56.637+00:00",
+      "ended_utc": "2026-12-18T12:48:03.854+00:00",
+      "server_ms": 7217,
+      "waited_ms": 8405.12,
+      "setup_ms": 2660.77,
+      "native_validation_ms": 952.09,
+      "cached_nodes": [],
+      "reference": {
+        "basename": "intel_official_hero.png",
+        "sha256_png": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9",
+        "sha256_rgb": "d73f3eecfce74e1032ca217c40a8289180b982d9d764bee776d25e10dd762905",
+        "prepared_utc": "2026-12-18T12:48:04.244+00:00",
+        "file_stage_ms": 4.31
+      },
+      "files": {
+        "hero": {
+          "file": "hero.png",
+          "sha256_file": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9",
+          "width": 512,
+          "height": 512,
+          "sha256_rgb": "d73f3eecfce74e1032ca217c40a8289180b982d9d764bee776d25e10dd762905"
+        },
+        "catalog": {
+          "file": "catalog.png",
+          "sha256_file": "c3bcf9a0bbdf0440fc692893e1879c7986bdcd3c32751c8fb286566e13eec82c",
+          "width": 512,
+          "height": 512,
+          "sha256_rgb": "865bf2e349678fb491212069e5caf4cdfe0453817379ecdfcec872abe069a492"
+        },
+        "catalog-thumb": {
+          "file": "catalog-thumb.png",
+          "sha256_file": "74b9a6f0f1298428ebd05a487e7b77fa4856879c41193fbddf4038993a1140bb",
+          "width": 256,
+          "height": 256,
+          "sha256_rgb": "91e6613a54eb3228e3d3165044af917a9bb512e3e6836ae62945e313a2375ee4"
+        }
+      }
+    },
+    {
+      "route": "official",
+      "stage": "video",
+      "prompt_id": "2b20bd14-5241-48d9-bcd2-d27cf5a80af0",
+      "dispatch_route": "official MCP 0.11.0 (common)",
+      "authored_prompt_sha256": "cdd18b1c5a6d1c6c99c2c6fd3e4972fdde34fb3d9dea2abf5f4aa039d75eef81",
+      "authored_workflow_sha256": "b099ecba53a0a1de7569753979224be6dc39bd6a8a299090c71d7d273f9040e4",
+      "original_workflow_file": "video.workflow.json",
+      "submitted_utc": "2026-12-18T12:51:37.664+00:00",
+      "queued_utc": "2026-12-18T12:51:38.535+00:00",
+      "started_utc": "2026-12-18T12:51:38.536+00:00",
+      "ended_utc": "2026-12-18T12:52:03.221+00:00",
+      "server_ms": 24685,
+      "waited_ms": 25874.77,
+      "setup_ms": 2671.25,
+      "native_validation_ms": 975.79,
+      "cached_nodes": [],
+      "reference": {
+        "basename": "intel_official_hero.png",
+        "sha256_png": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9",
+        "sha256_rgb": "d73f3eecfce74e1032ca217c40a8289180b982d9d764bee776d25e10dd762905",
+        "prepared_utc": "2026-12-18T12:48:04.244+00:00",
+        "file_stage_ms": 4.31
+      },
+      "files": {
+        "video": {
+          "file": "video.mp4",
+          "sha256_file": "6bd54f7b2c1f6a574b04e9b3913a7e0f91082051f70105440b822970ed52cbf0",
+          "width": 256,
+          "height": 256,
+          "fps": 24,
+          "frames": 17,
+          "duration_seconds": 0.7083333333333334,
+          "first_last_mae_rgb": 8.675226847330729,
+          "embedded_reference_sha256_png": "06ad3a26994326af8263ca28f278ebe26ffc40e16c637ca3a0424761581f08c9"
+        }
+      }
+    }
+  ]
+}

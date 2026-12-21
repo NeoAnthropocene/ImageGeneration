@@ -1,0 +1,1 @@
+{"name":"isolated-comfy-sdk-check","private":true,"type":"module","dependencies":{"arktype":"2.2.10","image-meta":"0.3.1","mobx":"7.1.8","nanoid":"6.0.2","pathe":"2.0.3","ws":"8.23.1"}}

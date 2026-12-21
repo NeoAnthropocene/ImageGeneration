@@ -1,0 +1,293 @@
+[
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "validate",
+      "workflow": {
+        "1": {
+          "class_type": "LoadImage",
+          "inputs": {
+            "image": "intel_artokun_hero.png"
+          },
+          "_meta": {
+            "title": "Load verified Hero"
+          }
+        },
+        "2": {
+          "class_type": "UNETLoader",
+          "inputs": {
+            "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "weight_dtype": "default"
+          },
+          "_meta": {
+            "title": "LTX 2.5 distilled transformer"
+          }
+        },
+        "3": {
+          "class_type": "CLIPLoader",
+          "inputs": {
+            "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "type": "ltxv",
+            "device": "default"
+          },
+          "_meta": {
+            "title": "Projected Gemma text encoder"
+          }
+        },
+        "4": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+          },
+          "_meta": {
+            "title": "LTX video VAE"
+          }
+        },
+        "5": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          "_meta": {
+            "title": "LTX audio VAE"
+          }
+        },
+        "6": {
+          "class_type": "CLIPTextEncode",
+          "inputs": {
+            "text": "An elegant editorial perfume product shot continues from the first frame. In one continuous shot, the camera makes a slow, subtle, clearly visible forward dolly toward the emerald glass perfume bottle. The bottle grows slightly larger in the frame and stays fully visible; the camera angle stays level. The same pear-shaped glass silhouette and sculpted brass leaf stopper remain perfectly still. The pale gray honed marble, cool morning light from the left window, and soft green shadow stay consistent. The set stays clean and unlettered throughout.",
+            "clip": [
+              "3",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Describe the push-in"
+          }
+        },
+        "7": {
+          "class_type": "ConditioningZeroOut",
+          "inputs": {
+            "conditioning": [
+              "6",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Zero negative conditioning"
+          }
+        },
+        "8": {
+          "class_type": "LTXVConditioning",
+          "inputs": {
+            "frame_rate": 24,
+            "positive": [
+              "6",
+              0
+            ],
+            "negative": [
+              "7",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Condition at 24 fps"
+          }
+        },
+        "9": {
+          "class_type": "LTXVImgToVideo",
+          "inputs": {
+            "width": 256,
+            "height": 256,
+            "length": 17,
+            "batch_size": 1,
+            "strength": 1,
+            "positive": [
+              "8",
+              0
+            ],
+            "negative": [
+              "8",
+              1
+            ],
+            "vae": [
+              "4",
+              0
+            ],
+            "image": [
+              "1",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Anchor video to Hero"
+          }
+        },
+        "10": {
+          "class_type": "LTXVEmptyLatentAudio",
+          "inputs": {
+            "frames_number": 17,
+            "frame_rate": 24,
+            "batch_size": 1,
+            "audio_vae": [
+              "5",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Create matching audio latent"
+          }
+        },
+        "11": {
+          "class_type": "LTXVConcatAVLatent",
+          "inputs": {
+            "video_latent": [
+              "9",
+              2
+            ],
+            "audio_latent": [
+              "10",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Join video and audio latents"
+          }
+        },
+        "12": {
+          "class_type": "BasicGuider",
+          "inputs": {
+            "model": [
+              "2",
+              0
+            ],
+            "conditioning": [
+              "9",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Distilled guidance"
+          }
+        },
+        "13": {
+          "class_type": "RandomNoise",
+          "inputs": {
+            "noise_seed": 63102
+          },
+          "_meta": {
+            "title": "Fixed seed 63102"
+          }
+        },
+        "14": {
+          "class_type": "KSamplerSelect",
+          "inputs": {
+            "sampler_name": "euler"
+          },
+          "_meta": {
+            "title": "Euler sampler"
+          }
+        },
+        "15": {
+          "class_type": "ManualSigmas",
+          "inputs": {
+            "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+          },
+          "_meta": {
+            "title": "Eight-step distilled schedule"
+          }
+        },
+        "16": {
+          "class_type": "SamplerCustomAdvanced",
+          "inputs": {
+            "noise": [
+              "13",
+              0
+            ],
+            "guider": [
+              "12",
+              0
+            ],
+            "sampler": [
+              "14",
+              0
+            ],
+            "sigmas": [
+              "15",
+              0
+            ],
+            "latent_image": [
+              "11",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Denoise once"
+          }
+        },
+        "17": {
+          "class_type": "LTXVSeparateAVLatent",
+          "inputs": {
+            "av_latent": [
+              "16",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Extract video latent"
+          }
+        },
+        "18": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "samples": [
+              "17",
+              0
+            ],
+            "vae": [
+              "4",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Decode video frames"
+          }
+        },
+        "19": {
+          "class_type": "CreateVideo",
+          "inputs": {
+            "fps": 24,
+            "bit_depth": "auto",
+            "color_space": "sRGB",
+            "chroma_subsampling": "auto",
+            "codec": "none",
+            "images": [
+              "18",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Assemble video at 24 fps"
+          }
+        },
+        "20": {
+          "class_type": "SaveVideo",
+          "inputs": {
+            "filename_prefix": "intel/hero-motion",
+            "format": "mp4",
+            "format.codec": "h264",
+            "codec": "auto",
+            "video": [
+              "19",
+              0
+            ]
+          },
+          "_meta": {
+            "title": "Save final MP4"
+          }
+        }
+      }
+    }
+  }
+]

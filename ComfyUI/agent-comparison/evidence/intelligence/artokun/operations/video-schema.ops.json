@@ -1,0 +1,155 @@
+[
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXAVTextEncoderLoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "CLIPLoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "VAELoader",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVImgToVideo",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVEmptyLatentAudio",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVConcatAVLatent",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVSeparateAVLatent",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVConditioning",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LTXVPreprocess",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "RandomNoise",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "BasicGuider",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "SamplerCustomAdvanced",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "KSamplerSelect",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "ManualSigmas",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "CreateVideo",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "SaveVideo",
+      "verbose": true
+    }
+  },
+  {
+    "mode": "call_tool",
+    "name": "create_workflow",
+    "args": {
+      "action": "node_info",
+      "node_type": "LoadImage",
+      "verbose": true
+    }
+  }
+]

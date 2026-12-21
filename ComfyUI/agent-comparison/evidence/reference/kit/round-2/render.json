@@ -1,0 +1,89 @@
+{
+  "mode": "main",
+  "route": "kit",
+  "round": 2,
+  "unscored": false,
+  "seed": 63102,
+  "denoise": 0.65,
+  "prompt": "Square luxury fragrance editorial still life, photographed from just above the tabletop. One sculptural perfume bottle in transparent deep cobalt-blue glass, unmistakably pear-shaped: a broad rounded base tapers into a short narrow neck. A single brushed brass leaf is the entire stopper, standing diagonally up from the neck, with one delicate vein and a warm metallic highlight. The bottle is on the left third of a matte charcoal slate slab with a subtle natural grain. Hard afternoon sun enters from the upper left and shines through the thick cobalt-blue glass, casting a single long, sharp-edged shadow diagonally to the right across the charcoal slate, with vivid cobalt-blue refracted light inside it. Keep the right half open so the cobalt-blue light in the shadow reads distinctly and its tip stays in frame. A glint on the glass rim and a deep cobalt core reveal the thickness of the glass. Minimal art-directed product photography, rich true-to-life colors, crisp focus, completely unmarked glass. No lettering, no logos, no people, no props.",
+  "reference": {
+    "source": "reference/kit/round-1/image.png",
+    "basename": "ref_kit_r2.png",
+    "sha256_png": "9977f7c1b24e6a2861d110461af03ea9998019fa75952fb148c9d796d9d9487e",
+    "sha256_rgb": "8c186468e828ca90a2a8a42fbde1d3a325c1fb682b118aef05b6dd3df9d25b3b",
+    "bytes": 346399,
+    "prepared_utc": "2026-12-18T12:15:05.614+00:00",
+    "kit_setting": "reference-inputs/ref_kit_r2.png",
+    "input_stage_ms": 27.18
+  },
+  "reference_effective_basename": "eef07a04-ref_kit_r2.png",
+  "reference_sha256_in_png": "9977f7c1b24e6a2861d110461af03ea9998019fa75952fb148c9d796d9d9487e",
+  "native_reference_upload": true,
+  "load_image_node": "10",
+  "vae_encode_node": "4",
+  "vae_loader_node": "3",
+  "sampler_node": "7",
+  "prompt_id": "ca79438f-386f-4c93-b707-73bd038a5f19",
+  "submitted_utc": "2026-12-18T12:15:38.301+00:00",
+  "queued_utc": "2026-12-18T12:15:38.501+00:00",
+  "started_utc": "2026-12-18T12:15:38.501+00:00",
+  "ended_utc": "2026-12-18T12:15:40.238+00:00",
+  "server_ms": 1737,
+  "native_tool_ms": 2273.49,
+  "setup_ms": 143.45,
+  "validation_tool": "show_recipe",
+  "validation_ms": 0.49,
+  "render_tool": "generate",
+  "cached_nodes": [
+    "1",
+    "2",
+    "3"
+  ],
+  "graph_match": true,
+  "source_filename": "reference_kit_00002_.png",
+  "sha256_rgb": "686d970fe4a6f169136cb9fb876d3badba60b12549c3a5dc15c067397e42fd03",
+  "sha256_png": "e759000a2ec593cf0e6d3521fa33512ec74ff8ac6624b69dc230acb1ca228c7d",
+  "receipt": {
+    "error": false,
+    "texts": [
+      "queued 1 job(s) of brief\ndone 1/1, seed 63102, 1.7 s: <workspace>\\agent-comparison\\work\\ref-kit\\outputs\\brief\\20261218-131538-01-ca79438f.png"
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 6.16
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 1.01
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 3.56
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 15.37
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 14.45
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 23.76
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 16.47
+    }
+  ]
+}

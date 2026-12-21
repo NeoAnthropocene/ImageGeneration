@@ -1,0 +1,1 @@
+[{"mode":"call_tool","name":"get_workflow","args":{"action":"analyze","filename":"benchmark.json"}},{"mode":"call_tool","name":"get_workflow","args":{"action":"strip","filename":"benchmark.json"}},{"mode":"call_tool","name":"create_workflow","args":{"action":"node_info","node_type":"UNETLoader","verbose":true}}]

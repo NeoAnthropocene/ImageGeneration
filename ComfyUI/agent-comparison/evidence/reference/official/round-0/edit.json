@@ -1,0 +1,47 @@
+{
+  "route": "official",
+  "round": 0,
+  "baseline_graph": "work/ref-official/baseline-graph.json",
+  "graph_changes": {
+    "4": {
+      "class_type": "VAEEncode",
+      "inputs": {
+        "pixels": [
+          "11",
+          0
+        ],
+        "vae": [
+          "3",
+          0
+        ]
+      }
+    },
+    "8.inputs.denoise": 0.65,
+    "11": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "ref_official_r1.png"
+      }
+    }
+  },
+  "reference_input": "ref_official_r1.png",
+  "denoise": 0.65,
+  "seed": 63102,
+  "official_documents_read": 21,
+  "official_documents_available": 48,
+  "native_calls": {
+    "validate_workflow": 1
+  },
+  "native_attempts": 1,
+  "direct_metadata_attempts": 0,
+  "errors": [],
+  "validation": {
+    "content": [
+      {
+        "text": "{\n  \"workflow\": \"authored.json\",\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"partner_nodes\": [],\n  \"spends_credits\": false,\n  \"object_info_source\": {\n    \"mode\": \"local\",\n    \"host\": \"127.0.0.1\",\n    \"port\": 18765\n  }\n}",
+        "type": "text"
+      }
+    ],
+    "isError": false
+  }
+}

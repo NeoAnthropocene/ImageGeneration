@@ -1,0 +1,6 @@
+{"importMs":419.29,"connectMs":134.92,"nodes":720,"setup":[["GET","/api/object_info"],["GET","/api/embeddings"]]}
+{"rgb":"669933","runMs":195.1,"postMs":191.3,"requests":[["POST","/api/prompt"],["GET","/api/view"]],"width":128,"height":128,"bytes":1277,"sha256":"063ac0e2276b1f6325f89caf0950da139323c61aa3745d675d4bc6ac1800b9e1"}
+{"rgb":"993366","runMs":14.13,"postMs":13.35,"requests":[["POST","/api/prompt"],["GET","/api/view"]],"width":128,"height":128,"bytes":1279,"sha256":"d64fc90534afc4835b011028102763f99a7b63d4eb2e4df66c460c0d704ccf66"}
+{"rgb":"336699","runMs":23.04,"postMs":22.53,"requests":[["POST","/api/prompt"],["GET","/api/view"]],"width":128,"height":128,"bytes":1277,"sha256":"8128769605ae55c442d27178add89ae98801872f6154bc4c3c21986be3c8c2a7"}
+{"rgb":"cc6633","runMs":30.89,"postMs":30.39,"requests":[["POST","/api/prompt"],["GET","/api/view"]],"width":128,"height":128,"bytes":1279,"sha256":"9360e64491fc79e5d3a3eb732a266eefd3014827a2d8c9126825c569d20bc12c"}
+{"invalidGraph":[{"title":"🔴 [serializeValue] field \"images\" (of node SaveImage#0) value is null but field is not optional"}],"httpCalls":0}

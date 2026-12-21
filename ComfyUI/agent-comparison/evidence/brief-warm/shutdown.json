@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-18T07:20:57.449+00:00",
+  "queue_empty": true,
+  "history_count": 7,
+  "primary_history_count": 4,
+  "persisted_final_history": "control/history.json",
+  "service_stopped": true,
+  "stopped_isolated_pids": [
+    29168,
+    9136
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "route": "ts",
+  "round": 0,
+  "seed": 63100,
+  "unscored": true,
+  "prompt": "A plain cobalt-blue ceramic coffee mug on a white kitchen counter in soft morning light.",
+  "previous_prompt": "Square editorial still-life photograph for a fine fragrance campaign. A single unlabeled emerald-green transparent glass perfume bottle stands upright on a continuous slab of pale blush-pink limestone. The bottle has the unmistakable silhouette of a pear: a generous rounded base tapering smoothly to a narrow neck. One slender brushed-brass leaf rises from the neck as the entire stopper, with a delicate central vein. Frame the bottle just left of center from slightly above. Low, hard afternoon sunlight strikes from the left, sending a long, crisp, distinctly green shadow across the pink stone to the right, fully in frame. A narrow bright green caustic runs inside the shadow. Fine matte stone grain, sharp glass highlights, restrained luxury editorial styling. Bare stone, unmarked glass, no lettering, logos or people.",
+  "submitted_utc": "2026-12-18T07:34:23.344+00:00",
+  "queued_utc": "2026-12-18T07:34:23.358+00:00",
+  "started_utc": "2026-12-18T07:34:23.358+00:00",
+  "ended_utc": "2026-12-18T07:34:27.958+00:00",
+  "prompt_id": "48af774f-b464-4703-b29a-1e69c51f69a3",
+  "server_ms": 4600,
+  "native_tool_ms": 4809.61,
+  "setup_ms": 622.2,
+  "setup_repeated": true,
+  "preflight_tool": "build_sdk",
+  "preflight_tool_ms": 4.05,
+  "render_tool": "run_sdk",
+  "graph_match": true,
+  "cached_nodes": [],
+  "source_filename": "revisions_unscored_00001_.png",
+  "sha256_rgb": "01202014162eb501f2a4f6b9e94630627709936928e1a2ab47f045bc3e70aac5",
+  "sha256_png": "1906bb1824acc4dd8ebbc83a6a10b31c33e9fce5eb72a845effbfeefa18bf390",
+  "receipt": {
+    "seed": 63100,
+    "filename": "revisions_unscored_00001_.png",
+    "width": 512,
+    "height": 512,
+    "http": [
+      {
+        "method": "POST",
+        "path": "/api/prompt",
+        "status": 200,
+        "headers_ms": 10.646299999999997
+      },
+      {
+        "method": "GET",
+        "path": "/api/queue",
+        "status": 200,
+        "headers_ms": 16.293300000000045
+      },
+      {
+        "method": "GET",
+        "path": "/api/queue",
+        "status": 200,
+        "headers_ms": 16.58680000000004
+      },
+      {
+        "method": "GET",
+        "path": "/api/view",
+        "status": 200,
+        "headers_ms": 192.4973999999993
+      }
+    ]
+  },
+  "guards": [
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 5.76
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.86
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 2.96
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 1.12
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 0.77
+    },
+    {
+      "method": "GET",
+      "path": "/queue",
+      "elapsed_ms": 1.22
+    },
+    {
+      "method": "GET",
+      "path": "/history",
+      "elapsed_ms": 26.02
+    },
+    {
+      "method": "GET",
+      "path": "/system_stats",
+      "elapsed_ms": 4.44
+    }
+  ],
+  "cold_vram_free": 15767437312,
+  "warmed_vram_free": 2213940816,
+  "handoff_sha256": null,
+  "setup_operations": [
+    "host.connect"
+  ]
+}

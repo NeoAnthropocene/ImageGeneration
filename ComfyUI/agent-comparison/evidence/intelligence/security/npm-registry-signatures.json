@@ -1,0 +1,13 @@
+{
+  "signed_message": "comfyui-mcp@0.52.214:sha512-lRaXA4uEw73tsv5zrZJq5x8OY3ztwo+lLoUwTxa31z4WtfMz0LuRfURH6dPh07wiDaaithQyiqWsAGvMrFrAHQ==",
+  "verification": [
+    {
+      "key": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+      "verified": true
+    },
+    {
+      "key": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+      "verified": true
+    }
+  ]
+}

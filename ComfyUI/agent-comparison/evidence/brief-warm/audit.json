@@ -1,0 +1,143 @@
+{
+  "authored_sha256": "021b2a61b7fc48f142cfe7b27387a630efe8e1bfb26d97797854a9d6e5906e59",
+  "seed_binding": "8.seed",
+  "started_utc": "2026-12-18T07:16:53.525+00:00",
+  "ended_utc": "2026-12-18T07:18:23.993+00:00",
+  "authoring_seconds": 90.468,
+  "token_delta": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 386510,
+    "input_tokens": 418602,
+    "output_tokens": 2533,
+    "reasoning_output_tokens": 179,
+    "total_tokens": 421135
+  },
+  "setup_ms": 2669.36,
+  "native_validation_ms": 977.18,
+  "native_validation_calls": 1,
+  "measured_native_calls": 3,
+  "unscored_native_calls": 1,
+  "measured_native_ms": 8198.5,
+  "measured_server_ms": 5208,
+  "jobs": [
+    {
+      "seed": 63100,
+      "unscored": true,
+      "prompt_id": "da1ff1ea-126f-4334-83ec-003cb3142e88",
+      "source": "warmup_unscored_00001_.png",
+      "file": null,
+      "queued_utc": "2026-12-18T07:18:49.547+00:00",
+      "started_utc": "2026-12-18T07:18:49.548+00:00",
+      "finished_utc": "2026-12-18T07:18:54.456+00:00",
+      "server_ms": 4908,
+      "render_tool_ms": 6613.32,
+      "cached_nodes": [],
+      "graph_match": true,
+      "sha256_rgb": "18b231ef81c2e39e3db4494566c27d6df400e7b4af9ff69f40b92d196a8bb9b9",
+      "sha256_png": "509a239eb4b145d7f03b208830a697413f75a8cf6766f677bbc15cf2171ed9d9"
+    },
+    {
+      "seed": 63101,
+      "unscored": false,
+      "prompt_id": "4e7a0f7c-7d33-4e3d-a1c7-ed7e6529c503",
+      "source": "brief_warm_official_00001_.png",
+      "file": "images/official-63101.png",
+      "queued_utc": "2026-12-18T07:18:55.773+00:00",
+      "started_utc": "2026-12-18T07:18:55.773+00:00",
+      "finished_utc": "2026-12-18T07:18:59.141+00:00",
+      "server_ms": 3368,
+      "render_tool_ms": 4378.77,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "7"
+      ],
+      "graph_match": true,
+      "sha256_rgb": "37e19e8d820c1f111df069cbbb8119ce32eea55030393ba3460f575cf6c566e3",
+      "sha256_png": "b7fd307f0980b462b08145854476ce37bfc5e6ed077c61cec621c780964f3168"
+    },
+    {
+      "seed": 63102,
+      "unscored": false,
+      "prompt_id": "62ec00e6-0015-4587-b363-4077eb88032e",
+      "source": "brief_warm_official_00002_.png",
+      "file": "images/official-63102.png",
+      "queued_utc": "2026-12-18T07:19:00.177+00:00",
+      "started_utc": "2026-12-18T07:19:00.178+00:00",
+      "finished_utc": "2026-12-18T07:19:01.105+00:00",
+      "server_ms": 927,
+      "render_tool_ms": 1904.58,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "sha256_rgb": "9ea207addbe62eeb01e611bd4b218e37c846d589411c9d40e5b09ea16dd9814b",
+      "sha256_png": "f12c1a588dc7a7c8737eabdab2b19e45ff9313d05045b72b396caf761ac65a96"
+    },
+    {
+      "seed": 63103,
+      "unscored": false,
+      "prompt_id": "38964502-6940-4cbb-a137-5513313c9930",
+      "source": "brief_warm_official_00003_.png",
+      "file": "images/official-63103.png",
+      "queued_utc": "2026-12-18T07:19:02.132+00:00",
+      "started_utc": "2026-12-18T07:19:02.132+00:00",
+      "finished_utc": "2026-12-18T07:19:03.045+00:00",
+      "server_ms": 913,
+      "render_tool_ms": 1915.15,
+      "cached_nodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "graph_match": true,
+      "sha256_rgb": "c8fae6f3b627cdc7c1cf32082c15570de11b4fc8cff30de466f7e2ae5ff69cff",
+      "sha256_png": "7709e5ce4da91dbdcbe880a8968f4143fd8ef2afebd0c920f8feafba5facb9ea"
+    }
+  ],
+  "comparisons": [
+    {
+      "seeds": [
+        63101,
+        63102
+      ],
+      "mae_rgb": 30.374610900878906
+    },
+    {
+      "seeds": [
+        63101,
+        63103
+      ],
+      "mae_rgb": 41.15677388509115
+    },
+    {
+      "seeds": [
+        63102,
+        63103
+      ],
+      "mae_rgb": 42.719390869140625
+    }
+  ],
+  "queue_empty": true,
+  "serial": true,
+  "warmup_changes": [
+    "seed",
+    "prompt text",
+    "output prefix"
+  ],
+  "cold_vram_free": 15767437312,
+  "warmed_vram_free": 8240123472,
+  "first_measured_encoder_recomputed": true
+}

@@ -1,0 +1,11 @@
+# Visual review method
+
+Review the original seed-63102 image, the preceding output in the same chain, and the same-round prompt-only image. Each route keeps its own baseline. The matched-prompt reference replay uses the archived prompt-only text for that route and round. It starts from the original baseline and passes its own preceding output forward. The fresh editor reference chain passes its own preceding output forward and may use different wording.
+
+Record whether each round shows the requested changes and retains prior ones. In round one check cobalt glass, visible blue transmitted light, pink stone and a rightward shadow. In round two check charcoal slate, cobalt glass and its cast light. In round three count whole lemons, check side and separation, and record retained cobalt glass, slate and shadow direction. In round four check emerald glass and green cast light alongside the slate, exactly one left-side lemon, separation and the rightward shadow. Mark weak or ambiguous features explicitly. A darker cast shadow can still contain colored transmitted light.
+
+Separately compare the bottle body, brass leaf, relative placement and scale, framing, viewpoint and shadow direction. Note changes to geometry even when an edit succeeds. Continuity and adherence answer different questions. A frame that stays close to the prior image while missing the edit has a continuity observation and an adherence failure.
+
+File and RGB hashes verify source relationships and flag exact copies. Full-image RGB mean absolute error against the preceding output can document the size of a change, but a successful recolor or surface replacement changes many pixels. Do not rank visual adherence or identity by this quantity. If adding a structural comparison, use manually annotated bottle bounds with the leaf, shadow and lemon excluded. Record the center and scale differences as measurements of placement and extent, with the original bounds available for checking.
+
+The matched-prompt replay controls the text, route and seed against the earlier prompt-only sequence. It tests the whole reference workflow, including image encoding and its denoise setting, rather than isolating any one mechanism. Each scored chain is one sample sequence.

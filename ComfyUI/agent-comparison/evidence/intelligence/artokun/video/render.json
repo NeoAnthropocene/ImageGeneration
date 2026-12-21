@@ -1,0 +1,37 @@
+{
+  "route": "artokun",
+  "stage": "video",
+  "prompt_id": "4104a1ef-e884-4bf0-891f-2ce701a6cba2",
+  "dispatch_route": "official MCP 0.11.0 (common)",
+  "authored_prompt_sha256": "88babee6e0fc28812238669e712fa0d57647c54ea9e8febc0d3c8489bc550704",
+  "authored_workflow_sha256": "8a96c3ac4b39144899ab0a1d504d045d8fedfc41a9ad3f024e3de39903c97f7e",
+  "submitted_utc": "2026-12-18T12:42:38.516+00:00",
+  "queued_utc": "2026-12-18T12:42:39.417+00:00",
+  "started_utc": "2026-12-18T12:42:39.418+00:00",
+  "ended_utc": "2026-12-18T12:43:03.670+00:00",
+  "server_ms": 24252,
+  "waited_ms": 25486.28,
+  "setup_ms": 2581.92,
+  "native_validation_ms": 962.98,
+  "cached_nodes": [],
+  "reference": {
+    "basename": "intel_artokun_hero.png",
+    "sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c",
+    "sha256_rgb": "c55d3e7ea7d7c4fad443d016f944752f93fbe65013985778dc92e1cee435fd98",
+    "prepared_utc": "2026-12-18T12:39:21.386+00:00",
+    "file_stage_ms": 4.38
+  },
+  "files": {
+    "video": {
+      "file": "video.mp4",
+      "sha256_file": "da093c7c98674793f799458abe937eafa41aa5375bbc499d27f00676193e9d78",
+      "width": 256,
+      "height": 256,
+      "fps": 24,
+      "frames": 17,
+      "duration_seconds": 0.7083333333333334,
+      "first_last_mae_rgb": 6.125213623046875,
+      "embedded_reference_sha256_png": "3d702f026c3290a554c60fe60d9f2a4ec4fd460f74232377ff6984f41e7be90c"
+    }
+  }
+}

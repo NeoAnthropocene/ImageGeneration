@@ -1,0 +1,195 @@
+{
+  "native_authoring_calls": [
+    {
+      "name": "search_models",
+      "arguments": {
+        "query": "z_image",
+        "folder": "diffusion_models"
+      },
+      "error": false
+    },
+    {
+      "name": "search_models",
+      "arguments": {
+        "query": "qwen_3",
+        "folder": "text_encoders"
+      },
+      "error": false
+    },
+    {
+      "name": "search_models",
+      "arguments": {
+        "query": "ae.safetensors",
+        "folder": "vae"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "search",
+        "query": "z image",
+        "exclude_api": true
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "UNETLoader"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "CLIPLoader"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "VAELoader"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "EmptySD3LatentImage"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "CLIPTextEncode"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "ConditioningZeroOut"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "ModelSamplingAuraFlow"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "KSampler"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "VAEDecode"
+      },
+      "error": false
+    },
+    {
+      "name": "nodes",
+      "arguments": {
+        "action": "get",
+        "name": "SaveImage"
+      },
+      "error": false
+    },
+    {
+      "name": "validate_workflow",
+      "arguments": {
+        "workflow_path": "authored.json"
+      },
+      "error": false
+    }
+  ],
+  "native_authoring_counts": {
+    "search_models": 3,
+    "nodes": 11,
+    "validate_workflow": 1,
+    "run_workflow": 0
+  },
+  "native_authoring_error_count": 0,
+  "validation_result": {
+    "workflow": "authored.json",
+    "valid": true,
+    "error_count": 0,
+    "warning_count": 0,
+    "errors": [],
+    "warnings": [],
+    "partner_nodes": [],
+    "spends_credits": false,
+    "object_info_source": {
+      "mode": "local",
+      "host": "127.0.0.1",
+      "port": 18765
+    }
+  },
+  "metadata_calls": {
+    "sessions": 2,
+    "errors": 0,
+    "calls_per_session": [
+      {
+        "name": "initialize",
+        "arguments": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "brief-benchmark",
+            "version": "1"
+          }
+        }
+      },
+      {
+        "name": "notifications/initialized",
+        "arguments": {}
+      },
+      {
+        "name": "tools/list",
+        "arguments": {}
+      }
+    ]
+  },
+  "documentation": {
+    "path": "agent-comparison/work/warm-skills/core-documents.txt",
+    "lines_read": 859,
+    "skill_md_read": 14,
+    "local_commands_read": 7
+  },
+  "shell": {
+    "completed_or_current_calls": 11,
+    "errors": 1,
+    "calls": [
+      "meter start (no cumulative token-count event)",
+      "meter start",
+      "Read document size and headings and adapter source",
+      "Read documentation lines 1-194",
+      "Read documentation lines 195-484",
+      "Read documentation lines 485-675",
+      "Read documentation lines 676-859 and all document headers",
+      "Discover native model files and node schemas",
+      "Collect discovery process output",
+      "Collect discovery process output",
+      "Write graph and evidence and run official validation"
+    ],
+    "pending_call": "meter end"
+  }
+}
