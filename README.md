@@ -1,6 +1,6 @@
 # ImageGeneration
 
-I’m [Astroboy](https://github.com/NeoAnthropocene). I build image and video workflows in ComfyUI. Here I share the graphs, renders and measurements behind my experiments.
+I’m [NeoAnthropocene](https://github.com/NeoAnthropocene), an AI Engineer. I work with diffusion models and ComfyUI to build image and video workflows. I also design AI harnesses and serverless cloud architectures.
 
 [Project homepage](https://neoanthropocene.github.io/ImageGeneration/) · [ComfyUI workflows](ComfyUI/Workflows/)
 
