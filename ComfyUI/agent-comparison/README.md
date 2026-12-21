@@ -6,6 +6,8 @@
 
 I’m building custom creative agents around my local ComfyUI setup. If I get a perfume shot I like, can I ask for four more changes and still get the same bottle back? I also wanted to see how much of a workflow I could hand over, from finding the right nodes to repairing a saved graph and turning a still into video.
 
+[**Open the live dashboard**](https://neoanthropocene.github.io/ImageGeneration/)
+
 | comfy-mcp + comfy-skills | comfy-ts | comfy-recipe-kit | comfyui-mcp compact |
 |:---:|:---:|:---:|:---:|
 | [![Emerald bottle on blush stone, with its rightward shadow cropped](evidence/brief-warm/images/official-63102.png)](evidence/brief-warm/images/official-63102.png) | [![Pear-shaped emerald bottle casting a diagonal shadow on blush stone](evidence/brief/images/ts-63102.png)](evidence/brief/images/ts-63102.png) | [![Emerald bottle with a brass leaf set into a dark cap over pink stone](evidence/brief/images/kit-63102.png)](evidence/brief/images/kit-63102.png) | [![Emerald bottle with a veined brass leaf and its full shadow on pale pink stone](evidence/artokun/brief/seed-63102/image.png)](evidence/artokun/brief/seed-63102/image.png) |
