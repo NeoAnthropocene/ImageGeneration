@@ -6,4 +6,4 @@ I’m [NeoAnthropocene](https://github.com/NeoAnthropocene), an AI Engineer. I w
 
 ## Articles
 
-- [I tested four ways to run ComfyUI with a creative agent](https://neoanthropocene.github.io/ComfyUI/agentic-comfyui-mcp/)
+- [I tested four ways to run ComfyUI with a creative agent](https://neoanthropocene.github.io/Articles/ComfyUI/agentic-comfyui-mcp/)
